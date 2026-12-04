@@ -30,6 +30,7 @@ reference that best fits the topic; the plan's `style_idea` is the starting brie
 | 14 (19:00) | claymation | `day14_clay.py` | Stop-motion plasticine rainforest |
 | 57 (13:25) | rover-cam | `day57_rovercam.py` | Mars rover mast-camera feed |
 | 58 (19:00) | patchwork-quilt | `day58_quilt.py` | Patchwork quilt farm |
+| 59 (23:00) | moonlit-woodcut | `day59_woodcut.py` | Relief woodcut print |
 | — | ink (unused so far) | `engine/ink_short.py` | Grainy silhouettes and ink-blot type form a title card |
 | 32 (23:00) | pointillism | `engine/styles/day32_pointillism.py` | Seurat-like dots morphing galaxy ↔ forest; hook claim on a navy plate at frame 0 (first video to the hook rules) |
 | 31 (23:00) | honeycomb | `engine/styles/day31_honeycomb.py` | Golden honeycomb macro: cells filling with amber, drips, serif type on wax labels (own idea) |
