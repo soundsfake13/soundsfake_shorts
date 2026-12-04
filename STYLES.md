@@ -29,6 +29,7 @@ reference that best fits the topic; the plan's `style_idea` is the starting brie
 | 15 (19:00) | blueprint | `engine/styles/day15_blueprint.py` | Cyanotype engineering drawing: Prussian-blue mottled paper + grid, white glowing lattice tower drawn stroke by stroke, dimension arrows, condensed technical titles + mono annotations, orange heat accents, knife-switch FAKE → TRUE (brief: 'Turbofan jet engine opens into a 3D cutaway'; claudevideo.org not reachable this run) |
 | 14 (19:00) | claymation | `day14_clay.py` | Stop-motion plasticine rainforest |
 | 57 (13:25) | rover-cam | `day57_rovercam.py` | Mars rover mast-camera feed |
+| 58 (19:00) | patchwork-quilt | `day58_quilt.py` | Patchwork quilt farm |
 | — | ink (unused so far) | `engine/ink_short.py` | Grainy silhouettes and ink-blot type form a title card |
 | 32 (23:00) | pointillism | `engine/styles/day32_pointillism.py` | Seurat-like dots morphing galaxy ↔ forest; hook claim on a navy plate at frame 0 (first video to the hook rules) |
 | 31 (23:00) | honeycomb | `engine/styles/day31_honeycomb.py` | Golden honeycomb macro: cells filling with amber, drips, serif type on wax labels (own idea) |
