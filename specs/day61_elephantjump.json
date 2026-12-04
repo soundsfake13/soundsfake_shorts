@@ -1,0 +1,42 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "Elephants can't jump. Not even a little.",
+   "pause": 0.12,
+   "scene": {"type": "hook"}
+  },
+  {
+   "text": "No hop, no skip. And wait till you see how they run.",
+   "pause": 0.15,
+   "scene": {"type": "nohop"}
+  },
+  {
+   "text": "An average elephant weighs about eight thousand pounds.",
+   "caption": "An average elephant weighs about 8,000 pounds.",
+   "pause": 0.15,
+   "scene": {"type": "weight"}
+  },
+  {
+   "text": "Its leg bones point straight down, like pillars. Great for holding weight.",
+   "pause": 0.15,
+   "scene": {"type": "pillars"}
+  },
+  {
+   "text": "But with stiff ankles and weak lower-leg muscles, there's no spring.",
+   "pause": 0.15,
+   "scene": {"type": "spring"}
+  },
+  {
+   "text": "Even at top speed, about fifteen miles per hour, one foot always stays on the ground.",
+   "caption": "Even at top speed, about 15 mph, one foot always stays on the ground.",
+   "pause": 0.2,
+   "scene": {"type": "run"}
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {"type": "end", "click_at": 0.45}
+  }
+ ]
+}
