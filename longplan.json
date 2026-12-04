@@ -115,6 +115,78 @@
    "engine": "engine/long/ep08_accidents.py",
    "duration": "8:16",
    "facts": "Bubble wrap = failed wallpaper (1957); sticky notes = weak glue + hymnal bookmarks; saccharin found on a chemist's hands; super glue rejected 1942, rediscovered 1951; microwave from a melted candy bar (first oven ~6 ft, ~750 lb); PTFE from an 'empty' cylinder (1938); pacemaker from a wrong resistor (1956); X-rays: glowing screen, wife's hand, shoe-store X-rays; penicillin: moldy dish + Peoria cantaloupe; CMB: pigeons -> Big Bang afterglow, Nobel 1978, a bit of TV static"
+  },
+  {
+   "ep": 9,
+   "date": "2026-12-08",
+   "topic": "Earth's most extreme weather",
+   "title": null,
+   "fact_ideas": "Ideas: hottest/coldest temps (Death Valley 56.7 °C, Vostok -89.2 °C), hailstones, 1 m snowflakes legend (verify), lightning, blood rain, frogs raining, Catatumbo, fastest wind (Barrow Island 408 km/h), fire tornadoes.",
+   "status": "planned"
+  },
+  {
+   "ep": 10,
+   "date": "2026-12-11",
+   "topic": "Food facts that sound fake",
+   "title": null,
+   "fact_ideas": "Ideas: honey never spoils (used in short — use others), apples float (25% air), peppers & capsaicin, chocolate once currency (Aztec cacao), ketchup history, carrots purple, nutmeg hallucinations (careful), saffron price, cheese oldest (Xiaohe 3,600 y), bread mold.",
+   "status": "planned"
+  },
+  {
+   "ep": 11,
+   "date": "2026-12-15",
+   "topic": "The human brain",
+   "title": null,
+   "fact_ideas": "Ideas: brain feels no pain, 86 billion neurons, memories reconstructed, phantom limbs, split brain, blind spot you never notice, 'tip of the tongue', déjà vu, sleep cleaning glymphatic system, neuroplasticity (verify numbers).",
+   "status": "planned"
+  },
+  {
+   "ep": 12,
+   "date": "2026-12-18",
+   "topic": "The Solar System's strangest worlds",
+   "title": null,
+   "fact_ideas": "Ideas: Io volcanoes, Enceladus geysers (used? check ep01), Triton retrograde, Miranda cliffs (Verona Rupes ~20 km), Mercury ice in craters, Venus hot, Ceres bright spots, Saturn hexagon, Uranus seasons 42 years, Neptune winds 2,000 km/h. Avoid ep01 repeats.",
+   "status": "planned"
+  },
+  {
+   "ep": 13,
+   "date": "2026-12-22",
+   "topic": "Ancient world facts",
+   "title": null,
+   "fact_ideas": "Ideas: Roman concrete self-healing (2023 MIT), Antikythera mechanism, Egyptian workers paid in beer, Library of Alexandria myths (careful), Ancient Greek vending machine (Hero), Damascus steel, Baghdad battery (contested → skip), Sumerian beer recipe, Great Pyramid alignment, Göbekli Tepe older than Stonehenge by ~6,000 years.",
+   "status": "planned"
+  },
+  {
+   "ep": 14,
+   "date": "2026-12-25",
+   "topic": "Insects that sound fake",
+   "title": null,
+   "fact_ideas": "Ideas: ant supercolonies (Argentine ants), monarch migration multi-generation, bombardier beetle (used ep04 → skip), cicadas 17-year, termite mounds air-conditioning, honeybee dance (short used → brief), dragonfly 95% hunt success, locust swarms billions, dung beetles (ep04 used → skip), tardigrades (not insect).",
+   "status": "planned"
+  },
+  {
+   "ep": 15,
+   "date": "2026-12-29",
+   "topic": "Physics that sounds fake",
+   "title": null,
+   "fact_ideas": "Ideas: time runs faster at altitude (GPS corrections ~38 μs/day), quantum tunnelling in the Sun, you never really touch anything (careful phrasing), light can be slowed to bicycle speed (Hau 1999), most of an atom is empty space, glass isn't a slow liquid (myth-buster), sound can levitate objects, absolute zero.",
+   "status": "planned"
+  },
+  {
+   "ep": 16,
+   "date": "2027-01-01",
+   "topic": "Animal records",
+   "title": null,
+   "fact_ideas": "Ideas: Greenland shark ~400 years, cheetah 0–100, blue whale loudest, Arctic tern longest migration, bar-tailed godwit 11 days non-stop, mantis shrimp eyes, bowhead whale 200 years, smallest vertebrate Paedophryne frog, peregrine (ep04 → skip), longest-lived animal ocean quahog Ming 507 y.",
+   "status": "planned"
+  },
+  {
+   "ep": 17,
+   "date": "2027-01-05",
+   "topic": "Space record-breakers",
+   "title": null,
+   "fact_ideas": "Ideas: biggest star UY Scuti/Stephenson 2-18 (careful), largest structure, fastest star S4716, coldest place Boomerang Nebula 1 K, oldest light CMB, Voyager 1 distance, biggest black hole TON 618, emptiest void Boötes, a planet younger than... pick verifiable.",
+   "status": "planned"
   }
  ]
 }
