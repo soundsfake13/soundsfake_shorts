@@ -1,0 +1,3 @@
+# Day 59 — Owls can't move their eyes
+- Fixed tubular eyes; heads rotate up to 270° each way; Johns Hopkins (de Kok-Mercado, Gailloud, 2013): large vertebral holes, blood reservoirs under the jaw keep blood flowing — https://www.livescience.com/26771-how-owls-rotate-heads.html ; https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury
+- Humans would tear arteries trying the same; eyes cannot move — https://www.npr.org/sections/health-shots/2013/01/31/170758750/how-owls-spin-their-heads-without-tearing-arteries ; https://www.ctvnews.ca/mobile/sci-tech/mystery-revealed-of-how-owls-can-spin-their-heads-1.1138959 ; https://www.nationalgeographic.com/news/2013/02/how-owls-twist-heads-almost-360-degrees/

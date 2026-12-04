@@ -1,0 +1,8 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+ {"text":"Cows have best friends.","pause":0.12,"scene":{"type":"hook"}},
+ {"text":"And that's not even the weird part.","pause":0.15,"scene":{"type":"hook","loop":true}},
+ {"text":"A researcher in England watched a dairy herd for thousands of observations, and found that many cows pick one favorite partner.","scene":{"type":"herd"}},
+ {"text":"They graze together, rest together, and stick close all day.","scene":{"type":"pair"}},
+ {"text":"Then she penned each cow for thirty minutes, once with its best friend, and once with a cow it didn't know.","scene":{"type":"test"}},
+ {"text":"And the weird part? With its best friend, a cow's heart rate and stress hormones dropped. Without it, the cow was clearly more stressed.","pause":0.2,"scene":{"type":"result"}},
+ {"text":"Sounds fake? It's true.","pause":0.1,"scene":{"type":"end","click_at":0.45}}]}

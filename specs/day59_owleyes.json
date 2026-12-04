@@ -1,0 +1,8 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+ {"text":"Owls can't move their eyes.","pause":0.12,"scene":{"type":"hook"}},
+ {"text":"And that's not even the weird part.","pause":0.15,"scene":{"type":"hook","loop":true}},
+ {"text":"An owl's eyes aren't balls. They're long tubes, locked in place inside the skull.","scene":{"type":"tubes"}},
+ {"text":"So to look around, an owl turns its whole head. Up to two hundred and seventy degrees, in either direction.","caption":"So to look around, an owl turns its whole head. Up to 270 degrees, in either direction.","scene":{"type":"turn"}},
+ {"text":"If you tried that, you'd tear the arteries in your neck.","scene":{"type":"human"}},
+ {"text":"And the weird part? Owls have special blood reservoirs and extra-wide bone channels, so blood keeps flowing to the brain even mid-twist.","pause":0.2,"scene":{"type":"vessels"}},
+ {"text":"Sounds fake? It's true.","pause":0.1,"scene":{"type":"end","click_at":0.45}}]}
