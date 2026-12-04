@@ -1,0 +1,8 @@
+{"voice":"am_michael","speed":1.1,"lines":[
+ {"text":"On Mars, the sunset is blue.","pause":0.12,"scene":{"type":"hook"}},
+ {"text":"And that's not even the weird part.","pause":0.15,"scene":{"type":"hook","loop":true}},
+ {"text":"In twenty fifteen, NASA's Curiosity rover filmed its first Martian sunset in color. And the glow around the Sun was blue.","caption":"In 2015, NASA's Curiosity rover filmed its first Martian sunset in color. And the glow around the Sun was blue.","scene":{"type":"rover"}},
+ {"text":"The reason is dust. Martian dust is so fine that blue light slips through it more easily, so the blue stays close to the Sun.","scene":{"type":"dust"}},
+ {"text":"Red and yellow light get scattered across the rest of the sky.","scene":{"type":"scatter"}},
+ {"text":"And the weird part? Mars is Earth, flipped. Its daytime sky is orange, and its sunset is blue. Ours is the exact opposite.","pause":0.2,"scene":{"type":"flip"}},
+ {"text":"Sounds fake? It's true.","pause":0.1,"scene":{"type":"end","click_at":0.45}}]}
