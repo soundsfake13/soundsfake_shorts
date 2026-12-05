@@ -1,0 +1,11 @@
+# Day 63 — A shrimp's heart is in its head — sources checked this run
+
+- **Britannica, "Decapod"** — https://www.britannica.com/animal/decapod — head and thorax are fused ("often referred to as the cephalothorax"); a carapace covers the cephalothorax and extends over the gills; "The heart is located to the rear of the carapace above the gut".
+- **Invertebrate Anatomy OnLine (R. S. Fox, Lander University), Brown shrimp *Farfantepenaeus aztecus*** — https://lanwebs.lander.edu/faculty/rsfox/invertebrates/farfantepenaeus.html — "The heart lies in pericardial sinus in the roof of the posterior thorax"; the carapace covers the entire thorax; gills sit in the branchial chamber under the carapace; "The brain is located between the bases of the eyestalks"; "The abdomen is muscular and powerful"; open hemocoel holding hemolymph.
+- **Invertebrate Anatomy OnLine, American lobster *Homarus*** — https://lanwebs.lander.edu/faculty/rsfox/invertebrates/homarus.html — in decapods "the head and anterior part of the thorax are combined to form a new tagma, the cephalothorax".
+- **Wikipedia, "Cephalothorax"** — https://en.wikipedia.org/wiki/Cephalothorax — head and thorax fused, covered by the carapace, in crustaceans.
+- **UC Museum of Paleontology (Berkeley), "Crustaceamorpha: More on Morphology"** — https://ucmp.berkeley.edu/arthropoda/crustacea/crustaceamorphamm.html — "Crustaceans have an open circulatory system meaning that all their blood is not contained within vessels."
+- **McGaw (2002), Microscopy and Microanalysis, "The circulatory system of decapod crustaceans…"** — sinuses rather than a complete venous return define the system as open.
+- **Britannica, "Hemocyanin"** — https://www.britannica.com/science/hemocyanin — copper-containing respiratory protein of crustaceans (shrimps, crabs), blue when combined with oxygen.
+
+Notes / softening: "in its head" is the popular phrasing; the script explains that the "head" is the fused head + chest (cephalothorax) under one shell, and the heart sits under that shell. The stomach claim was dropped (only one clear source). "Almost all muscle" for the tail is phrased loosely (sources: "muscular and powerful", large abdominal muscle mass).
