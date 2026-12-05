@@ -1,0 +1,45 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "text": "Peanuts aren't nuts.",
+   "pause": 0.15,
+   "scene": {"type": "hook"}
+  },
+  {
+   "text": "And the way they grow sounds even faker.",
+   "pause": 0.15,
+   "scene": {"type": "tease"}
+  },
+  {
+   "text": "A peanut is a legume, in the same family as peas and beans.",
+   "pause": 0.15,
+   "scene": {"type": "family"}
+  },
+  {
+   "text": "Its little yellow flowers bloom above ground, and pollinate themselves.",
+   "pause": 0.15,
+   "scene": {"type": "flower"}
+  },
+  {
+   "text": "Then a stalk called a peg grows down, and pushes into the soil.",
+   "pause": 0.15,
+   "scene": {"type": "peg"}
+  },
+  {
+   "text": "Underground, its tip swells into a pod, with the peanuts inside.",
+   "pause": 0.15,
+   "scene": {"type": "pods"}
+  },
+  {
+   "text": "So the plant buries its own fruit.",
+   "pause": 0.2,
+   "scene": {"type": "payoff"}
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {"type": "end", "click_at": 0.45}
+  }
+ ]
+}
