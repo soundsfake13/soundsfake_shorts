@@ -956,9 +956,13 @@
       "topic": "Peanuts aren't nuts",
       "hook": "Peanuts aren't nuts.",
       "facts": "Peanuts are legumes (pea/bean family) that develop underground; cashews also aren't true nuts botanically.",
-      "status": "planned",
+      "status": "scheduled",
       "style": "seed-catalog",
-      "style_idea": "Vintage seed-catalog illustration: engraved botanical plates, labels, peanut plant pegging into soil."
+      "style_idea": "Vintage seed-catalog illustration: engraved botanical plates, labels, peanut plant pegging into soil.",
+      "title": "Peanuts Aren't Nuts. And They Grow Underground 🥜 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day62.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=2035929973221574153",
+      "engine": "engine/styles/day62_seedcatalog.py"
     },
     {
       "day": 63,
