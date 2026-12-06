@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Harvard is older than calculus.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And wait until you see the last date.", "pause": 0.15, "scene": {"type": "tease"}},
+  {"text": "Harvard was founded in sixteen thirty-six.", "caption": "Harvard was founded in 1636.", "pause": 0.15, "scene": {"type": "founded"}},
+  {"text": "Isaac Newton began working out calculus around sixteen sixty-six, in his early twenties.", "caption": "Isaac Newton began working out calculus around 1666, in his early twenties.", "pause": 0.15, "scene": {"type": "newton"}},
+  {"text": "Gottfried Leibniz worked it out separately, and published first, in sixteen eighty-four.", "caption": "Gottfried Leibniz worked it out separately, and published first, in 1684.", "pause": 0.15, "scene": {"type": "leibniz"}},
+  {"text": "And Newton's own book on his method? Printed in seventeen thirty-six.", "caption": "And Newton's own book on his method? Printed in 1736.", "pause": 0.15, "scene": {"type": "book"}},
+  {"text": "A full century after Harvard was founded.", "pause": 0.2, "scene": {"type": "century"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
