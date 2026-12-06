@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.07,
+ "lines": [
+  {"text": "Starfish have no brain. And no blood.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And the way they eat is even weirder.", "pause": 0.15, "scene": {"type": "tease"}},
+  {"text": "Instead of a brain, a ring of nerves circles the mouth, with a nerve down every arm.", "pause": 0.15, "scene": {"type": "nerves"}},
+  {"text": "Instead of blood, they pump seawater through their bodies.", "pause": 0.15, "scene": {"type": "water"}},
+  {"text": "At the tip of each arm sits a simple eye that senses light and shadow.", "pause": 0.15, "scene": {"type": "eyes"}},
+  {"text": "Lose an arm? Many can grow it back.", "pause": 0.15, "scene": {"type": "regrow"}},
+  {"text": "And to eat, it pushes its stomach out of its body, onto its food.", "pause": 0.2, "scene": {"type": "eat"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
