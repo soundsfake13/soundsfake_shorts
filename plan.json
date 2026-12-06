@@ -1001,9 +1001,14 @@
    "topic": "Harvard is older than calculus",
    "hook": "Harvard is older than calculus.",
    "facts": "Harvard founded 1636; Newton and Leibniz developed calculus 1660s–1680s.",
-   "status": "planned",
-   "style": "chalkboard-math",
-   "style_idea": "Dusty chalkboard with equations being written, a timeline arrow, 1636 vs 1666 chalk stamps."
+   "status": "scheduled",
+   "style": "quadrille-notebook",
+   "style_idea": "Dusty chalkboard with equations being written, a timeline arrow, 1636 vs 1666 chalk stamps.",
+   "title": "Harvard Is Older Than Calculus 📐 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day65.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2299663501126122515",
+   "engine": "engine/styles/day65_quadrille.py",
+   "style_note": "Brief was chalkboard-math; day 56 already used a chalkboard, so this is a fountain-pen quadrille notebook instead."
   },
   {
    "day": 66,
