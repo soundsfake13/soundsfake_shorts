@@ -986,9 +986,13 @@
    "topic": "Starfish have no brain and no blood",
    "hook": "Starfish have no brain. And no blood.",
    "facts": "Sea stars use a nerve net and water vascular system (seawater) instead of blood; can regrow arms (NOAA).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "tidepool-mosaic",
-   "style_idea": "Tide-pool tile mosaic: tessera textures, star shapes, water ripples as mosaic shimmer."
+   "style_idea": "Tide-pool tile mosaic: tessera textures, star shapes, water ripples as mosaic shimmer.",
+   "title": "This Animal Has No Brain. And No Blood. ⭐ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day64.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2347009060160781551",
+   "engine": "engine/styles/day64_tidepool.py"
   },
   {
    "day": 65,
