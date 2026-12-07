@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "Rats laugh when you tickle them.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "But you'll never hear it. And the last part is even stranger.", "pause": 0.15, "scene": {"type": "tease"}},
+  {"text": "Their giggle is around fifty kilohertz. Way too high for human ears.", "caption": "Their giggle is around 50 kHz. Way too high for human ears.", "pause": 0.15, "scene": {"type": "freq"}},
+  {"text": "Scientists in Berlin tickled rats and recorded every giggle.", "pause": 0.15, "scene": {"type": "record"}},
+  {"text": "The rats chased the tickling hand, and begged for more.", "pause": 0.15, "scene": {"type": "chase"}},
+  {"text": "Some even did joy jumps: happy little leaps into the air.", "pause": 0.15, "scene": {"type": "jump"}},
+  {"text": "The strangest part? Scared rats, under bright lights, barely laugh at all.", "pause": 0.2, "scene": {"type": "scared"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
