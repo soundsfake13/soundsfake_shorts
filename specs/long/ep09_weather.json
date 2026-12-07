@@ -1,0 +1,838 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "One winter morning, the temperature in a small American town jumped twenty-seven degrees Celsius. In two minutes.",
+   "scene": {
+    "type": "spike",
+    "mode": "hook",
+    "lines": [
+     "+27 °C",
+     "IN 2 MINUTES"
+    ]
+   },
+   "caption": "One winter morning, the temperature in a small American town jumped 27 degrees Celsius. In 2 minutes."
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll know how one ordinary hurricane can release more energy than every power plant on Earth combined.",
+   "scene": {
+    "type": "hurricane",
+    "mode": "tease",
+    "lines": [
+     "ONE HURRICANE…",
+     "VS EVERY POWER PLANT"
+    ]
+   }
+  },
+  {
+   "text": "The sky outside your window might look calm. But our planet's weather can do things that sound completely made up. Today, ten of the most extreme weather records ever measured.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "10 WEATHER RECORDS",
+     "THAT SOUND FAKE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 116,
+    "y": 440
+   }
+  },
+  {
+   "text": "Every one is real, and checked. Sources are in the description. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "ALL REAL.",
+     "ALL CHECKED."
+    ],
+    "sub": "SOURCES IN THE DESCRIPTION",
+    "size": 120
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "CLOUDS ARE HEAVY",
+    "sub": "The weight of a cloud"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Look at a fluffy white cloud. It seems lighter than air.",
+   "scene": {
+    "type": "cloud",
+    "mode": "float"
+   }
+  },
+  {
+   "text": "But the U.S. Geological Survey did the math for a typical puffy cloud, about one kilometer wide, one kilometer long, and one kilometer tall.",
+   "scene": {
+    "type": "cloud",
+    "mode": "cube"
+   },
+   "caption": "But the U.S. Geological Survey did the math for a typical puffy cloud, about 1 kilometer wide, 1 kilometer long, and 1 kilometer tall."
+  },
+  {
+   "text": "Inside, it holds tiny water droplets that weigh about five hundred thousand kilograms. Half a million kilos, floating over your head.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 500000,
+    "label": "KILOGRAMS OF WATER",
+    "note": "IN ONE PUFFY CLOUD",
+    "secs": 2.4
+   },
+   "caption": "Inside, it holds tiny water droplets that weigh about 500,000 kilograms. Half a million kilos, floating over your head."
+  },
+  {
+   "text": "That's roughly the weight of a hundred elephants.",
+   "scene": {
+    "type": "cloud",
+    "mode": "elephants"
+   }
+  },
+  {
+   "text": "It stays up because those droplets are incredibly small, and spread out through a billion cubic meters of air.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "TINY DROPLETS,",
+     "SPREAD VERY THIN"
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "caption": "It stays up because those droplets are incredibly small, and spread out through 1 billion cubic meters of air."
+  },
+  {
+   "text": "So the next time it rains, remember: all that water was hanging right over your head, the whole time.",
+   "scene": {
+    "type": "cloud",
+    "mode": "rain"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THE ICE BALL FROM THE SKY",
+    "sub": "Record hail"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "On July twenty-third, twenty ten, a thunderstorm hit the small town of Vivian, South Dakota.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     20,
+     -40
+    ],
+    "lat": 44.3,
+    "lon": -100.3,
+    "mark": [
+     44.3,
+     -100.3
+    ],
+    "marklabel": "VIVIAN, SOUTH DAKOTA"
+   },
+   "caption": "On July 23, 2010, a thunderstorm hit the small town of Vivian, South Dakota."
+  },
+  {
+   "text": "One of the hailstones that fell was twenty centimeters across. Eight inches.",
+   "scene": {
+    "type": "hail",
+    "mode": "ruler"
+   },
+   "caption": "One of the hailstones that fell was 20 centimeters across. 8 inches."
+  },
+  {
+   "text": "It weighed eight hundred and eighty grams. Almost as heavy as a liter bottle of water, dropping out of the sky.",
+   "scene": {
+    "type": "hail",
+    "mode": "weight"
+   },
+   "caption": "It weighed 880 grams. Almost as heavy as a liter bottle of water, dropping out of the sky."
+  },
+  {
+   "text": "And it was probably even bigger in the sky. It had already partly melted by the time anyone measured it.",
+   "scene": {
+    "type": "hail",
+    "mode": "melt"
+   }
+  },
+  {
+   "text": "It's still the biggest hailstone ever officially measured in the United States.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "BIGGEST U.S. HAILSTONE"
+    ],
+    "stamp": "RECORD"
+   }
+  },
+  {
+   "text": "And the heaviest one on record worldwide? One point zero two kilograms, in Bangladesh, in nineteen eighty-six.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 1.02,
+    "fmt": "f2",
+    "suffix": " KG",
+    "label": "HEAVIEST HAILSTONE EVER",
+    "note": "BANGLADESH, 1986",
+    "secs": 1.6
+   },
+   "caption": "And the heaviest one on record worldwide? 1.02 kilograms, in Bangladesh, in 1986.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "TWENTY-NINE METERS OF SNOW",
+    "sub": "Mount Baker, Washington"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Mount Baker, in Washington State, has a ski area with a famous record.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     44.3,
+     -100.3
+    ],
+    "lat": 48.8,
+    "lon": -121.7,
+    "mark": [
+     48.8,
+     -121.7
+    ],
+    "marklabel": "MOUNT BAKER"
+   }
+  },
+  {
+   "text": "In the winter of nineteen ninety-eight to ninety-nine, it got one thousand one hundred and forty inches of snow. That's about twenty-nine meters.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 1140,
+    "label": "INCHES OF SNOW",
+    "note": "≈ 29 METERS · IN ONE SEASON",
+    "secs": 2.4
+   },
+   "caption": "In the winter of 1998 to 1999, it got 1,140 inches of snow. That's about 29 meters."
+  },
+  {
+   "text": "That beat the old record from Paradise, on Mount Rainier, which got one thousand one hundred and twenty-two inches in the winter of nineteen seventy-one to seventy-two.",
+   "scene": {
+    "type": "compare",
+    "left": [
+     "RAINIER 1971–72"
+    ],
+    "lv": 1122,
+    "lt": "1,122 IN",
+    "right": [
+     "BAKER 1998–99"
+    ],
+    "rv": 1140,
+    "rt": "1,140 IN"
+   },
+   "caption": "That beat the old record from Paradise, on Mount Rainier, which got 1,122 inches in the winter of 1971 to 1972."
+  },
+  {
+   "text": "If none of it had melted or packed down, the pile would stand taller than an eight-story building.",
+   "scene": {
+    "type": "snow"
+   }
+  },
+  {
+   "text": "The U.S. weather agency, NOAA, declared it a record for snowfall in a single season.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "29 METERS",
+     "IN ONE WINTER"
+    ],
+    "stamp": "RECORD"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "RAIN OVER YOUR HEAD",
+    "sub": "The wettest day ever measured"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In January nineteen sixty-six, a tropical cyclone named Denise passed over La Réunion, a volcanic island in the Indian Ocean.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     0,
+     20
+    ],
+    "lat": -21.2,
+    "lon": 55.7,
+    "mark": [
+     -21.2,
+     55.7
+    ],
+    "marklabel": "LA RÉUNION"
+   },
+   "caption": "In January 1966, a tropical cyclone named Denise passed over La Réunion, a volcanic island in the Indian Ocean."
+  },
+  {
+   "text": "In just twenty-four hours, a spot called Foc-Foc got one thousand eight hundred and twenty-five millimeters of rain.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 1825,
+    "label": "MILLIMETERS OF RAIN",
+    "note": "IN 24 HOURS · WORLD RECORD",
+    "secs": 2.2
+   },
+   "caption": "In just 24 hours, a spot called Foc-Foc got 1,825 millimeters of rain."
+  },
+  {
+   "text": "That's one point eight meters of water. More than the height of most adults.",
+   "scene": {
+    "type": "rain"
+   },
+   "caption": "That's 1.8 meters of water. More than the height of most adults."
+  },
+  {
+   "text": "Many cities don't get that much rain in an entire year.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "A YEAR OF RAIN",
+     "FOR MANY CITIES — IN ONE DAY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 90
+   }
+  },
+  {
+   "text": "If it had nowhere to drain, after one single day, the water would be over most people's heads.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "1.8 METERS OF RAIN",
+     "IN ONE DAY"
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "COLDER THAN DRY ICE",
+    "sub": "The coldest place on Earth"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "The coldest air temperature ever measured by a weather station: minus eighty-nine point two degrees Celsius, at Vostok Station in Antarctica, in nineteen eighty-three.",
+   "scene": {
+    "type": "thermo",
+    "mode": "vostok"
+   },
+   "caption": "The coldest air temperature ever measured by a weather station: −89.2 °C, at Vostok Station in Antarctica, in 1983."
+  },
+  {
+   "text": "And it happened in July, in the middle of the dark Antarctic winter.",
+   "scene": {
+    "type": "globe",
+    "mode": "spinS",
+    "lat": -70,
+    "lon": 100,
+    "mark": [
+     -78.5,
+     106.8
+    ],
+    "marklabel": "VOSTOK STATION"
+   }
+  },
+  {
+   "text": "That's colder than dry ice, which turns straight into gas at about minus seventy-eight.",
+   "scene": {
+    "type": "thermo",
+    "mode": "dryice"
+   },
+   "caption": "That's colder than dry ice, which turns straight into gas at about −78 °C."
+  },
+  {
+   "text": "But satellites found somewhere even colder.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     -40,
+     60
+    ],
+    "lat": -62,
+    "lon": 60,
+    "mark": [
+     -81,
+     60
+    ],
+    "marklabel": "EAST ANTARCTIC PLATEAU"
+   }
+  },
+  {
+   "text": "On the high East Antarctic Plateau, during the long polar night, the snow surface can reach minus ninety-eight degrees Celsius.",
+   "scene": {
+    "type": "thermo",
+    "mode": "sat"
+   },
+   "caption": "On the high East Antarctic Plateau, during the long polar night, the snow surface can reach −98 °C."
+  },
+  {
+   "text": "Scientists say that's about as cold as it's possible to get at Earth's surface.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ABOUT AS COLD",
+     "AS EARTH'S SURFACE GETS"
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE TWO-MINUTE HEATWAVE",
+    "sub": "Spearfish, South Dakota"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Now, back to that town from the start. Spearfish, South Dakota. January twenty-second, nineteen forty-three.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     -20,
+     40
+    ],
+    "lat": 44.5,
+    "lon": -103.9,
+    "mark": [
+     44.5,
+     -103.9
+    ],
+    "marklabel": "SPEARFISH · JAN 22, 1943"
+   },
+   "caption": "Now, back to that town from the start. Spearfish, South Dakota. January 22, 1943."
+  },
+  {
+   "text": "At seven thirty in the morning, it was minus twenty degrees Celsius.",
+   "scene": {
+    "type": "spike",
+    "mode": "s1"
+   },
+   "caption": "At 7:30 in the morning, it was −20 °C."
+  },
+  {
+   "text": "Two minutes later, it was plus seven. A jump of twenty-seven degrees.",
+   "scene": {
+    "type": "spike",
+    "mode": "s2"
+   },
+   "caption": "2 minutes later, it was +7. A jump of 27 degrees."
+  },
+  {
+   "text": "By nine o'clock, it reached twelve degrees. Then, in just twenty-seven minutes, it crashed all the way back down to minus twenty.",
+   "scene": {
+    "type": "spike",
+    "mode": "s3"
+   },
+   "caption": "By 9 o'clock, it reached 12 degrees. Then, in just 27 minutes, it crashed all the way back down to −20."
+  },
+  {
+   "text": "The swings were so sudden that plate glass windows cracked, and drivers couldn't see through their frosted windshields.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "WINDOWS CRACKED"
+    ],
+    "stamp": "TRUE"
+   }
+  },
+  {
+   "text": "It's often called a world record for the fastest temperature rise.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "−20 → +7 °C",
+     "IN 2 MINUTES"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "ONE FLASH, 829 KILOMETERS",
+    "sub": "The megaflash"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Lightning heats the air around it to temperatures hotter than the surface of the Sun.",
+   "scene": {
+    "type": "bolt",
+    "mode": "sun"
+   }
+  },
+  {
+   "text": "But some flashes don't just strike down. They stretch sideways, across the sky. Scientists call them megaflashes.",
+   "scene": {
+    "type": "bolt",
+    "mode": "side"
+   }
+  },
+  {
+   "text": "In October twenty seventeen, one single flash stretched from eastern Texas to near Kansas City.",
+   "scene": {
+    "type": "bolt",
+    "mode": "map"
+   },
+   "caption": "In October 2017, one single flash stretched from eastern Texas to near Kansas City."
+  },
+  {
+   "text": "Eight hundred and twenty-nine kilometers. Five hundred and fifteen miles. In one flash.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 829,
+    "label": "KILOMETERS · ONE FLASH",
+    "note": "≈ 515 MILES",
+    "secs": 2.0
+   },
+   "caption": "829 kilometers. 515 miles. In one flash."
+  },
+  {
+   "text": "The old record, set in twenty twenty, was seven hundred and sixty-eight kilometers. This one beat it by sixty-one.",
+   "scene": {
+    "type": "compare",
+    "left": [
+     "2020 RECORD"
+    ],
+    "lv": 768,
+    "lt": "768 KM",
+    "right": [
+     "2017 FLASH"
+    ],
+    "rv": 829,
+    "rt": "829 KM"
+   },
+   "caption": "The old record, set in 2020, was 768 kilometers. This one beat it by 61."
+  },
+  {
+   "text": "The World Meteorological Organization certified it in twenty twenty-five, using weather satellites.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "LONGEST FLASH EVER"
+    ],
+    "stamp": "CERTIFIED"
+   },
+   "caption": "The World Meteorological Organization certified it in 2025, using weather satellites."
+  },
+  {
+   "text": "And another flash, over Uruguay and Argentina, lasted seventeen seconds. Try counting that out loud. One flash.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 17.1,
+    "fmt": "f1",
+    "suffix": " S",
+    "label": "ONE LIGHTNING FLASH",
+    "note": "URUGUAY & ARGENTINA, 2020",
+    "secs": 3.0
+   },
+   "caption": "And another flash, over Uruguay and Argentina, lasted 17 seconds. Try counting that out loud. One flash.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "FIRE THAT MAKES ITS OWN STORM",
+    "sub": "Pyrocumulonimbus"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Huge wildfires can do something terrifying. They can create their own weather.",
+   "scene": {
+    "type": "fire",
+    "mode": "glow"
+   }
+  },
+  {
+   "text": "The heat pushes smoke and air up so hard that a towering storm cloud can grow on top. It even has a name: pyrocumulonimbus.",
+   "scene": {
+    "type": "fire",
+    "mode": "cloud"
+   }
+  },
+  {
+   "text": "In July twenty eighteen, during the Carr Fire in California, a giant spinning vortex of fire and smoke formed beneath one of those clouds.",
+   "scene": {
+    "type": "fire",
+    "mode": "vortex"
+   },
+   "caption": "In July 2018, during the Carr Fire in California, a giant spinning vortex of fire and smoke formed beneath one of those clouds."
+  },
+  {
+   "text": "Its winds reached about two hundred and thirty kilometers per hour. As strong as a powerful tornado.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 230,
+    "label": "KM/H · INSIDE A FIRE VORTEX",
+    "note": "≈ 143 MPH · EF-3 TORNADO STRENGTH",
+    "secs": 1.8
+   },
+   "caption": "Its winds reached about 230 kilometers per hour. As strong as a powerful tornado."
+  },
+  {
+   "text": "And it reached more than five kilometers up into the sky.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "A TORNADO",
+     "MADE BY FIRE"
+    ],
+    "stamp": "TRUE"
+   },
+   "caption": "And it reached more than 5 kilometers up into the sky."
+  },
+  {
+   "text": "And scientists still can't reliably forecast when fire storms like this will form.",
+   "scene": {
+    "type": "fire",
+    "mode": "vortex"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "THE FASTEST WIND EVER",
+    "sub": "Barrow Island, Australia"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "April tenth, nineteen ninety-six. Tropical Cyclone Olivia swept over Barrow Island, off the coast of Western Australia.",
+   "scene": {
+    "type": "globe",
+    "mode": "fly",
+    "from": [
+     0,
+     80
+    ],
+    "lat": -20.8,
+    "lon": 115.4,
+    "mark": [
+     -20.8,
+     115.4
+    ],
+    "marklabel": "BARROW ISLAND"
+   },
+   "caption": "April 10, 1996. Tropical Cyclone Olivia swept over Barrow Island, off the coast of Western Australia."
+  },
+  {
+   "text": "The instruments there recorded a single gust of four hundred and eight kilometers per hour.",
+   "scene": {
+    "type": "wind",
+    "mode": "gauge"
+   },
+   "caption": "The instruments there recorded a single gust of 408 kilometers per hour."
+  },
+  {
+   "text": "That's about four times faster than cars on a highway.",
+   "scene": {
+    "type": "compare",
+    "left": [
+     "HIGHWAY"
+    ],
+    "lv": 100,
+    "lt": "100 KM/H",
+    "right": [
+     "OLIVIA'S GUST"
+    ],
+    "rv": 408,
+    "rt": "408 KM/H"
+   }
+  },
+  {
+   "text": "It's even faster than the cutoff for the top rating on the tornado scale, E F five.",
+   "scene": {
+    "type": "wind",
+    "mode": "ef5"
+   },
+   "caption": "It's even faster than the cutoff for the top rating on the tornado scale, EF5."
+  },
+  {
+   "text": "At first, experts suspected the reading was a mistake. It was checked, and it still stands as the world record for a wind gust, outside of tornadoes.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "408 KM/H"
+    ],
+    "stamp": "VERIFIED"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "And number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "THE ENGINE IN THE SKY",
+    "sub": "The power of one hurricane"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Finally, the one I promised. A hurricane is a giant heat engine.",
+   "scene": {
+    "type": "hurricane",
+    "mode": "spin"
+   }
+  },
+  {
+   "text": "It pulls warm, moist air up from the ocean. That moisture turns into clouds and rain, and releases enormous amounts of heat.",
+   "scene": {
+    "type": "hurricane",
+    "mode": "rain"
+   }
+  },
+  {
+   "text": "NOAA's hurricane scientists estimated how much. For an average hurricane: about six hundred trillion watts.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 600,
+    "label": "TRILLION WATTS OF HEAT",
+    "note": "ONE AVERAGE HURRICANE",
+    "secs": 2.0
+   },
+   "caption": "NOAA's hurricane scientists estimated how much. For an average hurricane: about 600 trillion watts."
+  },
+  {
+   "text": "That's the heat released by all the rain it makes, every single second, for as long as the storm keeps going.",
+   "scene": {
+    "type": "hurricane",
+    "mode": "rain2"
+   }
+  },
+  {
+   "text": "When they did the math, that was about two hundred times all the electricity-generating capacity on Earth.",
+   "scene": {
+    "type": "hurricane",
+    "mode": "plants"
+   },
+   "caption": "When they did the math, that was about 200 times all the electricity-generating capacity on Earth."
+  },
+  {
+   "text": "And only a tiny part of that energy goes into the winds. Even so, the winds alone match about half of it.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "ONE STORM",
+     "> EVERY POWER PLANT"
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Quick recap. A cloud as heavy as a hundred elephants. A hailstone bigger than your hand. Twenty-nine meters of snow.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "100-ELEPHANT CLOUD",
+     "20 CM HAILSTONE",
+     "29 M OF SNOW"
+    ]
+   },
+   "caption": "Quick recap. A cloud as heavy as a hundred elephants. A hailstone bigger than your hand. 29 meters of snow."
+  },
+  {
+   "text": "Rain over your head in a day. Minus ninety-eight degrees. Plus twenty-seven in two minutes.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "1.8 M OF RAIN IN A DAY",
+     "−98 °C",
+     "+27 °C IN 2 MINUTES"
+    ]
+   },
+   "caption": "Rain over your head in a day. −98 degrees. +27 in 2 minutes."
+  },
+  {
+   "text": "An eight hundred and twenty-nine kilometer flash. A tornado made of fire. Four hundred and eight kilometer per hour wind. And a storm stronger than every power plant.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "829 KM LIGHTNING",
+     "A FIRE TORNADO",
+     "408 KM/H WIND",
+     "HURRICANE POWER"
+    ]
+   },
+   "caption": "An 829 km flash. A tornado made of fire. 408 km/h wind. And a storm stronger than every power plant.",
+   "pause": 0.5
+  },
+  {
+   "text": "Which one sounded the most fake? Tell me in the comments. A new deep dive comes out every Tuesday and Friday. See you in the next one.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.2
+   }
+  }
+ ]
+}
