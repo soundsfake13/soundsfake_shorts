@@ -1,0 +1,59 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "text": "The fax machine is older than the telephone.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "Not by a year. By thirty-three. And how it worked is even stranger.",
+   "caption": "Not by a year. By 33. And how it worked is even stranger.",
+   "pause": 0.15,
+   "scene": {
+    "type": "gap"
+   }
+  },
+  {
+   "text": "In eighteen forty-three, Scottish clockmaker Alexander Bain patented it.",
+   "caption": "In 1843, Scottish clockmaker Alexander Bain patented it.",
+   "pause": 0.15,
+   "scene": {
+    "type": "patent"
+   }
+  },
+  {
+   "text": "By the eighteen sixties, France ran a public fax line from Paris to Lyon.",
+   "caption": "By the 1860s, France ran a public fax line from Paris to Lyon.",
+   "pause": 0.15,
+   "scene": {
+    "type": "line"
+   }
+  },
+  {
+   "text": "The telephone? Bell patented it in eighteen seventy-six.",
+   "caption": "The telephone? Bell patented it in 1876.",
+   "pause": 0.15,
+   "scene": {
+    "type": "phone"
+   }
+  },
+  {
+   "text": "The strange part: it ran on clocks. Two pendulums swung in time, scanning line by line.",
+   "pause": 0.2,
+   "scene": {
+    "type": "pendulums"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end",
+    "click_at": 0.45
+   }
+  }
+ ]
+}
