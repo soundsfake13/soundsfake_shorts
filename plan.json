@@ -1017,9 +1017,14 @@
    "topic": "Rats laugh when tickled",
    "hook": "Rats laugh when you tickle them.",
    "facts": "Jaak Panksepp: rats emit ~50 kHz ultrasonic 'laughter' chirps when tickled; 2016 Science study (Ishiyama & Brecht).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "ultrasound-lab",
-   "style_idea": "Clean lab oscilloscope: green ultrasonic waveforms, spectrogram bars, cute rat icons."
+   "style_idea": "Clean lab oscilloscope: green ultrasonic waveforms, spectrogram bars, cute rat icons.",
+   "title": "Rats Laugh When You Tickle Them 🐀 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day66.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-6745230362047265804",
+   "engine": "engine/styles/day66_hifi.py",
+   "style_note": "Brief was an oscilloscope lab; day 48 already used an oscilloscope, so this is a 1970s hi-fi console instead."
   },
   {
    "day": 67,
