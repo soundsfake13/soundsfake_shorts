@@ -1033,9 +1033,13 @@
    "topic": "The fax machine is older than the telephone",
    "hook": "The fax machine was invented before the telephone.",
    "facts": "Alexander Bain patented a facsimile device in 1843; Bell's telephone patent 1876.",
-   "status": "planned",
-   "style": "telegraph-print",
-   "style_idea": "Victorian telegraph print: brass, ticker tape, line engraving, pages scanning line by line."
+   "status": "scheduled",
+   "style": "telegraph-engraving",
+   "style_idea": "Victorian telegraph print: brass, ticker tape, line engraving, pages scanning line by line.",
+   "title": "The Fax Machine Is Older Than the Telephone 📠 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day67.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=2881240286559881375",
+   "engine": "engine/styles/day67_telegraph.py"
   },
   {
    "day": 68,
