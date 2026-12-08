@@ -1063,9 +1063,14 @@
    "topic": "Male seahorses give birth",
    "hook": "In seahorses, the dads give birth.",
    "facts": "Females deposit eggs in the male's brood pouch; he fertilizes, carries and births them.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "coral-watercolor",
-   "style_idea": "Soft wet watercolor reef: blooms of pigment, seahorse dad with pouch, babies released as dots."
+   "style_idea": "Soft wet watercolor reef: blooms of pigment, seahorse dad with pouch, babies released as dots.",
+   "title": "In Seahorses, the DADS Give Birth 🌊 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day69.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7264267117315863084",
+   "engine": "engine/styles/day69_saltreef.py",
+   "style_note": "Watercolour was used on days 19 and 53 (white paper), so this is a dark-ground salt-and-gouache reef. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 70,
