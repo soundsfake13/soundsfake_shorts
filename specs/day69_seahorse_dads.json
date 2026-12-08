@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {"text": "In seahorses, the dads give birth.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And wait until you see the actual birth.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Mom puts her eggs into a pouch on his belly.", "pause": 0.12, "scene": {"type": "eggs"}},
+  {"text": "He fertilizes them inside, and carries them for two to four weeks.", "caption": "He fertilizes them inside, and carries them for 2 to 4 weeks.", "pause": 0.12, "scene": {"type": "carry"}},
+  {"text": "His body even adjusts the water inside the pouch.", "pause": 0.12, "scene": {"type": "water"}},
+  {"text": "Then come the contractions.", "pause": 0.08, "scene": {"type": "push"}},
+  {"text": "He pumps out up to a thousand babies at once!", "caption": "He pumps out up to 1,000 babies at once!", "pause": 0.15, "scene": {"type": "burst"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
