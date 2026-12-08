@@ -1048,9 +1048,13 @@
    "topic": "Horses can't vomit",
    "hook": "Horses can't throw up.",
    "facts": "Strong lower esophageal sphincter and stomach position make vomiting nearly impossible (vet sources).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "rodeo-poster",
-   "style_idea": "Western wanted-poster style: woodtype letters, paper stains, horse illustrations."
+   "style_idea": "Western wanted-poster style: woodtype letters, paper stains, horse illustrations.",
+   "title": "Horses Can't Throw Up. Not Won't. Can't. 🐴 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day68.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-4588469099758335656",
+   "engine": "engine/styles/day68_wanted.py"
   },
   {
    "day": 69,
