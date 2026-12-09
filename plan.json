@@ -1095,9 +1095,14 @@
    "topic": "Wasabi is usually horseradish",
    "hook": "The wasabi you've eaten probably wasn't wasabi.",
    "facts": "Most 'wasabi' outside Japan is horseradish + mustard + green dye; real wasabi is rare and expensive.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "sushi-menu",
-   "style_idea": "Japanese menu board: brush-like strokes, washi paper, sushi plates sliding like a conveyor."
+   "style_idea": "Japanese menu board: brush-like strokes, washi paper, sushi plates sliding like a conveyor.",
+   "title": "The Wasabi You've Eaten Probably Wasn't Wasabi 🍣 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day71.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-6491867906515580370",
+   "engine": "engine/styles/day71_kaiten.py",
+   "style_note": "Kaiten-counter (sushi bar menu pad + conveyor). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 72,
