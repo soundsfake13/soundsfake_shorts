@@ -1077,11 +1077,16 @@
    "date": "2026-12-10",
    "time": "19:00",
    "topic": "Lightning strikes Earth about 45 times every second",
-   "hook": "Lightning hits Earth about 45 times a second.",
+   "hook": "Lightning flashes about 45 times every second.",
    "facts": "NOAA/NASA: ~44 ± 5 flashes per second globally, ~1.4 billion per year (OTD satellite).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "storm-radar",
-   "style_idea": "Weather-radar map with green/yellow cells, flash counters ticking, globe with sparks."
+   "style_idea": "Weather-radar map with green/yellow cells, flash counters ticking, globe with sparks.",
+   "title": "Lightning Flashes 45 Times Every Second ⚡ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day70.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-5644777570186671293",
+   "engine": "engine/styles/day70_radarloop.py",
+   "style_note": "Wording changed from 'hits Earth' to 'flashes': only ~25% of flashes reach the ground, so the twist became the payoff. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 71,
