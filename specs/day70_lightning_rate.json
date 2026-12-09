@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Lightning flashes about forty-five times every second.", "caption": "Lightning flashes about 45 times every second.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And most of it never touches the ground.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "In nineteen twenty-five, scientists guessed a hundred flashes a second.", "caption": "In 1925, scientists guessed 100 flashes a second.", "pause": 0.12, "scene": {"type": "archive"}},
+  {"text": "Then satellites counted from space. The real average is about forty-four.", "caption": "Then satellites counted from space. The real average is about 44.", "pause": 0.12, "scene": {"type": "globe"}},
+  {"text": "That's more than a billion flashes every year.", "caption": "That's more than 1 billion flashes every year.", "pause": 0.12, "scene": {"type": "year"}},
+  {"text": "So where does it go? About three in four flashes stay inside the clouds.", "caption": "So where does it go? About 3 in 4 flashes stay inside the clouds.", "pause": 0.15, "scene": {"type": "inside"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
