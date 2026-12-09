@@ -1,0 +1,64 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "text": "The wasabi you've eaten probably wasn't wasabi.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "And the real thing comes with a deadline.",
+   "pause": 0.12,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "Outside Japan, that green paste is usually horseradish, mustard and green coloring.",
+   "pause": 0.12,
+   "scene": {
+    "type": "recipe"
+   }
+  },
+  {
+   "text": "Real wasabi is a knobbly stem that needs shade and cold, clean running water.",
+   "pause": 0.12,
+   "scene": {
+    "type": "plant"
+   }
+  },
+  {
+   "text": "It can take two years or more to grow, so it's rare and pricey.",
+   "caption": "It can take 2 years or more to grow, so it's rare and pricey.",
+   "pause": 0.12,
+   "scene": {
+    "type": "years"
+   }
+  },
+  {
+   "text": "Chefs grate it fresh, traditionally on sharkskin.",
+   "pause": 0.12,
+   "scene": {
+    "type": "grate"
+   }
+  },
+  {
+   "text": "And the deadline? Its kick fades in about fifteen minutes.",
+   "caption": "And the deadline? Its kick fades in about 15 minutes.",
+   "pause": 0.15,
+   "scene": {
+    "type": "fade"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end",
+    "click_at": 0.45
+   }
+  }
+ ]
+}
