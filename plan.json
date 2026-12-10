@@ -1127,9 +1127,14 @@
    "topic": "Platypuses glow under UV light",
    "hook": "Platypuses glow under UV light.",
    "facts": "2020 Mammalia study (Anich et al.): platypus fur biofluoresces blue-green under UV.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "blacklight",
-   "style_idea": "Blacklight poster: deep purple, neon cyan-green glowing fur, UV lamp sweeping."
+   "style_idea": "Blacklight poster: deep purple, neon cyan-green glowing fur, UV lamp sweeping.",
+   "title": "Platypuses Glow Under UV Light. Here's How We Found Out 🦆 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day73.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=7308824105744613850",
+   "engine": "engine/styles/day73_blacklight.py",
+   "style_note": "Blacklight-velvet poster with dual room-light/UV inks and a per-pixel UV field. Facts limited to preserved museum specimens (no live-animal claim); 'males and females' per Smithsonian. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 74,
