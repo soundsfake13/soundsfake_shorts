@@ -134,9 +134,17 @@
    "ep": 10,
    "date": "2026-12-11",
    "topic": "Food facts that sound fake",
-   "title": null,
+   "title": "This Bread Is 14,400 Years Old: 10 Food Facts That Sound Fake",
    "fact_ideas": "Ideas: honey never spoils (used in short — use others), apples float (25% air), peppers & capsaicin, chocolate once currency (Aztec cacao), ketchup history, carrots purple, nutmeg hallucinations (careful), saffron price, cheese oldest (Xiaohe 3,600 y), bread mold.",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep10.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep10.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=4296995350445838167",
+   "metricool_id": 462029741,
+   "spec": "specs/long/ep10_food.json",
+   "engine": "engine/long/ep10_food.py",
+   "duration": "8:29",
+   "facts": "Forced rhubarb you can hear (dark sheds, ~1 in/day, candlelight); saffron 3 threads/flower, 150-170 flowers/g, ~75,000/lb; chili heat deters mammals not birds (Nature 2001); grape plasma (PNAS 2019); vanilla hand-pollination by 12-yr-old Edmond Albius 1841; ~2M+ hives for almonds, 2/acre; avocado & extinct giant ground sloths (~13,000 y); Aztec cacao money (rabbit 30, turkey 100+) & counterfeit beans; 3,600-y kefir cheese, Xiaohe (Cell 2024); 14,400-y flatbread, Shubayqa 1, 4,000+ y before farming (PNAS 2018)"
   },
   {
    "ep": 11,
