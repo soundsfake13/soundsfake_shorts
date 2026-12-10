@@ -1,0 +1,16 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Napoleon wasn't short.", "pause": 0.14, "scene": {"type": "hook"}},
+  {"text": "So why does everyone think he was? Wait for the cartoon.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "He stood about five foot six or seven. Roughly one point seven metres.",
+   "caption": "He stood about 5'6\" or 5'7\". Roughly 1.7 metres.", "pause": 0.12, "scene": {"type": "measure"}},
+  {"text": "That's average, or even a little taller, for a Frenchman of his time.", "pause": 0.12, "scene": {"type": "lineup"}},
+  {"text": "The mix-up? A French inch was longer than an English inch.", "pause": 0.12, "scene": {"type": "inches"}},
+  {"text": "So his French five foot two sounded tiny in English.",
+   "caption": "So his French \"5 foot 2\" sounded tiny in English.", "pause": 0.12, "scene": {"type": "ledger"}},
+  {"text": "Then British cartoonists drew him tiny, as Little Boney. And it stuck.", "pause": 0.15, "scene": {"type": "boney"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.5}}
+ ]
+}
