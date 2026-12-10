@@ -1,0 +1,908 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "Cut a grape almost in half, put it in a microwave, and it can shoot out a glowing ball of plasma.",
+   "scene": {
+    "type": "hook",
+    "lines": [
+     "1 GRAPE + 1 MICROWAVE",
+     "= A BALL OF PLASMA"
+    ]
+   }
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll know about a piece of bread that was baked fourteen thousand four hundred years ago. Thousands of years before farming even existed.",
+   "scene": {
+    "type": "sketch",
+    "icon": "bread",
+    "mode": "tease",
+    "lines": [
+     "BREAD…",
+     "OLDER THAN FARMING"
+    ]
+   },
+   "caption": "And that's not even the wildest one. Before this video ends, you'll know about a piece of bread that was baked 14,400 years ago. Thousands of years before farming even existed."
+  },
+  {
+   "text": "The food in your kitchen hides stories that sound completely made up. From the spice rack, to the bread basket. Today, ten food facts that sound fake.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "10 FOOD FACTS",
+     "THAT SOUND FAKE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 116,
+    "y": 440
+   }
+  },
+  {
+   "text": "Every one is real, and checked. Sources are in the description. Let's eat.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "ALL REAL.",
+     "ALL CHECKED."
+    ],
+    "sub": "SOURCES IN THE DESCRIPTION",
+    "size": 120
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "THE PLANT YOU CAN HEAR GROWING",
+    "sub": "Forced rhubarb"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In Yorkshire, in the north of England, there's a small area nicknamed the Rhubarb Triangle.",
+   "scene": {
+    "type": "triangle"
+   }
+  },
+  {
+   "text": "Every winter, farmers move rhubarb plants into sheds that are completely dark. With no light, the stalks grow pale pink, tender and sweet.",
+   "scene": {
+    "type": "sketch",
+    "icon": "shed",
+    "mode": "dark",
+    "lines": [
+     "NO LIGHT.",
+     "AT ALL."
+    ]
+   }
+  },
+  {
+   "text": "And they shoot up fast. Sometimes about two and a half centimeters, an inch, in a single day.",
+   "scene": {
+    "type": "sketch",
+    "icon": "shed",
+    "mode": "grow",
+    "lines": [
+     "≈ 2.5 CM",
+     "IN ONE DAY"
+    ]
+   },
+   "caption": "And they shoot up fast. Sometimes about 2.5 centimeters, an inch, in a single day."
+  },
+  {
+   "text": "So fast that in a quiet shed, growers say you can actually hear it. Little pops and creaks, as the buds burst open.",
+   "scene": {
+    "type": "sketch",
+    "icon": "rhubarb",
+    "mode": "pop",
+    "notes": [
+     "pop!",
+     "creak…",
+     "pop!"
+    ]
+   }
+  },
+  {
+   "text": "This trick of growing rhubarb in the dark goes back more than two hundred years, to the early eighteen hundreds.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "GROWN IN THE DARK",
+     "SINCE THE EARLY 1800s"
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "caption": "This trick of growing rhubarb in the dark goes back more than 200 years, to the early 1800s."
+  },
+  {
+   "text": "The only light in there comes from candles, so the pickers can see what they're doing.",
+   "scene": {
+    "type": "sketch",
+    "icon": "shed",
+    "mode": "candle",
+    "lines": [
+     "PICKED BY",
+     "CANDLELIGHT"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THREE RED THREADS",
+    "sub": "Saffron"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Saffron is the most expensive spice in the world.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "SAFFRON"
+    ],
+    "stamp": "MOST EXPENSIVE SPICE"
+   }
+  },
+  {
+   "text": "It comes from a purple crocus flower. And each flower has just three tiny red threads.",
+   "scene": {
+    "type": "sketch",
+    "icon": "crocus",
+    "lines": [
+     "1 FLOWER",
+     "= 3 THREADS"
+    ]
+   },
+   "caption": "It comes from a purple crocus flower. And each flower has just 3 tiny red threads."
+  },
+  {
+   "text": "Every single thread is picked by hand.",
+   "scene": {
+    "type": "sketch",
+    "icon": "crocus",
+    "mode": "pick",
+    "notes": [
+     "by hand",
+     "one by one"
+    ]
+   }
+  },
+  {
+   "text": "To make just one gram of saffron, you need around one hundred and fifty to one hundred and seventy flowers.",
+   "scene": {
+    "type": "field"
+   },
+   "caption": "To make just 1 gram of saffron, you need around 150 to 170 flowers."
+  },
+  {
+   "text": "For one pound, that's about seventy-five thousand flowers. All picked by hand, three threads at a time.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 75000,
+    "label": "FLOWERS",
+    "note": "FOR ONE POUND OF SAFFRON",
+    "secs": 2.4
+   },
+   "caption": "For 1 pound, that's about 75,000 flowers. All picked by hand, 3 threads at a time.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "THE PEPPER THAT PICKS ITS FRIENDS",
+    "sub": "Why chilies are hot"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Why are chili peppers spicy? To protect themselves. But not from everyone.",
+   "scene": {
+    "type": "sketch",
+    "icon": "chili",
+    "lines": [
+     "WHY ARE",
+     "CHILIES HOT?"
+    ]
+   }
+  },
+  {
+   "text": "Capsaicin, the chemical that makes chilies burn, hits mammals. Mice, rats, and us.",
+   "scene": {
+    "type": "sketch",
+    "icon": "chili",
+    "mode": "mouse",
+    "notes": [
+     "mammals: OUCH!"
+    ]
+   }
+  },
+  {
+   "text": "But birds don't feel the burn at all.",
+   "scene": {
+    "type": "sketch",
+    "icon": "chili",
+    "mode": "bird",
+    "lines": [
+     "BIRDS FEEL…",
+     "NOTHING."
+    ]
+   }
+  },
+  {
+   "text": "Scientists studying wild chilies found out why that matters. Rodents chew the seeds and destroy them. Birds swallow the seeds whole, and drop them somewhere else, ready to grow.",
+   "scene": {
+    "type": "sketch",
+    "icon": "chili",
+    "mode": "both"
+   }
+  },
+  {
+   "text": "Birds even tend to drop the seeds under shrubs, where young chili plants have a better chance.",
+   "scene": {
+    "type": "sketch",
+    "icon": "chili",
+    "mode": "shrub",
+    "notes": [
+     "seeds land in shade",
+     "better start"
+    ]
+   }
+  },
+  {
+   "text": "That study was published in the journal Nature, back in two thousand one.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "PUBLISHED IN",
+     "NATURE, 2001"
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "caption": "That study was published in the journal Nature, back in 2001."
+  },
+  {
+   "text": "So the heat is a filter. It keeps out the animals that ruin its seeds, and lets in the ones that plant them.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE HEAT IS A FILTER",
+     "MAMMALS OUT. BIRDS IN."
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "GRAPES THAT MAKE PLASMA",
+    "sub": "Kitchen physics"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Back to that grape. People had been filming this trick for years, but nobody could properly explain it.",
+   "scene": {
+    "type": "sketch",
+    "icon": "grape",
+    "lines": [
+     "THE GRAPE",
+     "MYSTERY"
+    ]
+   }
+  },
+  {
+   "text": "Then, in twenty nineteen, a team of physicists cracked it.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "2019:",
+     "SOLVED"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 440
+   },
+   "caption": "Then, in 2019, a team of physicists cracked it."
+  },
+  {
+   "text": "A grape is mostly water, and it's just the right size to trap microwaves inside it, a bit like a flute traps sound.",
+   "scene": {
+    "type": "sketch",
+    "icon": "grape",
+    "mode": "waves",
+    "notes": [
+     "mostly water",
+     "traps the microwaves"
+    ]
+   }
+  },
+  {
+   "text": "It doesn't even need to be a cut grape. Two whole grapes touching do it too. So do beads of water gel, the same size.",
+   "scene": {
+    "type": "sketch",
+    "icon": "grape",
+    "mode": "two",
+    "lines": [
+     "NOT JUST GRAPES"
+    ]
+   }
+  },
+  {
+   "text": "When two grape halves touch, that trapped energy piles up into a tiny hot spot, right where they meet.",
+   "scene": {
+    "type": "sketch",
+    "icon": "grape",
+    "mode": "hotspot",
+    "lines": [
+     "ALL THE ENERGY",
+     "IN ONE SPOT"
+    ]
+   }
+  },
+  {
+   "text": "It gets so intense that it tears electrons off the salts in the grape's skin, and a flash of plasma bursts out.",
+   "scene": {
+    "type": "hook",
+    "lines": [
+     "SALT + ENERGY",
+     "= PLASMA"
+    ],
+    "mode": "big"
+   }
+  },
+  {
+   "text": "Please don't try this at home. It can damage your microwave.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "DON'T TRY IT AT HOME"
+    ],
+    "stamp": "SERIOUSLY",
+    "col": "red"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "THE BOY WHO SAVED VANILLA",
+    "sub": "Vanilla"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Vanilla is the second most expensive spice in the world, right after saffron.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "VANILLA:",
+     "#2 MOST EXPENSIVE SPICE"
+    ],
+    "accent": {
+     "1": 1
+    }
+   }
+  },
+  {
+   "text": "It comes from an orchid. And each flower opens for about a single day.",
+   "scene": {
+    "type": "sketch",
+    "icon": "orchid",
+    "notes": [
+     "opens for ~1 day",
+     "then it's gone"
+    ]
+   }
+  },
+  {
+   "text": "In Mexico, where vanilla comes from, a local bee pollinates it. But when people planted vanilla far away, the vines bloomed, and made almost no beans. The flowers just wilted, and fell off.",
+   "scene": {
+    "type": "sketch",
+    "icon": "orchid",
+    "mode": "bee",
+    "lines": [
+     "NO BEE…",
+     "NO BEANS"
+    ]
+   }
+  },
+  {
+   "text": "Then, in eighteen forty-one, on the island of Réunion in the Indian Ocean, a twelve-year-old enslaved boy named Edmond Albius found the trick.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "1841 · RÉUNION",
+     "A 12-YEAR-OLD BOY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104
+   },
+   "caption": "Then, in 1841, on the island of Réunion in the Indian Ocean, a 12-year-old enslaved boy named Edmond Albius found the trick."
+  },
+  {
+   "text": "With a tiny tool, he lifted a little flap inside the flower, and pressed the pollen in by hand.",
+   "scene": {
+    "type": "sketch",
+    "icon": "orchid",
+    "mode": "stick",
+    "notes": [
+     "lift the flap",
+     "press the pollen"
+    ]
+   }
+  },
+  {
+   "text": "His trick spread, and vanilla could finally be farmed far from Mexico. Today, most of the world's vanilla comes from Madagascar, Réunion's big neighbor.",
+   "scene": {
+    "type": "sketch",
+    "icon": "pods",
+    "lines": [
+     "HAND-POLLINATED",
+     "VANILLA"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE GREAT BEE ROAD TRIP",
+    "sub": "Almonds"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Almonds need bees. Without them, the blossoms don't become nuts.",
+   "scene": {
+    "type": "sketch",
+    "icon": "blossom",
+    "lines": [
+     "NO BEES?",
+     "NO ALMONDS."
+    ]
+   }
+  },
+  {
+   "text": "So every year, around February, beekeepers load their hives onto trucks and drive them to California's almond orchards. Some come from more than a thousand miles away.",
+   "scene": {
+    "type": "truck"
+   },
+   "caption": "So every year, around February, beekeepers load their hives onto trucks and drive them to California's almond orchards. Some come from more than 1,000 miles away."
+  },
+  {
+   "text": "Growers use about two hives for every acre of trees.",
+   "scene": {
+    "type": "sketch",
+    "icon": "hive",
+    "lines": [
+     "2 HIVES",
+     "PER ACRE"
+    ]
+   },
+   "caption": "Growers use about 2 hives for every acre of trees."
+  },
+  {
+   "text": "Add it all up, and it's roughly two million hives, or more.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 2000000,
+    "label": "BEEHIVES",
+    "note": "FOR ONE ALMOND BLOOM",
+    "secs": 2.4
+   },
+   "caption": "Add it all up, and it's roughly 2 million hives, or more."
+  },
+  {
+   "text": "Billions of bees, all working one bloom that lasts only a few weeks.",
+   "scene": {
+    "type": "bees"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "THE FRUIT THAT LOST ITS PARTNER",
+    "sub": "Avocados"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Look at an avocado seed. It's huge. Too big for almost any animal alive today to swallow whole. So why grow a seed like that?",
+   "scene": {
+    "type": "sketch",
+    "icon": "avocado",
+    "lines": [
+     "THAT SEED",
+     "IS HUGE"
+    ]
+   }
+  },
+  {
+   "text": "Many scientists think the avocado evolved for animals that don't exist anymore. Giants, like the giant ground sloth.",
+   "scene": {
+    "type": "sketch",
+    "icon": "avocado",
+    "mode": "ghost",
+    "notes": [
+     "giant ground sloth",
+     "(extinct)"
+    ]
+   }
+  },
+  {
+   "text": "They could gulp the fruit down, wander off, and drop the seed far from its parent tree.",
+   "scene": {
+    "type": "sketch",
+    "icon": "avocado",
+    "mode": "ghost",
+    "lines": [
+     "SWALLOW. WALK.",
+     "DROP THE SEED."
+    ]
+   }
+  },
+  {
+   "text": "But about thirteen thousand years ago, those giants disappeared.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "THE GIANTS"
+    ],
+    "stamp": "EXTINCT",
+    "col": "red"
+   },
+   "caption": "But about 13,000 years ago, those giants disappeared."
+  },
+  {
+   "text": "The avocado lost its delivery service. So who saved it? We did. Humans loved the fruit, and started planting the trees themselves. Without us, the avocado might have gone the way of the dodo.",
+   "scene": {
+    "type": "sketch",
+    "icon": "avocado",
+    "mode": "tree",
+    "lines": [
+     "NEW PARTNER:",
+     "HUMANS"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "MONEY THAT GREW ON TREES",
+    "sub": "Chocolate"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Long before chocolate bars, there were cacao beans. And for the Aztecs, those beans were money.",
+   "scene": {
+    "type": "sketch",
+    "icon": "cacao",
+    "lines": [
+     "CACAO BEANS",
+     "= MONEY"
+    ]
+   }
+  },
+  {
+   "text": "Thirty beans could buy you a rabbit. A turkey cost a hundred beans or more.",
+   "scene": {
+    "type": "menu",
+    "items": [
+     [
+      "1 RABBIT",
+      "30 BEANS"
+     ],
+     [
+      "1 TURKEY",
+      "100+ BEANS"
+     ]
+    ]
+   },
+   "caption": "30 beans could buy you a rabbit. A turkey cost 100 beans or more."
+  },
+  {
+   "text": "And wherever there's money, there's counterfeit money.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "WHERE THERE'S MONEY…",
+     "THERE'S FAKE MONEY"
+    ],
+    "accent": {
+     "1": 1
+    }
+   }
+  },
+  {
+   "text": "Some people shaped fake beans out of clay or wax. Others hollowed out real beans, and filled them with mud or sand.",
+   "scene": {
+    "type": "sketch",
+    "icon": "bean",
+    "mode": "fake",
+    "notes": [
+     "clay",
+     "wax",
+     "filled with sand"
+    ]
+   }
+  },
+  {
+   "text": "Imagine having to check your change for chocolate forgeries.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "CHOCOLATE COUNTERFEITERS"
+    ],
+    "stamp": "REAL",
+    "col": "green"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "CHEESE FROM THE BRONZE AGE",
+    "sub": "The oldest cheese"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In a desert in northwest China, archaeologists dug up an ancient cemetery called Shao-heh.",
+   "scene": {
+    "type": "sketch",
+    "icon": "desert",
+    "lines": [
+     "XIAOHE",
+     "CHINA"
+    ]
+   },
+   "caption": "In a desert in northwest China, archaeologists dug up an ancient cemetery called Xiaohe."
+  },
+  {
+   "text": "Some of the people buried there had little lumps of a strange white substance placed around their necks.",
+   "scene": {
+    "type": "sketch",
+    "icon": "cheese",
+    "mode": "lumps",
+    "notes": [
+     "white lumps",
+     "…what is it?"
+    ]
+   }
+  },
+  {
+   "text": "Those lumps were found back in the early two thousands. For years, nobody knew for sure what they were.",
+   "scene": {
+    "type": "sketch",
+    "icon": "cheese",
+    "mode": "lumps",
+    "lines": [
+     "FOUND IN",
+     "THE EARLY 2000s"
+    ]
+   },
+   "caption": "Those lumps were found back in the early 2000s. For years, nobody knew for sure what they were."
+  },
+  {
+   "text": "It was cheese. About three thousand six hundred years old.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "3,600 YEARS OLD"
+    ],
+    "stamp": "CHEESE"
+   },
+   "caption": "It was cheese. About 3,600 years old."
+  },
+  {
+   "text": "In twenty twenty-four, scientists read the DNA of its microbes. It was a kefir cheese, made with bacteria related to the ones in kefir today.",
+   "scene": {
+    "type": "sketch",
+    "icon": "cheese",
+    "mode": "dna",
+    "notes": [
+     "kefir cheese",
+     "microbes still readable"
+    ]
+   },
+   "caption": "In 2024, scientists read the DNA of its microbes. It was a kefir cheese, made with bacteria related to the ones in kefir today."
+  },
+  {
+   "text": "The dry desert kept it safe for thousands of years. It's the oldest cheese ever found.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE OLDEST CHEESE",
+     "EVER FOUND"
+    ],
+    "accent": {
+     "1": 1
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "And number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "BREAD OLDER THAN FARMING",
+    "sub": "The one I promised"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "And now, the one I promised.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE PAYOFF"
+    ],
+    "size": 130,
+    "y": 470
+   }
+  },
+  {
+   "text": "At an ancient site in northeastern Jordan, archaeologists dug into an old stone fireplace.",
+   "scene": {
+    "type": "sketch",
+    "icon": "fire",
+    "lines": [
+     "JORDAN",
+     "AN OLD FIREPLACE"
+    ]
+   }
+  },
+  {
+   "text": "Among the ashes were hundreds of burnt bits of food. And some tiny crumbs. Twenty-four of them went under the microscope.",
+   "scene": {
+    "type": "sketch",
+    "icon": "fire",
+    "mode": "crumbs",
+    "notes": [
+     "burnt crumbs",
+     "24 under the microscope"
+    ]
+   },
+   "caption": "Among the ashes were hundreds of burnt bits of food. And some tiny crumbs. 24 of them went under the microscope."
+  },
+  {
+   "text": "They were bread. A flatbread, baked about fourteen thousand four hundred years ago.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "14,400 YEARS OLD"
+    ],
+    "stamp": "BREAD"
+   },
+   "caption": "They were bread. A flatbread, baked about 14,400 years ago."
+  },
+  {
+   "text": "There was no yeast in it. The grains were ground, sifted and kneaded, then cooked on the fire. Flat, simple, and very, very old.",
+   "scene": {
+    "type": "sketch",
+    "icon": "bread",
+    "lines": [
+     "NO YEAST.",
+     "JUST FLATBREAD."
+    ]
+   }
+  },
+  {
+   "text": "The bakers weren't farmers. They were hunter-gatherers, called the Natufians. They ground wild grains, like einkorn wheat, barley and oats, and even mixed in roots from a wetland plant.",
+   "scene": {
+    "type": "sketch",
+    "icon": "bread",
+    "mode": "grains",
+    "notes": [
+     "wild einkorn",
+     "wild barley + oats",
+     "wetland roots"
+    ]
+   }
+  },
+  {
+   "text": "And here's the wild part. Farming didn't begin until at least four thousand years later.",
+   "scene": {
+    "type": "timeline"
+   },
+   "caption": "And here's the wild part. Farming didn't begin until at least 4,000 years later."
+  },
+  {
+   "text": "So people were baking bread long before anyone planted a single field. Bread came first.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "BREAD FIRST.",
+     "FARMING LATER."
+    ],
+    "stamp": "TRUE",
+    "col": "green"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. Rhubarb you can hear growing. Seventy-five thousand flowers for a pound of saffron. Chilies that only birds can handle.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "RHUBARB YOU CAN HEAR",
+     "75,000 FLOWERS = 1 LB",
+     "BIRD-ONLY CHILIES"
+    ]
+   },
+   "caption": "Quick recap. Rhubarb you can hear growing. 75,000 flowers for a pound of saffron. Chilies that only birds can handle."
+  },
+  {
+   "text": "Plasma from a grape. A twelve-year-old who saved vanilla. Two million beehives on the road.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "GRAPE PLASMA",
+     "THE BOY WHO SAVED VANILLA",
+     "2 MILLION BEEHIVES"
+    ]
+   },
+   "caption": "Plasma from a grape. A 12-year-old who saved vanilla. 2 million beehives on the road."
+  },
+  {
+   "text": "A fruit that lost its giants. Money made of chocolate. Cheese from the Bronze Age. And bread older than farming.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE AVOCADO'S LOST GIANTS",
+     "CHOCOLATE MONEY",
+     "3,600-YEAR-OLD CHEESE",
+     "BREAD BEFORE FARMING"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Which one sounded the most fake? Tell me in the comments. A new deep dive comes out every Tuesday and Friday. See you in the next one.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.2
+   }
+  }
+ ]
+}
