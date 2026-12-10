@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {"text": "Platypuses glow under ultraviolet light.", "caption": "Platypuses glow under UV light.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And how we found out is even stranger.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "In normal light, their fur looks plain brown.", "pause": 0.12, "scene": {"type": "normal"}},
+  {"text": "But under a UV lamp, it glows blue-green.", "pause": 0.14, "scene": {"type": "beam"}},
+  {"text": "Scientists studying glowing flying squirrels shone their UV light into a museum drawer.", "pause": 0.12, "scene": {"type": "drawer"}},
+  {"text": "The platypus specimens inside lit up too, males and females.", "pause": 0.12, "scene": {"type": "pair"}},
+  {"text": "Why do they glow? It's still a mystery.", "pause": 0.15, "scene": {"type": "mystery"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.5}}
+ ]
+}
