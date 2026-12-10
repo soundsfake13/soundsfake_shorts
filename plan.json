@@ -1111,9 +1111,14 @@
    "topic": "Napoleon was not short",
    "hook": "Napoleon wasn't short.",
    "facts": "About 5'7\" (~1.69 m), average or above for his era; myth from French inches and propaganda (Britannica).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "propaganda-cartoon",
-   "style_idea": "18th-century satirical etching (Gillray-like hatching but original), measuring tape, height chart."
+   "style_idea": "18th-century satirical etching (Gillray-like hatching but original), measuring tape, height chart.",
+   "title": "Napoleon Wasn't Short. So Why Do We Think He Was? 🎩 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day72.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7314446084116036794",
+   "engine": "engine/styles/day72_satire.py",
+   "style_note": "Satirical-print: hand-coloured etching c.1800 with generic mannequin figures (no likeness). Height given as 'about 5’6″ or 5’7″ / ~1.7 m' (sources range 1.68-1.7 m). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 73,
