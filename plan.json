@@ -1143,9 +1143,14 @@
    "topic": "Your stomach acid can dissolve metal",
    "hook": "Your stomach acid can dissolve a razor blade.",
    "facts": "Gastric acid pH ~1.5–3.5; 1997 study found razor blades degraded in stomach-acid simulation; lining renews constantly.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "chem-lab",
-   "style_idea": "Chemistry glassware lab: beakers, pH scale bar, bubbling acid, warning labels."
+   "style_idea": "Chemistry glassware lab: beakers, pH scale bar, bubbling acid, warning labels.",
+   "title": "Your Stomach Acid Can Dissolve a Razor Blade 🧪 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day74.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=1678409550523092246",
+   "engine": "engine/styles/day74_indicatorlab.py",
+   "style_note": "Indicator-lab: glossy chem bench, universal-indicator pH palette, corroding blade that snaps. Facts softened to the verified 1997 in-vitro result (63% weight after 24 h, brittle enough to snap); lining renewal given as 'every few days' (sources 3-6 days). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 75,
