@@ -1,0 +1,11 @@
+# Day 74 — Your stomach acid can dissolve a razor blade (sources checked 2026-12-11)
+
+- **Razor-blade test:** Li PK, Spittler C, Taylor CW, Sponseller D, Chung RS. "In vitro effects of simulated gastric juice on swallowed metal objects: implications for practical management." *Gastrointestinal Endoscopy* 1997;46(2):152-5. https://pubmed.ncbi.nlm.nih.gov/9283866/
+  — blades incubated in simulated gastric juice at 37 °C; "At 24 hours, the blades weighed 63% of the original weight"; "Within 24 hours double-edged blades become fragile and can be broken with a snare."
+- Culinary Lore, "Your Stomach Acid Can Dissolve a Razor Blade: True or False?" https://culinarylore.com/food-science:can-stomach-acid-dissolve-razor-blades/
+  — same study; blades "fragile and easily breakable within 24 hours, having only 63% of their original mass"; notes it was in vitro and it is unknown how long full dissolution takes (so the script says "can dissolve" and reports the measured one-day result); stomach acid pH 1 to 2; lining replaced about every three days.
+- **Acidity / protection:** StatPearls (NCBI Bookshelf NBK535425) https://www.ncbi.nlm.nih.gov/books/NBK535425/ — gastric content pH ~1.0; foveolar cells protect the stomach "by producing mucus and bicarbonate".
+- Britannica, Human digestive system — Gastric mucosa. https://www.britannica.com/science/human-digestive-system/Gastric-mucosa — mucus layer neutral at the wall, ~pH 2 at the lumen side; bicarbonate secreted into it.
+- Lumen Learning, "The Stomach" https://courses.lumenlearning.com/atd-herkimer-biologyofaging/chapter/the-stomach/ — bicarbonate-rich mucus barrier neutralizes acid; surface epithelium "completely replaced every 3 to 6 days".
+- **Lining renewal:** University of Alaska Fairbanks, Alaska Science Forum, "Why doesn't the stomach digest itself?" https://www.gi.alaska.edu/alaska-science-forum/why-doesnt-stomach-digest-itself — "completely replaces itself in three days"; HowStuffWorks https://science.howstuffworks.com/life/cellular-microscopic/does-body-really-replace-seven-years.htm — stomach lining cells last "only up to five days". (Sources vary 3–6 days → script says "every few days".)
+- Hydrochloric acid as the key ingredient: Alaska Science Forum and Lumen (both describe the stomach's HCl secretion).

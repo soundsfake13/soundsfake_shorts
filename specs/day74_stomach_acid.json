@@ -1,0 +1,66 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "Your stomach acid can dissolve a razor blade.",
+   "caption": "Your stomach acid can dissolve a razor blade.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "So why doesn't it dissolve you? Wait for it.",
+   "pause": 0.12,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "Its key ingredient: hydrochloric acid, at a pH of about one to two.",
+   "caption": "Its key ingredient: hydrochloric acid, at a pH of about 1 to 2.",
+   "pause": 0.12,
+   "scene": {
+    "type": "ph"
+   }
+  },
+  {
+   "text": "In a nineteen ninety-seven lab test, razor blades soaked in simulated stomach juice.",
+   "caption": "In a 1997 lab test, razor blades soaked in simulated stomach juice.",
+   "pause": 0.12,
+   "scene": {
+    "type": "lab"
+   }
+  },
+  {
+   "text": "After one day, they'd lost over a third of their weight, and could snap.",
+   "caption": "After 1 day, they'd lost over a third of their weight, and could snap.",
+   "pause": 0.14,
+   "scene": {
+    "type": "result"
+   }
+  },
+  {
+   "text": "So why are you fine? Mucus loaded with bicarbonate neutralizes the acid.",
+   "pause": 0.12,
+   "scene": {
+    "type": "mucus"
+   }
+  },
+  {
+   "text": "And your stomach lining replaces itself every few days.",
+   "pause": 0.14,
+   "scene": {
+    "type": "renew"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end",
+    "click_at": 0.45
+   }
+  }
+ ]
+}
