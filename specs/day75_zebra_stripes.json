@@ -1,0 +1,64 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "text": "Zebra stripes keep biting flies away.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "And how they do it is stranger. Wait for it.",
+   "pause": 0.12,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "In a twenty nineteen study, horse flies circled zebras and horses alike.",
+   "caption": "In a 2019 study, horse flies circled zebras and horses alike.",
+   "pause": 0.12,
+   "scene": {
+    "type": "circle"
+   }
+  },
+  {
+   "text": "But they landed on the zebras less than a quarter as often.",
+   "caption": "But they landed on the zebras less than 1/4 as often.",
+   "pause": 0.12,
+   "scene": {
+    "type": "bars"
+   }
+  },
+  {
+   "text": "Then scientists put black, white, and striped coats on horses.",
+   "pause": 0.1,
+   "scene": {
+    "type": "coats"
+   }
+  },
+  {
+   "text": "Hardly any landed on the stripes, but they still landed on the bare heads.",
+   "pause": 0.12,
+   "scene": {
+    "type": "heads"
+   }
+  },
+  {
+   "text": "The weird part? Near stripes, flies don't slow down. They bump right into them.",
+   "pause": 0.14,
+   "scene": {
+    "type": "bump"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end",
+    "click_at": 0.45
+   }
+  }
+ ]
+}

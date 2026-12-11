@@ -1159,9 +1159,14 @@
    "topic": "Zebra stripes repel flies",
    "hook": "Zebra stripes keep flies away.",
    "facts": "2019 PLoS ONE (Caro et al.): horseflies fail to land on striped coats; striped rugs on horses reduce landings.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "op-art",
-   "style_idea": "Black-and-white op-art: moving stripes that create illusions, flies bouncing off."
+   "style_idea": "Black-and-white op-art: moving stripes that create illusions, flies bouncing off.",
+   "title": "Why Flies Can't Land on Zebras 🦓 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day75.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=2793988290054343281",
+   "engine": "engine/styles/day75_opart.py",
+   "style_note": "Op-art gallery print: anti-aliased warping B/W stripe fields, constructivist geometric horses with black/white/live-striped coats, signal-yellow flies, venetian-blind cuts, phasing-marimba bed. Facts limited to the 2019 PLOS ONE study as reported by UC Davis and the PLOS release (no landing counts used). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 76,
