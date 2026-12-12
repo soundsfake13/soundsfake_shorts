@@ -1175,9 +1175,14 @@
    "topic": "Squirrels plant forests by forgetting nuts",
    "hook": "Forgetful squirrels plant thousands of trees.",
    "facts": "Squirrels cache thousands of nuts a season; many aren't recovered and germinate (scatter-hoarding).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "autumn-collage",
-   "style_idea": "Autumn leaf collage: pressed leaves, acorn cutouts, timelapse of trees sprouting."
+   "style_idea": "Autumn leaf collage: pressed leaves, acorn cutouts, timelapse of trees sprouting.",
+   "title": "This Squirrel Is Secretly Planting a Forest 🐿️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day76.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=7932821220809460218",
+   "engine": "engine/styles/day76_leafcollage.py",
+   "style_note": "Leaf-collage scrapbook: kraft board, procedural pressed leaves, cut-paper squirrel/acorn stickers, torn scraps + washi tape, page-turn cuts, rolling-acorn FAKE->TRUE. Hook softened from 'thousands of trees' (unverified) to 'planting a forest'; nuts given as 'up to 3,000' (SciAm). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 77,
