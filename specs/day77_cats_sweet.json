@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "Cats can't taste sweet. At all.", "pause": 0.14, "scene": {"type": "hook"}},
+  {"text": "And the reason why is even stranger.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Offer a cat sugar water or plain water. It shows no preference.", "pause": 0.12, "scene": {"type": "test"}},
+  {"text": "Tasting sweet takes a sensor on the tongue made of two parts.", "pause": 0.12, "scene": {"type": "parts"}},
+  {"text": "In cats, the gene for one part is broken. Two hundred forty-seven letters of its code are missing.", "caption": "In cats, the gene for one part is broken. 247 letters of its code are missing.", "pause": 0.12, "scene": {"type": "gene"}},
+  {"text": "Tigers and cheetahs have the very same broken gene.", "pause": 0.12, "scene": {"type": "bigcats"}},
+  {"text": "Scientists think that's because cats eat meat, so they never needed a sweet tooth.", "pause": 0.14, "scene": {"type": "meat"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.5}}
+ ]
+}

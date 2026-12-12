@@ -1191,9 +1191,14 @@
    "topic": "Cats can't taste sweet",
    "hook": "Cats can't taste sweetness.",
    "facts": "Cats lack a functional Tas1r2 sweet-receptor gene (Li et al. 2005).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "cat-cafe",
-   "style_idea": "Cozy cafe chalk menu & latte art, cat paws, sweet items crossed out."
+   "style_idea": "Cozy cafe chalk menu & latte art, cat paws, sweet items crossed out.",
+   "title": "Why Your Cat Ignores Sugar 🍰🐱 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day77.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7205174264783483594",
+   "engine": "engine/styles/day77_lattetable.py",
+   "style_note": "Latte-table: overhead cat-cafe table, teal cup whose latte art (foam on crema, etched details) pours in and is stirred away between scenes; menu cards, sugar cubes, paw prints, receipt captions, paw-knob FAKE->TRUE slider. Facts from Li et al. 2005 (PLoS Genetics) + ScienceDaily/Nature. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 78,
