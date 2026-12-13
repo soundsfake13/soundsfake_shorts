@@ -1207,9 +1207,14 @@
    "topic": "Giraffes have 7 neck bones, like you",
    "hook": "A giraffe has the same number of neck bones as you.",
    "facts": "Both have 7 cervical vertebrae; each giraffe vertebra can be ~25 cm long.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "anatomy-poster",
-   "style_idea": "Vintage anatomy wall chart: numbered bones, sepia, ruler comparison."
+   "style_idea": "Vintage anatomy wall chart: numbered bones, sepia, ruler comparison.",
+   "title": "A Giraffe Has the Same Neck Bones as You 🦒 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day78.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=533406267568900039",
+   "engine": "engine/styles/day78_anatomychart.py",
+   "style_note": "Anatomy wall chart: linen-backed pull-down school chart on a slate wall (rollers, cord, fold creases, foxing), flat litho spot colours with mis-registration + umber key line, Voronoi-coat giraffe and human profile with cut-away vertebrae windows, numbered vermilion callouts, boxwood ruler, VII ring; next chart unrolls from the roller on each cut; vertebra-knob FAKE->TRUE switch. Vertebra length given as 'about 25 cm' (HowStuffWorks, Cleveland Zoo via Snopes; paper tables suggest even longer). claudevideo.org blocked this run, so no reference was used."
   },
   {
    "day": 79,

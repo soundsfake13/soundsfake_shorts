@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Giraffes have the same neck bones as you.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "But wait till you see how big theirs are.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "You have seven bones in your neck.", "caption": "You have 7 bones in your neck.", "pause": 0.12, "scene": {"type": "human"}},
+  {"text": "A giraffe, with that huge neck? Also seven.", "caption": "A giraffe, with that huge neck? Also 7.", "pause": 0.12, "scene": {"type": "giraffe"}},
+  {"text": "Almost every mammal has seven, big or small.", "caption": "Almost every mammal has 7, big or small.", "pause": 0.12, "scene": {"type": "mammals"}},
+  {"text": "The difference is size. One giraffe neck bone can be about twenty-five centimeters long.", "caption": "The difference is size. One giraffe neck bone can be about 25 cm long.", "pause": 0.12, "scene": {"type": "ruler"}},
+  {"text": "Same seven bones. Just stretched way, way out.", "caption": "Same 7 bones. Just stretched way, way out.", "pause": 0.14, "scene": {"type": "stretch"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
