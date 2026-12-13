@@ -1223,9 +1223,14 @@
    "topic": "Mount Everest is still growing",
    "hook": "Mount Everest is still getting taller.",
    "facts": "Indian plate pushes into Asia; Everest rises a few mm per year (~4 mm per GPS); 2024 study: river erosion adds uplift.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "topo-relief",
-   "style_idea": "Shaded relief map, contour lines, layered blue/white peaks rising, GPS markers."
+   "style_idea": "Shaded relief map, contour lines, layered blue/white peaks rising, GPS markers.",
+   "title": "Mount Everest Is Still Getting Taller 🏔️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day79.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=276918284705744788",
+   "engine": "engine/styles/day79_glacierrelief.py",
+   "style_note": "Glacier relief model: round museum terrain model of a Himalayan massif on a turntable, per-pixel oblique heightfield render with occlusion, stepped blue-to-snow hypsometric tints, draped AA contours, cutaway strata rim, orange GPS pins/satellites, Big Shoulders + Martian Mono, turntable-whip cuts, summit-knob FAKE->TRUE slider. Facts: ~2 mm/yr GPS (UCL, Eos); Indian plate pushing north (NatGeo, Eos); Arun river capture rebound 15-50 m over ~89,000 yr (UCL/Nature Geoscience 2024, Eos). No plate-speed number used. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 80,

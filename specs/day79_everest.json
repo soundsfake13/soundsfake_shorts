@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {"text": "Mount Everest is still getting taller.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And the strangest push comes from a river.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "India's plate keeps shoving north into Asia,", "pause": 0.08, "scene": {"type": "plates"}},
+  {"text": "folding the crust up like a rug.", "pause": 0.12, "scene": {"type": "fold"}},
+  {"text": "GPS shows the peaks rising about two millimeters a year.", "caption": "GPS shows the peaks rising about 2 mm a year.", "pause": 0.12, "scene": {"type": "gps"}},
+  {"text": "Now the twist. A nearby river carved away so much rock that the land sprang back up.", "pause": 0.12, "scene": {"type": "river"}},
+  {"text": "Fifteen to fifty extra meters in about eighty-nine thousand years.", "caption": "15 to 50 extra meters in about 89,000 years.", "pause": 0.14, "scene": {"type": "total"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
