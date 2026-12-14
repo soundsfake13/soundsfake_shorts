@@ -1255,9 +1255,14 @@
    "topic": "You can't hum while holding your nose",
    "hook": "Try to hum with your nose pinched. You can't.",
    "facts": "Humming sends air out through the nose; blocking it stops airflow so the hum stops.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "interactive-sticker",
-   "style_idea": "Bright sticker-pack UI: 'try it now' buttons, countdown, wavy sound bars."
+   "style_idea": "Bright sticker-pack UI: 'try it now' buttons, countdown, wavy sound bars.",
+   "title": "Try to Hum With Your Nose Pinched 🤐 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day81.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-5713022839431674513",
+   "engine": "engine/styles/day81_stickerdare.py",
+   "style_note": "Sticker-dare app: glossy die-cut vinyl stickers (dilated white borders, grey cut edge, gloss streak, lift-dependent navy shadows, slap-down with overshoot) on candy halftone-dot backgrounds; DARE #81 header + pulsing REC chip; HUM-O-METER card with bouncing gradient bars that collapse when the hum dies; original lemon mascot face with a magenta clothespin sticker on its nose, air puffs from the nostrils, top-down vocal folds that buzz; Bricolage Grotesque 96pt ExtraBold + Space Mono; circular reveal cuts with a white ring; toggle-switch FAKE->TRUE with the mascot as knob; 112 bpm marimba bed + synth hum that chokes. Hook made explicit about the closed mouth (sources say it works with the mouth open). Facts: Singing For Dummies, VanCleave's Science Fun, Grunge. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 82,

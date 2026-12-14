@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "Close your mouth. Pinch your nose. Now hum.", "pause": 0.14, "scene": {"type": "hook"}},
+  {"text": "Go on, try it. You can't keep it going. And the reason is sneaky.", "pause": 0.12, "scene": {"type": "try"}},
+  {"text": "Your voice needs air flowing past your vocal cords to make them buzz.", "pause": 0.12, "scene": {"type": "cords"}},
+  {"text": "When you hum, your mouth is shut, so that air sneaks out through your nose.", "pause": 0.12, "scene": {"type": "nose"}},
+  {"text": "Pinch your nose, and the air is trapped. No airflow, no buzz, no hum.", "pause": 0.12, "scene": {"type": "block"}},
+  {"text": "Let go, and the hum comes right back.", "pause": 0.14, "scene": {"type": "back"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.5}}
+ ]
+}
