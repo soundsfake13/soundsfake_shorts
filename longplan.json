@@ -150,9 +150,18 @@
    "ep": 11,
    "date": "2026-12-15",
    "topic": "The human brain",
-   "title": null,
+   "title": "You Can Live With Half a Brain: 10 Brain Facts That Sound Fake",
    "fact_ideas": "Ideas: brain feels no pain, 86 billion neurons, memories reconstructed, phantom limbs, split brain, blind spot you never notice, 'tip of the tongue', déjà vu, sleep cleaning glymphatic system, neuroplasticity (verify numbers).",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep11.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep11.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=7837099629546588833",
+   "metricool_id": 467277840,
+   "spec": "specs/long/ep11_brain.json",
+   "engine": "engine/long/ep11_brain.py",
+   "duration": "8:18",
+   "facts": "Blind spot (optic disc, ~9 full moons, brain fills it in); stopped-clock illusion (~120 ms backdated); can't tickle yourself (cerebellum cancels, delay restores); rubber hand illusion (sweat response to threat); brain has no pain receptors / awake craniotomy; sleep cleaning in mice (+60% space, amyloid cleared 2x faster, Science 2013); London Knowledge 25,000 streets, posterior hippocampus grew (79 trainees, 2011); 1 mm3 cortex map: 57,000 cells, 150M synapses, 1.4 PB (2024); split brain (Sperry, Nobel 1981); hemispherectomy, 6 high-functioning adults, stronger network links (Caltech 2019)",
+   "note": "Scheduled 2026-12-15 21:00 Asia/Yerevan (Metricool brand 7727862). Custom thumbnail accepted."
   },
   {
    "ep": 12,

@@ -1,0 +1,633 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "Surgeons can open your skull, touch your living brain, and you can be wide awake, talking to them. Because your brain itself can't feel pain.",
+   "scene": {
+    "type": "brain",
+    "mode": "hook",
+    "lines": [
+     "YOUR BRAIN",
+     "CAN'T FEEL PAIN"
+    ]
+   }
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll meet people who had half of their brain removed as children, and grew up with surprisingly normal minds.",
+   "scene": {
+    "type": "half",
+    "mode": "tease",
+    "lines": [
+     "HALF A BRAIN…",
+     "AND A NORMAL MIND"
+    ]
+   }
+  },
+  {
+   "text": "Your brain is the strangest thing you own. It edits what you see, it rewires itself, and it washes itself at night. Today, ten brain facts that sound fake.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "10 BRAIN FACTS",
+     "THAT SOUND FAKE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 116,
+    "y": 440
+   }
+  },
+  {
+   "text": "Every one is real, and checked. Sources are in the description. Let's get inside your head.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "ALL REAL.",
+     "ALL CHECKED."
+    ],
+    "sub": "SOURCES IN THE DESCRIPTION",
+    "size": 120
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "THE HOLE IN YOUR VISION",
+    "sub": "Your blind spot"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Right now, there's a hole in what you see. Each of your eyes has a spot where it can't see anything at all.",
+   "scene": {
+    "type": "eye",
+    "mode": "hole"
+   }
+  },
+  {
+   "text": "It's where the optic nerve leaves the back of the eye. That small patch of the retina has no light sensors.",
+   "scene": {
+    "type": "eye",
+    "mode": "disc"
+   }
+  },
+  {
+   "text": "And it's surprisingly big. Almost the size of nine full moons in the sky.",
+   "scene": {
+    "type": "eye",
+    "mode": "moons"
+   }
+  },
+  {
+   "text": "So why don't you see a dark hole? Your other eye covers for it, and your brain quietly paints in the gap with whatever is around it.",
+   "scene": {
+    "type": "eye",
+    "mode": "fill"
+   }
+  },
+  {
+   "text": "Try it. Close your left eye, stare at the cross with your right eye, and slowly move closer to the screen, or farther away. At some point, the dot just vanishes.",
+   "scene": {
+    "type": "eye",
+    "mode": "demo"
+   },
+   "pause": 1.2
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THE CLOCK THAT STOPS",
+    "sub": "Your brain edits time"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Have you ever glanced at a clock, and the second hand seemed to freeze, just for a moment, before it started ticking again?",
+   "scene": {
+    "type": "clock",
+    "mode": "freeze"
+   }
+  },
+  {
+   "text": "That's real. Scientists call it the stopped clock illusion.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE STOPPED",
+     "CLOCK ILLUSION"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110
+   }
+  },
+  {
+   "text": "When your eyes jump from one spot to another, the view smears into a blur. Your brain hides that blur, so you never notice it.",
+   "scene": {
+    "type": "clock",
+    "mode": "saccade"
+   }
+  },
+  {
+   "text": "Then it fills the gap with what you saw when your eyes landed, as if it had been there all along. So that first tick seems to last longer.",
+   "scene": {
+    "type": "clock",
+    "mode": "backfill"
+   }
+  },
+  {
+   "text": "In experiments, people overestimated that moment by about a tenth of a second. Your brain is quietly editing time.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 120,
+    "suffix": " ms",
+    "label": "OF TIME YOUR BRAIN MADE UP",
+    "secs": 1.6
+   },
+   "caption": "In experiments, people overestimated that moment by about 0.1 seconds. Your brain is quietly editing time."
+  },
+  {
+   "text": "So next time a clock seems to freeze, you'll know. That's your brain covering its tracks.",
+   "scene": {
+    "type": "clock",
+    "mode": "freeze2"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "YOU CAN'T TICKLE YOURSELF",
+    "sub": "And here's why"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Try to tickle yourself. It doesn't work. And there's a reason.",
+   "scene": {
+    "type": "tickle",
+    "mode": "try"
+   }
+  },
+  {
+   "text": "Whenever you move, a part of your brain called the cerebellum predicts exactly what that movement is going to feel like.",
+   "scene": {
+    "type": "tickle",
+    "mode": "predict"
+   }
+  },
+  {
+   "text": "Then it uses that prediction to turn the feeling down. Your brain cancels your own tickle before you even feel it.",
+   "scene": {
+    "type": "tickle",
+    "mode": "cancel"
+   }
+  },
+  {
+   "text": "But in experiments, adding a small delay between your movement and the touch makes it start to feel ticklish again. And the longer the delay, the more ticklish it gets.",
+   "scene": {
+    "type": "tickle",
+    "mode": "delay"
+   }
+  },
+  {
+   "text": "So if you want to be tickled, you need someone else. Your own brain simply won't allow it.",
+   "scene": {
+    "type": "tickle",
+    "mode": "try2"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "THE HAND THAT ISN'T YOURS",
+    "sub": "The rubber hand illusion"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Scientists hide your real hand behind a screen, and put a rubber hand on the table in front of you.",
+   "scene": {
+    "type": "hand",
+    "mode": "setup"
+   }
+  },
+  {
+   "text": "Then they stroke both hands with a brush, at exactly the same moment, again and again.",
+   "scene": {
+    "type": "hand",
+    "mode": "brush"
+   }
+  },
+  {
+   "text": "After a short while, something strange happens. You start to feel the touch in the rubber hand. Your brain adopts it as yours.",
+   "scene": {
+    "type": "hand",
+    "mode": "adopt"
+   }
+  },
+  {
+   "text": "And if someone suddenly threatens the fake hand, people flinch, and their skin even starts to sweat. Even though nothing touched their real hand.",
+   "scene": {
+    "type": "hand",
+    "mode": "threat"
+   }
+  },
+  {
+   "text": "Your feeling of, this is my body, is really your brain's best guess.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "\"THIS IS MY BODY\"",
+     "IS A BEST GUESS"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "THE ORGAN THAT FEELS NO PAIN",
+    "sub": "Awake brain surgery"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Back to that opening fact. Your brain has no pain receptors. The sensors that detect damage almost everywhere else in your body just aren't there.",
+   "scene": {
+    "type": "brain",
+    "mode": "nopain"
+   }
+  },
+  {
+   "text": "Even a headache doesn't come from brain tissue itself. It comes from the membranes, blood vessels and nerves around it.",
+   "scene": {
+    "type": "brain",
+    "mode": "meninges"
+   }
+  },
+  {
+   "text": "That's why awake brain surgery is possible. The scalp is numbed, the patient usually sleeps while the skull is opened, and then they're woken up.",
+   "scene": {
+    "type": "brain",
+    "mode": "awake"
+   }
+  },
+  {
+   "text": "While the surgeon gently stimulates the brain, the patient talks, counts, or names pictures. That shows which areas must not be touched.",
+   "scene": {
+    "type": "brain",
+    "mode": "map"
+   }
+  },
+  {
+   "text": "And they don't feel pain while it happens.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "AWAKE.",
+     "NO PAIN."
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE NIGHT SHIFT",
+    "sub": "Your brain washes itself"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Your brain has a cleaning system, and it works hardest while you sleep.",
+   "scene": {
+    "type": "sleep",
+    "mode": "night"
+   }
+  },
+  {
+   "text": "In a famous study in mice, scientists found that during sleep, the spaces between brain cells grew by about sixty percent.",
+   "scene": {
+    "type": "sleep",
+    "mode": "gaps"
+   },
+   "caption": "In a famous study in mice, scientists found that during sleep, the spaces between brain cells grew by about 60%."
+  },
+  {
+   "text": "That lets fluid flush through the brain and wash out waste, including a protein linked to Alzheimer's disease.",
+   "scene": {
+    "type": "sleep",
+    "mode": "flush"
+   }
+  },
+  {
+   "text": "In the sleeping mice, that protein was cleared about twice as fast as in mice that were awake.",
+   "scene": {
+    "type": "sleep",
+    "mode": "twice"
+   }
+  },
+  {
+   "text": "So sleep isn't just rest. It's your brain taking out the trash.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "SLEEP =",
+     "TAKING OUT THE TRASH"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "THE BRAINS THAT GREW",
+    "sub": "London's taxi test"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "To drive a black cab in London, you have to pass a test called The Knowledge.",
+   "scene": {
+    "type": "taxi",
+    "mode": "map"
+   }
+  },
+  {
+   "text": "You memorize about twenty-five thousand streets, and thousands of landmarks. No map, no GPS. It takes three to four years of study, and only about half of the trainees pass.",
+   "scene": {
+    "type": "taxi",
+    "mode": "count"
+   },
+   "caption": "You memorize about 25,000 streets, and thousands of landmarks. No map, no GPS. It takes 3 to 4 years of study, and only about half of the trainees pass."
+  },
+  {
+   "text": "Scientists scanned the brains of seventy-nine trainees, before and after.",
+   "scene": {
+    "type": "taxi",
+    "mode": "scan"
+   },
+   "caption": "Scientists scanned the brains of 79 trainees, before and after."
+  },
+  {
+   "text": "In the ones who passed, the back of the hippocampus, a region tied to memory and navigation, had actually grown.",
+   "scene": {
+    "type": "taxi",
+    "mode": "grow"
+   }
+  },
+  {
+   "text": "The trainees who failed didn't show the same growth. Learning really did reshape adult brains.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "LEARNING",
+     "RESHAPED THE BRAIN"
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "ONE CUBIC MILLIMETER",
+    "sub": "The most detailed brain map ever"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In twenty twenty-four, scientists at Harvard and Google mapped one tiny piece of human brain, about half the size of a grain of rice.",
+   "scene": {
+    "type": "cube",
+    "mode": "rice"
+   },
+   "caption": "In 2024, scientists at Harvard and Google mapped one tiny piece of human brain, about half the size of a grain of rice."
+  },
+  {
+   "text": "They cut it into more than five thousand slices, each about thirty nanometers thick, and photographed every one.",
+   "scene": {
+    "type": "cube",
+    "mode": "slices"
+   },
+   "caption": "They cut it into more than 5,000 slices, each about 30 nanometers thick, and photographed every one."
+  },
+  {
+   "text": "Inside that speck, about fifty-seven thousand cells, and a hundred and fifty million synapses, the connections between neurons.",
+   "scene": {
+    "type": "cube",
+    "mode": "count"
+   },
+   "caption": "Inside that speck, about 57,000 cells, and 150 million synapses, the connections between neurons."
+  },
+  {
+   "text": "Storing the images took one point four petabytes. That's one point four million gigabytes.",
+   "scene": {
+    "type": "cube",
+    "mode": "data"
+   },
+   "caption": "Storing the images took 1.4 petabytes. That's 1.4 million gigabytes."
+  },
+  {
+   "text": "For a crumb of brain smaller than a grain of rice. Now picture your whole head.",
+   "scene": {
+    "type": "cube",
+    "mode": "whole"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "TWO MINDS IN ONE HEAD",
+    "sub": "Split-brain patients"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Your brain has two halves, joined by a thick bridge of nerve fibers called the corpus callosum.",
+   "scene": {
+    "type": "split",
+    "mode": "bridge"
+   }
+  },
+  {
+   "text": "For some people with severe epilepsy, doctors cut that bridge as a last resort. It usually reduces the seizures, and in everyday life, the patients seem completely normal.",
+   "scene": {
+    "type": "split",
+    "mode": "cut"
+   }
+  },
+  {
+   "text": "But in the lab, something eerie shows up. If a word is flashed only to the right half of the brain, the person can't say what it was. Speech usually lives on the left side.",
+   "scene": {
+    "type": "split",
+    "mode": "flash"
+   }
+  },
+  {
+   "text": "Yet their left hand, controlled by the right half, reaches out and picks the matching object.",
+   "scene": {
+    "type": "split",
+    "mode": "hand"
+   }
+  },
+  {
+   "text": "Roger Sperry won a Nobel Prize for this work. He wrote that each half seemed to have its own perceptions, its own learning, and its own memories.",
+   "scene": {
+    "type": "split",
+    "mode": "two"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number ten. The one I promised.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "HALF A BRAIN",
+    "sub": "And a surprisingly normal life"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "For children with the most extreme epilepsy, when nothing else works, surgeons can do something that sounds impossible. They remove half of the brain.",
+   "scene": {
+    "type": "half",
+    "mode": "remove"
+   }
+  },
+  {
+   "text": "It's called a hemispherectomy.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "HEMISPHERECTOMY",
+     "= REMOVING ONE HALF"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 104
+   }
+  },
+  {
+   "text": "Scientists at Caltech scanned six adults who had this surgery as children.",
+   "scene": {
+    "type": "half",
+    "mode": "scan"
+   },
+   "caption": "Scientists at Caltech scanned 6 adults who had this surgery as children."
+  },
+  {
+   "text": "They have intact language and relatively normal thinking skills. The researchers called them high-functioning adults.",
+   "scene": {
+    "type": "half",
+    "mode": "fine"
+   }
+  },
+  {
+   "text": "Their brains had adapted. The networks for things like walking and talking were remarkably intact, and the links between networks were even stronger than in typical brains.",
+   "scene": {
+    "type": "half",
+    "mode": "networks"
+   }
+  },
+  {
+   "text": "The brain, it turns out, can reorganize itself in ways that still surprise the scientists who study it.",
+   "scene": {
+    "type": "half",
+    "mode": "networks2"
+   }
+  },
+  {
+   "text": "Half of the brain, gone. And the other half learned to do the job.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "HALF A BRAIN.",
+     "A WHOLE MIND."
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. A hole in your vision. A clock that stops. A tickle your brain cancels.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "A HOLE IN YOUR VISION",
+     "THE CLOCK THAT STOPS",
+     "THE CANCELLED TICKLE"
+    ]
+   }
+  },
+  {
+   "text": "A rubber hand that feels like yours. Surgery while you're awake. A brain that washes itself at night.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE RUBBER HAND",
+     "AWAKE BRAIN SURGERY",
+     "THE NIGHT-TIME WASH"
+    ]
+   }
+  },
+  {
+   "text": "Taxi drivers' brains that grew. A crumb of brain worth one point four petabytes. Two minds in one head. And a whole life with half a brain.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE BRAINS THAT GREW",
+     "1.4 PETABYTES",
+     "TWO MINDS, ONE HEAD",
+     "HALF A BRAIN"
+    ]
+   },
+   "caption": "Taxi drivers' brains that grew. A crumb of brain worth 1.4 petabytes. Two minds in one head. And a whole life with half a brain.",
+   "pause": 0.5
+  },
+  {
+   "text": "Which one sounded the most fake? Tell me in the comments. A new deep dive comes out every Tuesday and Friday. See you in the next one.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.2
+   }
+  }
+ ]
+}
