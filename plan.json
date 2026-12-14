@@ -1239,9 +1239,14 @@
    "topic": "Vikings never wore horned helmets",
    "hook": "Vikings didn't wear horned helmets.",
    "facts": "No horned Viking-age combat helmets found; myth popularized by 19th c. costume design (Wagner's Ring cycle, 1876).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "rune-stone",
-   "style_idea": "Carved runestone: grey granite, red-painted rune bands, knotwork animation."
+   "style_idea": "Carved runestone: grey granite, red-painted rune bands, knotwork animation.",
+   "title": "Vikings Never Wore Horned Helmets ⚔️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day80.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2020299497132897863",
+   "engine": "engine/styles/day80_runestone.py",
+   "style_note": "Painted runestone row: irregular grey granite slabs with lichen, incised grooves (blurred depth field, top-left light) filled with worn red ochre / bone / soot paint, carved serpent rune-band with Younger Futhark staves spelling 'SOUNDS FAKE IT IS TRUE', chisel-then-brush reveals, whip-pan to the next stone, basalt caption plaque, round-shield FAKE->TRUE knob, D-dorian lyre + drone. Facts: no horned Viking-age helmet found (History.com, National Museum of Denmark); only complete Viking helmet = Gjermundbu, Norway 1943, rounded iron cap with eye/nose guard (Wikipedia, History.com, natmus); horns from Doepler's 1876 Bayreuth Ring costumes (Wikipedia, Discover). Veksø/Bronze Age detail left out (not confirmed twice). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 81,

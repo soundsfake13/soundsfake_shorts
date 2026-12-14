@@ -1,0 +1,13 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Vikings never wore horned helmets.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "So who gave them horns? Wait for it.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Not one horned helmet from the Viking Age has ever been found.", "pause": 0.12, "scene": {"type": "zero"}},
+  {"text": "The only complete Viking helmet turned up on a farm in Norway in nineteen forty-three.", "caption": "The only complete Viking helmet turned up on a farm in Norway in 1943.", "pause": 0.12, "scene": {"type": "found"}},
+  {"text": "A rounded iron cap, a guard for the eyes and nose. No horns.", "pause": 0.12, "scene": {"type": "real"}},
+  {"text": "The horns came from an opera: costumes for Wagner's Ring cycle, in eighteen seventy-six.", "caption": "The horns came from an opera: costumes for Wagner's Ring cycle, in 1876.", "pause": 0.14, "scene": {"type": "opera"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
