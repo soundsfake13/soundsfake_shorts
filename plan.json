@@ -1271,9 +1271,14 @@
    "topic": "Earth's day is not 24 hours",
    "hook": "A full spin of Earth doesn't take 24 hours.",
    "facts": "Sidereal day ≈ 23 h 56 m 4 s; solar day 24 h because Earth also moves along its orbit.",
-   "status": "planned",
-   "style": "orrery",
-   "style_idea": "Brass orrery: gears turning, Earth on an arm, clock dial comparing 23:56 vs 24:00."
+   "status": "scheduled",
+   "style": "brass-orrery",
+   "style_idea": "Brass orrery: gears turning, Earth on an arm, clock dial comparing 23:56 vs 24:00.",
+   "title": "Earth Doesn't Spin Once Every 24 Hours 🌍 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day82.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=26439115314053840",
+   "engine": "engine/styles/day82_orrery.py",
+   "style_note": "Victorian brass orrery seen from above: lit spun-brass gears, ivory degree ring, rayed brass sun, cloisonne-enamel Earth with a red-tipped noon pointer; 24-h dial with blued-steel hand and a jeweller's loupe; brass iris cuts; gear-knob FAKE->TRUE; music box + tick-tock. Facts: sidereal day 23h56m4s (UOregon, EarthSky, Wikipedia); mean solar day 24h and ~1 deg/day orbital motion -> ~4 extra minutes (OpenStax, UOregon, EarthSky). Orbit step drawn exaggerated and labelled 'not to scale'. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 83,
