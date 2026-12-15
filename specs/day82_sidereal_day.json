@@ -1,0 +1,21 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "A full spin of Earth doesn't take twenty-four hours.", "caption": "A full spin of Earth doesn't take 24 hours.", "pause": 0.12,
+   "scene": {"type": "hook", "lines": ["A full spin", "of Earth isn't", "24 hours."], "gold": [2], "size": 136}},
+  {"text": "So where do four minutes go? Wait for it.", "caption": "So where do 4 minutes go? Wait for it.", "pause": 0.12,
+   "scene": {"type": "tease"}},
+  {"text": "Timed against the stars, one spin takes twenty-three hours, fifty-six minutes, four seconds.", "caption": "Timed against the stars, one spin takes 23 hours, 56 minutes, 4 seconds.", "pause": 0.12,
+   "scene": {"type": "stars"}},
+  {"text": "But Earth isn't parked. It's also orbiting the Sun.", "pause": 0.12,
+   "scene": {"type": "move", "head": ["It's also", "orbiting."]}},
+  {"text": "About one degree every day.", "caption": "About 1 degree every day.", "pause": 0.12,
+   "scene": {"type": "degree"}},
+  {"text": "So after one spin, the Sun isn't back overhead yet. Earth turns about four minutes more to catch up.", "caption": "So after one spin, the Sun isn't back overhead yet. Earth turns about 4 minutes more to catch up.", "pause": 0.12,
+   "scene": {"type": "catch"}},
+  {"text": "That's your twenty-four hour day: one spin, plus a little extra.", "caption": "That's your 24-hour day: one spin, plus a little extra.", "pause": 0.14,
+   "scene": {"type": "payoff"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
