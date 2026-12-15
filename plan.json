@@ -1287,9 +1287,14 @@
    "topic": "Half your oxygen comes from the ocean",
    "hook": "Every other breath you take comes from the ocean.",
    "facts": "Ocean phytoplankton produce ~50% of Earth's oxygen (NOAA); Prochlorococcus alone a big share.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "microscope-plankton",
-   "style_idea": "Microscope view: round field, glowing diatoms and plankton, bubbles of O2 rising."
+   "style_idea": "Microscope view: round field, glowing diatoms and plankton, bubbles of O2 rising.",
+   "title": "Every Other Breath You Take Comes From the Ocean 🌊 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day83.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=5924794583783524371",
+   "engine": "engine/styles/day83_rheinberg.py",
+   "style_note": "Rheinberg-illuminated drop of seawater: whole-frame coloured field (blue/teal/violet/wine) with specimens glowing in the ring colour as procedural light sprites (centric/pennate/triangular/chain diatoms, dinoflagellate, O2 bubbles, Prochlorococcus specks); turning arranged-diatom rosette hook; filter-wheel clock-sweep cuts; Fraunces Black + EB Garamond Italic; rolling-diatom FAKE->TRUE that flips the filter; A-lydian glass harp. Facts: ~half of Earth's oxygen from ocean plankton (NOAA, WHOI, Smithsonian, EarthSky, Science Friday); Prochlorococcus smallest photosynthetic organism (NOAA, Science Friday); 'up to 20%' (NOAA, Smithsonian) vs 5-10% (WHOI) -> said 'by some estimates, up to a fifth'. claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 84,
