@@ -1303,9 +1303,14 @@
    "topic": "A deck of cards has more orders than atoms on Earth",
    "hook": "Every time you shuffle cards, you make history.",
    "facts": "52! ≈ 8×10^67 arrangements; atoms on Earth ≈ 10^50; a well-shuffled order has almost surely never existed before.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "casino-felt",
-   "style_idea": "Green casino felt, cards fanned and shuffled, big exponent counter in gold."
+   "style_idea": "Green casino felt, cards fanned and shuffled, big exponent counter in gold.",
+   "title": "Shuffle a Deck and You Make History 🃏 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day84.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-8716011082769020563",
+   "engine": "engine/styles/day84_cardroom.py",
+   "style_note": "Private card room under a pendant lamp: emerald baize, oxblood leather rail as caption bar, walnut apron; procedural playing cards (2x sprites, mipmaps, pip layouts, original court cards, navy lattice backs); fan hook, riffle, 13x4 deal with k! counter, typed 68 digits of 52!, clay chip stacks 10^50 vs 10^67, flipping ace + 0.000...0005% track, two-row spread + BRAND NEW plaque; Playfair Display Black (lining figures, gold foil) + Cinzel; giant card-back slide cuts; chip-slider FAKE->TRUE with card flip; swing lounge bed. Facts: 52! ~ 8.07e67, 68 digits (HMC, McGill, That's Maths, IFLScience); Earth ~1e50 atoms (Fermilab, JLab); universe ~14 Gyr / ~4e17 s (HMC, That's Maths); 7 riffles + almost surely never seen (HMC, That's Maths, McGill). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 85,
