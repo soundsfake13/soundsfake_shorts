@@ -1,0 +1,24 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {"text": "Every time you shuffle cards, you make history.", "pause": 0.12,
+   "scene": {"type": "hook", "lines": ["Every time you", "shuffle cards,", "you make", "HISTORY."], "gold": [3], "size": 118}},
+  {"text": "And the reason is one ridiculous number.", "pause": 0.12,
+   "scene": {"type": "tease"}},
+  {"text": "Fifty-two cards can be lined up in a staggering number of orders.",
+   "caption": "52 cards can be lined up in a staggering number of orders.", "pause": 0.12,
+   "scene": {"type": "deal"}},
+  {"text": "About eight times ten to the sixty-seven. A sixty-eight digit number.",
+   "caption": "About 8×10^67. A 68-digit number.", "pause": 0.12,
+   "scene": {"type": "digits"}},
+  {"text": "That's more than all the atoms in the entire Earth.", "pause": 0.12,
+   "scene": {"type": "chips"}},
+  {"text": "Shuffle once a second since the universe began, and you'd barely make a dent.", "pause": 0.12,
+   "scene": {"type": "universe"}},
+  {"text": "So after seven good riffle shuffles, your deck's order is almost surely brand new in history.",
+   "caption": "So after 7 good riffle shuffles, your deck's order is almost surely brand new in history.", "pause": 0.14,
+   "scene": {"type": "payoff"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
