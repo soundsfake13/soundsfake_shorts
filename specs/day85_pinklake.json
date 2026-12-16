@@ -1,0 +1,21 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "There's a lake that's naturally bubblegum pink.", "pause": 0.12,
+   "scene": {"type": "hook"}},
+  {"text": "No dye. No filter. And the strangest part comes last.", "pause": 0.12,
+   "scene": {"type": "tease"}},
+  {"text": "It's Lake Hillier, on Middle Island, off the coast of Western Australia.", "pause": 0.12,
+   "scene": {"type": "map"}},
+  {"text": "From the air, it sits right beside the deep blue ocean.", "pause": 0.12,
+   "scene": {"type": "aerial"}},
+  {"text": "Its water is about as salty as the Dead Sea.", "pause": 0.12,
+   "scene": {"type": "salt"}},
+  {"text": "Tiny salt-loving algae and microbes make a pink pigment, the same kind found in carrots.", "pause": 0.12,
+   "scene": {"type": "microbes"}},
+  {"text": "And the strangest part? Scoop it into a glass, and it's still pink.", "pause": 0.14,
+   "scene": {"type": "glass"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
