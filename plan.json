@@ -1319,9 +1319,14 @@
    "topic": "Lake Hillier is naturally pink",
    "hook": "There's a lake that's naturally bubblegum pink.",
    "facts": "Lake Hillier, Western Australia; pink from salt-loving algae Dunaliella salina and halobacteria.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "postcard-aerial",
-   "style_idea": "Vintage travel postcard: aerial view, pink lake, stamps and postmarks."
+   "style_idea": "Vintage travel postcard: aerial view, pink lake, stamps and postmarks.",
+   "title": "This Lake Is Naturally Bubblegum Pink 💗 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day85.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=2602371307768464559",
+   "engine": "engine/styles/day85_linenpostcard.py",
+   "style_note": "Mid-century linen picture postcards dealt onto a teal desk: airbrushed island aerial with pink lake + salt crust on woven linen stock, vintage chart with flight route and pin, cream card backs with perforated stamps, postmarks, slamming red rubber stamps and self-writing Kalam handwriting; Bowlby One large-letter type with plum extrusion + Pacifico script; loupe of algae/microbes, carrot stamp, salt-cube piles, glass of pink water rising from the lake; airmail caption label + stripe progress bar; postage slider FAKE->TRUE with postmark knob; ukulele strum bed. Facts: Middle Island, Recherche Archipelago, WA (Wikipedia, WorldAtlas, EarthDate, Tourism WA); pink from Dunaliella salina + salt-loving microbes making beta-carotene (NatGeo, IFLScience, WorldAtlas, EarthDate, HowStuffWorks); about as salty as the Dead Sea (Wikipedia, EarthDate); stays pink in a container/glass (Wikipedia, WorldAtlas, Atlas Obscura). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 86,
