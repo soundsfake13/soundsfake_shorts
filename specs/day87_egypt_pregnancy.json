@@ -1,0 +1,57 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "Ancient Egypt had a pregnancy test.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "It's about three thousand five hundred years old. Wait till you hear if it worked.",
+   "caption": "It's about 3,500 years old. Wait till you hear if it worked.",
+   "pause": 0.12,
+   "scene": {
+    "type": "scroll"
+   }
+  },
+  {
+   "text": "A woman would pee on two bags of grain. One wheat, one barley.",
+   "pause": 0.12,
+   "scene": {
+    "type": "bags"
+   }
+  },
+  {
+   "text": "If the grain sprouted, she was pregnant. If nothing grew, she wasn't.",
+   "pause": 0.12,
+   "scene": {
+    "type": "sprout"
+   }
+  },
+  {
+   "text": "In nineteen sixty-three, scientists tried it. It caught about seventy percent of pregnancies.",
+   "caption": "In 1963, scientists tried it. It caught about 70% of pregnancies.",
+   "pause": 0.12,
+   "scene": {
+    "type": "lab"
+   }
+  },
+  {
+   "text": "Urine from men and non-pregnant women? Nothing sprouted. Pregnancy hormones may help seeds grow.",
+   "pause": 0.14,
+   "scene": {
+    "type": "reason"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end",
+    "click_at": 0.45
+   }
+  }
+ ]
+}
