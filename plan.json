@@ -1351,9 +1351,15 @@
    "topic": "Ancient Egyptians had a pregnancy test",
    "hook": "Ancient Egyptians had a pregnancy test. And it worked.",
    "facts": "Papyrus (c. 1350 BC): urinate on wheat/barley; growth suggested pregnancy; 1963 test found ~70% accuracy.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "papyrus",
-   "style_idea": "Papyrus scroll texture, hieroglyph-style icons (original), seeds sprouting."
+   "style_idea": "Papyrus scroll texture, hieroglyph-style icons (original), seeds sprouting.",
+   "title": "Ancient Egypt Had a Pregnancy Test. Did It Work? 🌾 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day87.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-5841157899070519413",
+   "engine": "engine/styles/day87_scribepapyrus.py",
+   "spec": "specs/day87_egypt_pregnancy.json",
+   "style_note": "Scribe's painted papyrus: procedural strip-and-fibre papyrus, black + red-ochre scribal inks, Egyptian blue/malachite/ochre fills with tomb-painting outlines, linen grain sacks sprouting, self-writing hieratic-like squiggles, block frieze + Egyptian-blue caption register, papyrus-roll unroll cuts, cartouche FAKE->TRUE toggle; harp in D Hijaz + frame drum + sistrum. Facts: ~3,500-year-old papyrus, wheat/barley bags, sprout = pregnant, none = not (Smithsonian, ScienceNordic, HowStuffWorks, Discover); 1963 test ~70%, men/non-pregnant no sprouts (Smithsonian, HowStuffWorks, Discover); hormones 'may' explain (Smithsonian, HowStuffWorks, Discover). claudevideo.org could not be fetched this run, so no reference was used."
   },
   {
    "day": 88,
