@@ -1,0 +1,1179 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "There is a cliff in our solar system so tall that if you stepped off the edge, you would be falling for about twelve minutes.",
+   "scene": {
+    "type": "cliff",
+    "mode": "hook",
+    "lines": [
+     "A CLIFF SO TALL",
+     "YOU'D FALL FOR 12 MINUTES"
+    ]
+   },
+   "caption": "There is a cliff in our solar system so tall that if you stepped off the edge, you would be falling for about 12 minutes."
+  },
+  {
+   "text": "And it's not even the strangest place on this list. Before this video ends, you'll know about a moon where you could strap on wings and fly.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "10 STRANGE WORLDS",
+     "THAT SOUND FAKE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 128,
+    "y": 400,
+    "planet": {
+     "stops": [
+      [
+       220,
+       150,
+       60
+      ],
+      [
+       200,
+       130,
+       50
+      ],
+      [
+       230,
+       170,
+       80
+      ]
+     ],
+     "r": 200
+    },
+    "px": 1650,
+    "py": 860
+   }
+  },
+  {
+   "text": "Every one of them is real, checked against NASA and real research. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "ALL REAL.",
+     "ALL CHECKED."
+    ],
+    "sub": "SOURCES IN THE DESCRIPTION",
+    "size": 120
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "THE DAY THAT OUTLASTS A YEAR",
+    "sub": "Venus"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Venus is the second planet from the Sun, and it spins incredibly slowly.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      230,
+      200,
+      140
+     ],
+     [
+      210,
+      170,
+      110
+     ],
+     [
+      240,
+      215,
+      160
+     ]
+    ],
+    "lines": [
+     "VENUS",
+     "THE SLOWEST SPIN"
+    ],
+    "x": 560,
+    "r": 300,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "halo": [
+     255,
+     190,
+     110
+    ],
+    "spin": 0.004
+   }
+  },
+  {
+   "text": "One full turn on its axis takes two hundred and forty-three Earth days.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 243,
+    "fmt": "int",
+    "suffix": " DAYS",
+    "label": "FOR VENUS TO SPIN ONCE",
+    "size": 200,
+    "secs": 2.2,
+    "planet": {
+     "stops": [
+      [
+       230,
+       200,
+       140
+      ],
+      [
+       210,
+       170,
+       110
+      ],
+      [
+       240,
+       215,
+       160
+      ]
+     ],
+     "r": 160,
+     "x": 1650,
+     "y": 820
+    }
+   },
+   "caption": "One full turn on its axis takes 243 Earth days."
+  },
+  {
+   "text": "But one trip around the Sun takes only about two hundred and twenty-five.",
+   "scene": {
+    "type": "bars",
+    "title": "VENUS, IN EARTH DAYS",
+    "unit": " days",
+    "items": [
+     {
+      "label": "ONE DAY",
+      "value": 243,
+      "col": "gold"
+     },
+     {
+      "label": "ONE YEAR",
+      "value": 225,
+      "col": "ice"
+     }
+    ]
+   },
+   "caption": "But one trip around the Sun takes only about 225."
+  },
+  {
+   "text": "So on Venus, a single day is longer than a whole year.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ON VENUS",
+     "A DAY > A YEAR"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 430
+   }
+  },
+  {
+   "text": "It also spins backward compared to Earth. So if you could stand there, you'd see the Sun rise in the west and set in the east.",
+   "scene": {
+    "type": "horizon",
+    "world": "venus",
+    "path": "rise_w",
+    "title": "SUNRISE ON VENUS",
+    "label": "THE SUN RISES IN THE WEST"
+   }
+  },
+  {
+   "text": "Sunrise to sunset would take a hundred and seventeen Earth days, on a surface baking at about four hundred and sixty-seven degrees Celsius.",
+   "scene": {
+    "type": "horizon",
+    "world": "venus",
+    "path": "arc",
+    "title": "SUNRISE → SUNSET: 117 EARTH DAYS",
+    "label": "SURFACE: ABOUT 467 °C"
+   },
+   "caption": "Sunrise to sunset would take 117 Earth days, on a surface baking at about 467 degrees Celsius.",
+   "pause": 0.6
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "ICE NEXT TO THE SUN",
+    "sub": "Mercury"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Mercury is the closest planet to the Sun. Its surface can reach a blistering four hundred degrees Celsius.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      150,
+      145,
+      140
+     ],
+     [
+      115,
+      110,
+      105
+     ],
+     [
+      170,
+      165,
+      155
+     ]
+    ],
+    "lines": [
+     "MERCURY",
+     "UP TO ~400 °C"
+    ],
+    "x": 560,
+    "r": 300,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "halo": [
+     255,
+     170,
+     80
+    ],
+    "moon": true
+   },
+   "caption": "Mercury is the closest planet to the Sun. Its surface can reach a blistering 400 degrees Celsius."
+  },
+  {
+   "text": "And yet, it has ice.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "MERCURY",
+     "HAS ICE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 150,
+    "y": 430
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Near its poles there are deep craters whose floors sit in permanent shadow. Sunlight never reaches the bottom.",
+   "scene": {
+    "type": "crater",
+    "mode": "shadow",
+    "title": "PERMANENT SHADOW"
+   }
+  },
+  {
+   "text": "In twenty twelve, NASA's MESSENGER spacecraft found strong evidence of what's hiding down there: water ice.",
+   "scene": {
+    "type": "crater",
+    "mode": "ice",
+    "title": "WATER ICE",
+    "label": "MESSENGER · 2012"
+   },
+   "caption": "In 2012, NASA's MESSENGER spacecraft found strong evidence of what's hiding down there: water ice."
+  },
+  {
+   "text": "It works like a cosmic freezer. No sunlight, so no melting, even on the planet right next to the Sun.",
+   "scene": {
+    "type": "crater",
+    "mode": "ice",
+    "title": "A COSMIC FREEZER",
+    "label": "NO SUNLIGHT · NO MELTING"
+   }
+  },
+  {
+   "text": "And it's a lot. Spread over an area the size of Washington, D.C., it would be a layer more than two miles thick. One estimate puts it at around a trillion tons.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "MORE THAN 2 MILES THICK",
+     "~1 TRILLION TONS OF ICE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 96,
+    "y": 430
+   },
+   "caption": "And it's a lot. Spread over an area the size of Washington, D.C., it would be a layer more than 2 miles thick. One estimate puts it at around a trillion tons."
+  },
+  {
+   "text": "The planet closest to the Sun is keeping ice in the dark.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "CLOSEST TO THE SUN.",
+     "STILL HAS ICE."
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "THE RED PLANET'S BLUE SUNSET",
+    "sub": "Mars"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "On Mars, the daytime sky isn't blue. Fine dust hanging in the air turns it a ruddy, yellow-orange color.",
+   "scene": {
+    "type": "horizon",
+    "world": "marsday",
+    "path": "high",
+    "title": "MARS, DAYTIME",
+    "label": "A DUSTY ORANGE SKY"
+   }
+  },
+  {
+   "text": "But at sunset, everything flips. The sky around the setting Sun turns blue.",
+   "scene": {
+    "type": "horizon",
+    "world": "marsset",
+    "path": "set",
+    "title": "MARS, SUNSET",
+    "label": "A BLUE GLOW AROUND THE SUN"
+   }
+  },
+  {
+   "text": "NASA's Curiosity rover photographed exactly that on April fifteenth, twenty fifteen.",
+   "scene": {
+    "type": "horizon",
+    "world": "marsset",
+    "path": "set2",
+    "title": "MARS, SUNSET",
+    "label": "CURIOSITY ROVER · APRIL 15, 2015"
+   },
+   "caption": "NASA's Curiosity rover photographed exactly that on April 15, 2015."
+  },
+  {
+   "text": "The reason: the very fine Martian dust lets blue light pass through the air a little more easily than red light. So near the Sun, the glow is blue.",
+   "scene": {
+    "type": "horizon",
+    "world": "marsset",
+    "path": "set3",
+    "title": "FINE DUST LETS BLUE LIGHT THROUGH",
+    "label": "BLUE LIGHT PASSES · RED SCATTERS"
+   }
+  },
+  {
+   "text": "On Earth, skies are blue and sunsets are red. On Mars, it's the other way around.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "EARTH: BLUE SKY, RED SUNSET",
+     "MARS: RED SKY, BLUE SUNSET"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 88,
+    "y": 430
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "A HEXAGON IN THE SKY",
+    "sub": "Saturn's north pole"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Look down at Saturn's north pole, and you'll find something that looks like it was drawn with a ruler. A giant, six-sided shape.",
+   "scene": {
+    "type": "hexagon",
+    "mode": "plain",
+    "lines": [
+     "SATURN'S",
+     "NORTH POLE"
+    ]
+   }
+  },
+  {
+   "text": "It's a jet stream, a river of wind racing around the hexagon at about three hundred and sixty kilometers an hour.",
+   "scene": {
+    "type": "hexagon",
+    "mode": "flow",
+    "lines": [
+     "A JET STREAM",
+     "~360 KM/H"
+    ]
+   },
+   "caption": "It's a jet stream, a river of wind racing around the hexagon at about 360 kilometers an hour."
+  },
+  {
+   "text": "And it's enormous. Each side is roughly as long as Earth is wide. The whole hexagon is wider than two Earths.",
+   "scene": {
+    "type": "hexagon",
+    "mode": "earths",
+    "lines": [
+     "WIDER THAN",
+     "TWO EARTHS"
+    ]
+   }
+  },
+  {
+   "text": "The Voyager spacecraft first spotted it in the early nineteen eighties. And it's still there.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "SPOTTED IN THE EARLY 1980s",
+     "STILL SPINNING TODAY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 96,
+    "y": 430,
+    "planet": {
+     "stops": [
+      [
+       220,
+       190,
+       130
+      ],
+      [
+       200,
+       170,
+       110
+      ],
+      [
+       235,
+       210,
+       160
+      ]
+     ],
+     "r": 150,
+     "ring": true
+    },
+    "px": 1650,
+    "py": 850
+   },
+   "caption": "The Voyager spacecraft first spotted it in the early 1980s. And it's still there."
+  },
+  {
+   "text": "Nature usually makes swirls and circles. Saturn made a hexagon.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "A SIX-SIDED STORM",
+     "BIGGER THAN EARTH"
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "THE WINDIEST PLANET",
+    "sub": "Neptune"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Neptune is more than thirty times farther from the Sun than Earth is. Sunlight there is about nine hundred times dimmer.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      50,
+      90,
+      220
+     ],
+     [
+      40,
+      70,
+      190
+     ],
+     [
+      80,
+      130,
+      240
+     ]
+    ],
+    "lines": [
+     "30× FARTHER",
+     "900× DIMMER"
+    ],
+    "x": 560,
+    "r": 300,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "halo": [
+     70,
+     120,
+     255
+    ]
+   },
+   "caption": "Neptune is more than 30 times farther from the Sun than Earth is. Sunlight there is about 900 times dimmer."
+  },
+  {
+   "text": "You'd expect a calm, frozen world. Instead, it has the fastest winds in the solar system.",
+   "scene": {
+    "type": "winds",
+    "lines": [
+     "THE FASTEST WINDS",
+     "IN THE SOLAR SYSTEM"
+    ]
+   }
+  },
+  {
+   "text": "Clouds of frozen methane get whipped around at more than two thousand kilometers an hour. That's faster than the speed of sound.",
+   "scene": {
+    "type": "winds",
+    "counter": 2000,
+    "lines": [
+     "KM/H",
+     "FASTER THAN SOUND"
+    ]
+   },
+   "caption": "Clouds of frozen methane get whipped around at more than 2,000 kilometers an hour. That's faster than the speed of sound."
+  },
+  {
+   "text": "The strongest winds on Earth reach about four hundred.",
+   "scene": {
+    "type": "bars",
+    "title": "TOP WIND SPEEDS",
+    "unit": " km/h",
+    "items": [
+     {
+      "label": "NEPTUNE",
+      "value": 2000,
+      "col": "ice"
+     },
+     {
+      "label": "EARTH",
+      "value": 400,
+      "col": "gold"
+     }
+    ]
+   },
+   "caption": "The strongest winds on Earth reach about 400."
+  },
+  {
+   "text": "And we've only seen it up close once. Voyager two flew past Neptune in nineteen eighty-nine, and no spacecraft has been back since.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      50,
+      90,
+      220
+     ],
+     [
+      40,
+      70,
+      190
+     ],
+     [
+      80,
+      130,
+      240
+     ]
+    ],
+    "lines": [
+     "ONE VISIT",
+     "VOYAGER 2 · 1989"
+    ],
+    "x": 560,
+    "r": 300,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "halo": [
+     70,
+     120,
+     255
+    ]
+   },
+   "caption": "And we've only seen it up close once. Voyager 2 flew past Neptune in 1989, and no spacecraft has been back since."
+  },
+  {
+   "text": "The coldest, darkest giant has the wildest weather of them all.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE DARKEST GIANT",
+     "THE WILDEST WEATHER"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110,
+    "y": 430
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE MOON WITH 400 VOLCANOES",
+    "sub": "Io"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Jupiter's moon Io is the most volcanically active world in the solar system. It has roughly four hundred active volcanoes.",
+   "scene": {
+    "type": "io",
+    "mode": "plain",
+    "lines": [
+     "~400",
+     "ACTIVE VOLCANOES"
+    ]
+   },
+   "caption": "Jupiter's moon Io is the most volcanically active world in the solar system. It has roughly 400 active volcanoes."
+  },
+  {
+   "text": "Some eruptions throw plumes of material more than a hundred kilometers up into space.",
+   "scene": {
+    "type": "io",
+    "mode": "plain",
+    "lines": [
+     "100+ KM",
+     "HIGH PLUMES"
+    ]
+   },
+   "caption": "Some eruptions throw plumes of material more than 100 kilometers up into space."
+  },
+  {
+   "text": "Why? Jupiter's gravity, and the pull of its neighboring moons, keep stretching and squeezing Io, over and over. That constant flexing makes enough heat to melt rock into magma.",
+   "scene": {
+    "type": "io",
+    "mode": "squeeze",
+    "lines": [
+     "STRETCHED",
+     "& SQUEEZED"
+    ]
+   }
+  },
+  {
+   "text": "In December twenty twenty-four, NASA's Juno spacecraft spotted a volcanic hot spot on Io bigger than Lake Superior.",
+   "scene": {
+    "type": "io",
+    "mode": "hotspot",
+    "lines": [
+     "A HOT SPOT BIGGER",
+     "THAN LAKE SUPERIOR"
+    ]
+   },
+   "caption": "In December 2024, NASA's Juno spacecraft spotted a volcanic hot spot on Io bigger than Lake Superior."
+  },
+  {
+   "text": "NASA said it was pouring out about six times the energy of all the power plants on Earth combined.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 6,
+    "fmt": "int",
+    "suffix": "×",
+    "label": "THE ENERGY OF ALL EARTH'S POWER PLANTS",
+    "size": 240,
+    "secs": 1.4
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "THE 12-MINUTE FALL",
+    "sub": "Miranda"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Remember that cliff? It's on Miranda, a small, icy moon of Uranus.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      170,
+      170,
+      175
+     ],
+     [
+      140,
+      140,
+      150
+     ],
+     [
+      195,
+      195,
+      200
+     ]
+    ],
+    "lines": [
+     "MIRANDA",
+     "A MOON OF URANUS"
+    ],
+    "x": 560,
+    "r": 260,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "moon": true
+   }
+  },
+  {
+   "text": "Voyager two photographed it in nineteen eighty-six. It's called Verona Rupes, and it's estimated to be up to twenty kilometers tall.",
+   "scene": {
+    "type": "cliff",
+    "mode": "height",
+    "lines": [
+     "VERONA RUPES",
+     "UP TO ~20 KM"
+    ]
+   },
+   "caption": "Voyager 2 photographed it in 1986. It's called Verona Rupes, and it's estimated to be up to 20 kilometers tall."
+  },
+  {
+   "text": "That's around ten times the depth of the Grand Canyon.",
+   "scene": {
+    "type": "bars",
+    "title": "HOW DEEP IS THE DROP?",
+    "unit": " km",
+    "items": [
+     {
+      "label": "VERONA RUPES",
+      "value": 20,
+      "col": "ice"
+     },
+     {
+      "label": "GRAND CANYON",
+      "value": 2,
+      "col": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "text": "And more than twice the height of Mount Everest, on a moon that's only a few hundred kilometers across.",
+   "scene": {
+    "type": "cliff",
+    "mode": "height",
+    "lines": [
+     "MORE THAN",
+     "2× EVEREST"
+    ]
+   }
+  },
+  {
+   "text": "And because Miranda's gravity is so weak, a fall from the top would take about twelve minutes.",
+   "scene": {
+    "type": "cliff",
+    "mode": "fall",
+    "lines": []
+   },
+   "caption": "And because Miranda's gravity is so weak, a fall from the top would take about 12 minutes."
+  },
+  {
+   "text": "You'd reach the bottom at around two hundred kilometers an hour, about the speed of a race car. NASA's astronomy picture of the day even said it might be survivable, with the right airbags.",
+   "scene": {
+    "type": "cliff",
+    "mode": "land",
+    "lines": [
+     "~200 KM/H",
+     "AT THE BOTTOM"
+    ]
+   },
+   "caption": "You'd reach the bottom at around 200 kilometers an hour, about the speed of a race car. NASA's astronomy picture of the day even said it might be survivable, with the right airbags.",
+   "pause": 0.6
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "THE MOON GOING BACKWARD",
+    "sub": "Triton"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Neptune's biggest moon, Triton, is a rebel. It orbits backward, against the direction Neptune spins.",
+   "scene": {
+    "type": "triton",
+    "mode": "orbit",
+    "label": "TRITON ORBITS BACKWARD"
+   }
+  },
+  {
+   "text": "It's the only large moon in the whole solar system that does this.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE ONLY LARGE MOON",
+     "THAT ORBITS BACKWARD"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 100,
+    "y": 430
+   }
+  },
+  {
+   "text": "That's a big clue that it wasn't born there. Scientists think Triton was captured, pulled in from the Kuiper Belt, the icy zone beyond Neptune.",
+   "scene": {
+    "type": "triton",
+    "mode": "capture",
+    "label": "CAPTURED FROM THE KUIPER BELT"
+   }
+  },
+  {
+   "text": "It's one of the coldest places we've ever seen, around minus two hundred and thirty-five degrees Celsius. And yet, Voyager two saw plumes shooting about eight kilometers into the sky.",
+   "scene": {
+    "type": "geysers",
+    "title": "TRITON · ABOUT −235 °C",
+    "label": "PLUMES ABOUT 8 KM HIGH",
+    "tint": [
+     235,
+     215,
+     205
+    ]
+   },
+   "caption": "It's one of the coldest places we've ever seen, around minus 235 degrees Celsius. And yet, Voyager 2 saw plumes shooting about 8 kilometers into the sky."
+  },
+  {
+   "text": "And going backward comes at a price. Neptune's gravity is slowly dragging Triton inward. Millions of years from now, it may be torn apart and become a new ring around Neptune.",
+   "scene": {
+    "type": "triton",
+    "mode": "spiral",
+    "label": "ONE DAY: A NEW RING?"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "THE HIDDEN OCEAN",
+    "sub": "Europa"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Jupiter's moon Europa looks like a cracked ball of ice.",
+   "scene": {
+    "type": "planet",
+    "stops": [
+     [
+      160,
+      110,
+      80
+     ],
+     [
+      215,
+      190,
+      160
+     ],
+     [
+      240,
+      232,
+      220
+     ]
+    ],
+    "lines": [
+     "EUROPA",
+     "A CRACKED ICE BALL"
+    ],
+    "x": 560,
+    "r": 300,
+    "tx": 1400,
+    "ty": 440,
+    "size": 76,
+    "seed": 5,
+    "moon": true
+   }
+  },
+  {
+   "text": "But under an icy shell, probably fifteen to twenty-five kilometers thick, scientists think there's a deep ocean of liquid water.",
+   "scene": {
+    "type": "europa",
+    "mode": "layers"
+   },
+   "caption": "But under an icy shell, probably 15 to 25 kilometers thick, scientists think there's a deep ocean of liquid water."
+  },
+  {
+   "text": "That ocean may be sixty to a hundred and fifty kilometers deep. Earth's oceans average about four.",
+   "scene": {
+    "type": "bars",
+    "title": "OCEAN DEPTH",
+    "unit": " km",
+    "items": [
+     {
+      "label": "EUROPA (UP TO)",
+      "value": 150,
+      "col": "ice"
+     },
+     {
+      "label": "EARTH (AVERAGE)",
+      "value": 4,
+      "col": "gold"
+     }
+    ]
+   },
+   "caption": "That ocean may be 60 to 150 kilometers deep. Earth's oceans average about 4."
+  },
+  {
+   "text": "Add it all up, and NASA estimates Europa may hold about twice as much water as all of Earth's oceans combined.",
+   "scene": {
+    "type": "europa",
+    "mode": "drops"
+   }
+  },
+  {
+   "text": "Liquid water is one of the key ingredients for life as we know it. That's why scientists are so excited about this little moon.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "LIQUID WATER",
+     "= A KEY INGREDIENT FOR LIFE"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 96,
+    "y": 430
+   }
+  },
+  {
+   "text": "And NASA's Europa Clipper spacecraft is already on its way there to take a closer look.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "EUROPA CLIPPER",
+     "ON ITS WAY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 430,
+    "planet": {
+     "stops": [
+      [
+       160,
+       110,
+       80
+      ],
+      [
+       215,
+       190,
+       160
+      ],
+      [
+       240,
+       232,
+       220
+      ]
+     ],
+     "r": 170,
+     "seed": 5,
+     "moon": true
+    },
+    "px": 1650,
+    "py": 840
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "THE MOON WHERE YOU COULD FLY",
+    "sub": "Titan"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Saturn's biggest moon, Titan, is the only world besides Earth known to have rain falling from clouds and lakes of liquid on its surface.",
+   "scene": {
+    "type": "titan",
+    "mode": "rain",
+    "lines": [
+     "RAIN AND LAKES",
+     "ON ANOTHER WORLD"
+    ]
+   }
+  },
+  {
+   "text": "But on Titan, the rain and the lakes aren't water. They're methane and ethane. Basically, liquid natural gas.",
+   "scene": {
+    "type": "titan",
+    "mode": "rain",
+    "lines": [
+     "IT RAINS",
+     "METHANE"
+    ]
+   }
+  },
+  {
+   "text": "Titan's air is thick, about one and a half times Earth's pressure at the surface. And its gravity is only around a seventh of ours.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "AIR: ~1.5× EARTH'S PRESSURE",
+     "GRAVITY: ~1/7 OF EARTH'S"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 88,
+    "y": 430,
+    "planet": {
+     "stops": [
+      [
+       220,
+       150,
+       60
+      ],
+      [
+       200,
+       130,
+       50
+      ],
+      [
+       230,
+       170,
+       80
+      ]
+     ],
+     "r": 180
+    },
+    "px": 1650,
+    "py": 850
+   },
+   "caption": "Titan's air is thick, about 1.5 times Earth's pressure at the surface. And its gravity is only around 1/7 of ours."
+  },
+  {
+   "text": "Put those two together, and something amazing becomes possible.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THICK AIR",
+     "+ LOW GRAVITY ="
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 430
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Scientists say a person could strap wings onto their spacesuit, flap them, take a running start, and lift off.",
+   "scene": {
+    "type": "titan",
+    "mode": "fly",
+    "lines": [
+     "YOU COULD",
+     "FLY"
+    ]
+   }
+  },
+  {
+   "text": "A student study at the University of Leicester calculated that a fast runner, with wings about fifteen square feet in size, could take off.",
+   "scene": {
+    "type": "titan",
+    "mode": "fly2",
+    "lines": [
+     "~15 SQ FT",
+     "OF WING"
+    ]
+   },
+   "caption": "A student study at the University of Leicester calculated that a fast runner, with wings about 15 square feet in size, could take off."
+  },
+  {
+   "text": "A moon with natural gas rain, where people could fly with their own arms. And it's real.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "GAS RAIN.",
+     "HUMAN FLIGHT."
+    ],
+    "stamp": "TRUE"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Quick recap. A day longer than a year. Ice next to the Sun. A blue sunset on the red planet. A hexagon on Saturn.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "A DAY LONGER THAN A YEAR",
+     "ICE NEXT TO THE SUN",
+     "MARS'S BLUE SUNSET",
+     "SATURN'S HEXAGON"
+    ]
+   }
+  },
+  {
+   "text": "Supersonic winds on Neptune. Four hundred volcanoes on Io. A twelve-minute fall on Miranda.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "SUPERSONIC WINDS",
+     "400 VOLCANOES",
+     "THE 12-MINUTE FALL"
+    ]
+   },
+   "caption": "Supersonic winds on Neptune. 400 volcanoes on Io. A 12-minute fall on Miranda."
+  },
+  {
+   "text": "A moon going backward. A hidden ocean bigger than ours. And a moon where you could fly.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE BACKWARD MOON",
+     "THE HIDDEN OCEAN",
+     "THE MOON WHERE YOU FLY"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Which one sounded the most fake? Tell me in the comments. A new deep dive comes out every Tuesday and Friday. See you in the next one.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.2
+   }
+  }
+ ]
+}
