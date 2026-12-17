@@ -1335,9 +1335,14 @@
    "topic": "Pistachios can catch fire by themselves",
    "hook": "Pistachios can set themselves on fire.",
    "facts": "Stored in bulk, pistachios' high fat content can self-heat and spontaneously combust (German Transport Information Service).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "shipping-container",
-   "style_idea": "Cargo container stencil graphics: hazard placards, temperature gauge climbing."
+   "style_idea": "Cargo container stencil graphics: hazard placards, temperature gauge climbing.",
+   "title": "Pistachios Can Set Themselves on Fire 🔥 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day86.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=423994952925069804",
+   "engine": "engine/styles/day86_stencilcargo.py",
+   "spec": "specs/day86_pistachio_fire.json"
   },
   {
    "day": 87,
