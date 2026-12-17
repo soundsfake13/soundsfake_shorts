@@ -167,9 +167,18 @@
    "ep": 12,
    "date": "2026-12-18",
    "topic": "The Solar System's strangest worlds",
-   "title": null,
+   "title": "You'd Fall for 12 Minutes: 10 Strange Worlds That Sound Fake",
    "fact_ideas": "Ideas: Io volcanoes, Enceladus geysers (used? check ep01), Triton retrograde, Miranda cliffs (Verona Rupes ~20 km), Mercury ice in craters, Venus hot, Ceres bright spots, Saturn hexagon, Uranus seasons 42 years, Neptune winds 2,000 km/h. Avoid ep01 repeats.",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep12.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep12.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7958378608470307050",
+   "metricool_id": 472448279,
+   "spec": "specs/long/ep12_worlds.json",
+   "engine": "engine/long/ep12_worlds.py",
+   "duration": "8:32",
+   "facts": "Venus day (243 d) > year (225 d), Sun rises in the west, 117-day sunrise-to-sunset, ~467 C; Mercury ice in permanently shadowed craters (MESSENGER 2012, >2 mi over DC, ~1 trillion t); Mars blue sunset (Curiosity, Apr 15 2015); Saturn hexagon jet stream ~360 km/h, wider than two Earths, seen since early 1980s; Neptune winds >2,000 km/h, supersonic, sunlight ~900x dimmer, Voyager 2 1989; Io ~400 volcanoes, tidal heating, Juno Dec 2024 hot spot bigger than Lake Superior, ~6x all power plants; Miranda Verona Rupes up to ~20 km, ~10x Grand Canyon, 12-min fall at ~200 km/h; Triton only large retrograde moon, captured from Kuiper Belt, ~-235 C, 8 km plumes, may be torn into a ring; Europa ocean under 15-25 km ice, 60-150 km deep, ~2x Earth's ocean water; Titan methane rain and lakes, 1.5x pressure, ~1/7 gravity, humans could fly with strapped-on wings (Leicester ~15 sq ft)",
+   "note": "Scheduled 2026-12-18 21:00 Asia/Yerevan (Metricool brand 7727862). Custom thumbnail accepted."
   },
   {
    "ep": 13,
