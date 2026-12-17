@@ -1,0 +1,20 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Pistachios can set themselves on fire.", "pause": 0.12,
+   "scene": {"type": "hook"}},
+  {"text": "No match. No spark. And what starts it is even stranger.", "pause": 0.12,
+   "scene": {"type": "tease"}},
+  {"text": "Pistachios are about half fat, up to fifty-five percent.",
+   "caption": "Pistachios are about half fat, up to 55%.", "pause": 0.12,
+   "scene": {"type": "plate"}},
+  {"text": "Ship them by the ton, and the nuts are still alive. They keep breathing.", "pause": 0.12,
+   "scene": {"type": "hold"}},
+  {"text": "The trigger? Just a little moisture. The fat breaks down, and the cargo heats itself up.", "pause": 0.12,
+   "scene": {"type": "gauge"}},
+  {"text": "Damp, fresh pistachios can get hot enough to ignite. So shipping guides treat them as a fire risk.", "pause": 0.14,
+   "scene": {"type": "placard"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.45}}
+ ]
+}
