@@ -1366,11 +1366,17 @@
    "date": "2026-12-19",
    "time": "19:00",
    "topic": "Penguins propose with pebbles",
-   "hook": "Penguins propose with a pebble.",
+   "hook": "Penguins flirt with pebbles.",
    "facts": "Gentoo (and Adélie) males present smooth pebbles to females for nest building; prized and even stolen.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "snowglobe",
-   "style_idea": "Snow globe diorama: glass dome reflections, falling snow, tiny penguins."
+   "style_idea": "Snow globe diorama: glass dome reflections, falling snow, tiny penguins.",
+   "title": "Penguins Flirt With Pebbles... Then Steal Them 🐧 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day88.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=1478232199643022338",
+   "engine": "engine/styles/day88_snowglobe.py",
+   "spec": "specs/day88_penguin_pebbles.json",
+   "note": "'Smoothest pebble wins' myth avoided; hook softened from 'propose' to 'flirt' (pebbles are verified courtship/bonding gifts)."
   },
   {
    "day": 89,
