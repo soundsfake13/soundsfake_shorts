@@ -1385,9 +1385,15 @@
    "topic": "Tug of war was an Olympic sport",
    "hook": "Tug of war used to be an Olympic sport.",
    "facts": "Olympic event 1900–1920; Great Britain (City of London Police) won multiple medals.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "olympic-poster",
-   "style_idea": "1920s Art Deco sports poster: bold geometry, rope tension, medals."
+   "style_idea": "1920s Art Deco sports poster: bold geometry, rope tension, medals.",
+   "title": "Tug of War Was an Olympic Sport. Then Came the Boots 🥇 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day89.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=658032369502930345",
+   "engine": "engine/styles/day89_decoathletics.py",
+   "spec": "specs/day89_olympic_tug_of_war.json",
+   "style_note": "Deco athletics: airbrushed 1920s sports poster, geometric pullers + chorus line, medals, boot, speed-stripe wipes, rope-pull FAKE->TRUE; brass-band march. Facts verified (Wikipedia, Olympedia, Olympic.ca, Mental Floss, Topend Sports). claudevideo.org could not be fetched this run."
   },
   {
    "day": 90,
