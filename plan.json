@@ -1419,9 +1419,15 @@
    "topic": "The Sun could fit about 1.3 million Earths",
    "hook": "You could fit over a million Earths inside the Sun.",
    "facts": "Volume ratio ~1.3 million (NASA); Sun is 99.8% of Solar System mass.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "solar-scope",
-   "style_idea": "Hydrogen-alpha solar telescope look: textured orange sun, granulation, tiny Earths filling it."
+   "style_idea": "Hydrogen-alpha solar telescope look: textured orange sun, granulation, tiny Earths filling it.",
+   "title": "A Million Earths Fit Inside the Sun. That's Not the Weird Part ☀️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day91.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-3128629211235794678",
+   "engine": "engine/styles/day91_solarscope.py",
+   "spec": "specs/day91_sun_million_earths.json",
+   "note": "Script says '1.3 million squished Earths' (volume ratio; Sky at Night: only with no gaps); unverified ~960,000 packing figure not used. Payoff: Sun weighs ~333,000 Earths, Earth ~3.9x denser (NASA NSSDC densities). claudevideo.org not reachable this run."
   },
   {
    "day": 92,
