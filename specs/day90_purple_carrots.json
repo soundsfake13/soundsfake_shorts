@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "Carrots used to be purple.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "So who made them orange? Wait for the twist.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "The first farmed carrots came from around Afghanistan. They were purple and yellow.", "pause": 0.12, "scene": {"type": "origin"}},
+  {"text": "By the thirteen hundreds, purple and yellow carrots grew in Europe and China.", "caption": "By the 1300s, purple and yellow carrots grew in Europe and China.", "pause": 0.12, "scene": {"type": "spread"}},
+  {"text": "Old Dutch market paintings still show them, purple and pale yellow.", "pause": 0.12, "scene": {"type": "paint"}},
+  {"text": "Then, in the sixteen hundreds, Dutch growers picked out orange ones.", "caption": "Then, in the 1600s, Dutch growers picked out orange ones.", "pause": 0.12, "scene": {"type": "orange"}},
+  {"text": "And orange was the Dutch royal family's color. Probably just a coincidence.", "pause": 0.14, "scene": {"type": "twist"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end", "click_at": 0.42}}
+ ]
+}

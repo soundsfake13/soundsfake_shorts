@@ -1,0 +1,8 @@
+# Day 90 — Carrots used to be purple — sources (checked 2026-12-19)
+
+- USDA Agricultural Research Service, P. W. Simon, "Carrot Facts": carrots originated in Afghanistan (possibly N. Iran/Pakistan); 900–1000 AD purple and yellow carrots spread from Afghanistan to the eastern Mediterranean; 1300s purple and yellow carrots in western Europe and China; orange type first reported in the Netherlands. https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts
+- Stolarczyk & Janick, "Carrot: History and Iconography", Chronica Horticulturae 51(2), 2011 (Purdue NewCrop PDF): first domesticated in Afghanistan; "purple or yellow were the first colors of domesticates"; orange types commonly thought to originate in the Netherlands and displaced purple forms by the 17th century; Nicolaes Maes "Vegetable Market" (1655–65, Rijksmuseum) shows purple and pale yellow carrots. https://www.hort.purdue.edu/NEWCROP/pdfs/ch5102-carrot.pdf
+- O. Banga, "Origin and Distribution of the Western Cultivated Carrot", Genetica Agraria 17 (1963), WUR PDF: first orange types selected in the Netherlands in the 17th century; 16th–17th c. Dutch paintings show purple and yellow carrots. https://deoerakker.cgn.wur.nl/docs/Carrot%20Origin%20Orange.pdf
+- BBC Science Focus, "Why are carrots orange?": Dutch growers developed orange varieties; orange being the Dutch royal family's colour "was probably a coincidence". https://www.sciencefocus.com/qanda/carrot-colours-orange
+
+Notes: dates for orange carrots vary by source (Science Focus 16th c., USDA 1700s); script uses "the 1600s" (Banga, Purdue). The William of Orange story is presented only as "probably just a coincidence", as Science Focus puts it.
