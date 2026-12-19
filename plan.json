@@ -1402,9 +1402,15 @@
    "topic": "Carrots used to be purple",
    "hook": "Carrots used to be purple.",
    "facts": "Early domesticated carrots (Afghanistan region) were purple/yellow; orange carrots developed in the Netherlands ~17th c.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "dutch-still-life",
-   "style_idea": "Dutch golden-age still life: dark backdrop, glossy vegetables, painterly light."
+   "style_idea": "Dutch golden-age still life: dark backdrop, glossy vegetables, painterly light.",
+   "title": "Carrots Used to Be Purple. So Who Made Them Orange? 🥕 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day90.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2941905501198859718",
+   "engine": "engine/styles/day90_stilllife.py",
+   "spec": "specs/day90_purple_carrots.json",
+   "note": "Orange date given as the 1600s (Banga 1963, Purdue/Chronica Hort.); sources differ (16th–18th c.). William of Orange link stated only as 'probably just a coincidence' (BBC Science Focus)."
   },
   {
    "day": 91,
