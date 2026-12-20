@@ -1453,9 +1453,15 @@
    "topic": "Space smells like seared steak",
    "hook": "Astronauts say space smells like seared steak.",
    "facts": "Astronauts report a smell on suits after spacewalks: seared steak, hot metal, welding fumes (NASA, Don Pettit).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "astronaut-diary",
-   "style_idea": "Astronaut's ISS diary: polaroids, velcro patches, floating notes."
+   "style_idea": "Astronaut's ISS diary: polaroids, velcro patches, floating notes.",
+   "title": "Space Smells Like Seared Steak. So How Do They Know? 🥩 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day93.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=4824748267287367111",
+   "engine": "engine/styles/day93_astrodiary.py",
+   "spec": "specs/day93_space_smells_steak.json",
+   "note": "Smell framed as astronauts' descriptions (Space.com, Live Science, Smithsonian); atomic-oxygen cause stated as 'the best guess' (sources: unproven). Chemist = Steve Pearce, commissioned by NASA 2008 for training (name not used). claudevideo.org unreachable this run."
   },
   {
    "day": 94,
