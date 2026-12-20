@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {"text": "The sunlight on your face is eight minutes old.", "caption": "The sunlight on your face is 8 minutes old.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "But that's the fast part of its trip.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Light is the fastest thing there is. Three hundred thousand kilometers every second.", "caption": "Light is the fastest thing there is. 300,000 km every second.", "pause": 0.12, "scene": {"type": "speed"}},
+  {"text": "But the Sun is a hundred and fifty million kilometers away.", "caption": "But the Sun is 150 million km away.", "pause": 0.12, "scene": {"type": "distance"}},
+  {"text": "So its light takes about eight minutes and twenty seconds to reach us.", "caption": "So its light takes about 8 minutes and 20 seconds to reach us.", "pause": 0.12, "scene": {"type": "race"}},
+  {"text": "Here's the slow part. That energy spent tens of thousands of years escaping the Sun's core.", "pause": 0.12, "scene": {"type": "core"}},
+  {"text": "So the warmth on your face is older than the pyramids.", "pause": 0.14, "scene": {"type": "pyramids"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+ ]
+}
