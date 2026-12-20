@@ -1,0 +1,61 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "Astronauts say space smells like seared steak.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "But no one can sniff space. So how do they know?",
+   "pause": 0.12,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "After a spacewalk, the smell clings to their suits, helmets and tools.",
+   "pause": 0.1,
+   "scene": {
+    "type": "suits"
+   }
+  },
+  {
+   "text": "When the airlock fills with air again, they catch a whiff.",
+   "pause": 0.1,
+   "scene": {
+    "type": "airlock"
+   }
+  },
+  {
+   "text": "They compare it to seared steak, hot metal and welding fumes.",
+   "pause": 0.12,
+   "scene": {
+    "type": "compare"
+   }
+  },
+  {
+   "text": "The best guess? Lone oxygen atoms on their gear, reacting with the station's air.",
+   "pause": 0.12,
+   "scene": {
+    "type": "oxygen"
+   }
+  },
+  {
+   "text": "NASA even hired a chemist to recreate the smell for astronaut training.",
+   "pause": 0.14,
+   "scene": {
+    "type": "chemist"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
