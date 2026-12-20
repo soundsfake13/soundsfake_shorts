@@ -1436,9 +1436,15 @@
    "topic": "Sunlight is 8 minutes old",
    "hook": "The sunlight on your face is 8 minutes old.",
    "facts": "Light takes ~8 min 20 s to travel 150 million km from the Sun to Earth (NASA).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "light-trail",
-   "style_idea": "Long-exposure light trails across black, a photon racing with a stopwatch."
+   "style_idea": "Long-exposure light trails across black, a photon racing with a stopwatch.",
+   "title": "Your Sunlight Is 8 Minutes Old. That's the Fast Part ☀️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day92.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-8384892975329162432",
+   "engine": "engine/styles/day92_lighttrail.py",
+   "spec": "specs/day92_sunlight_8_minutes.json",
+   "note": "Core-escape time stated only as 'tens of thousands of years' (sources range from ~40,000 yrs (NASA SVS) to ~1 million+ (NASA MSFC/UCAR)) and phrased as 'energy'. claudevideo.org unreachable this run."
   },
   {
    "day": 93,
