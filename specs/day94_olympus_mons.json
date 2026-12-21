@@ -1,0 +1,18 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "The tallest volcano we know is on Mars.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And you could stand on it without even noticing.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "It's called Olympus Mons, and it's about twenty-two kilometers tall.",
+   "caption": "It's called Olympus Mons, and it's about 22 km tall.", "pause": 0.1, "scene": {"type": "height"}},
+  {"text": "That's about two and a half Mount Everests, stacked up.",
+   "caption": "That's about 2.5 Mount Everests, stacked up.", "pause": 0.1, "scene": {"type": "everest"}},
+  {"text": "Its base is about six hundred kilometers wide. Roughly the size of Arizona.",
+   "caption": "Its base is about 600 km wide. Roughly the size of Arizona.", "pause": 0.1, "scene": {"type": "width"}},
+  {"text": "So its slopes are gentle. On average, only about five percent.",
+   "caption": "So its slopes are gentle. On average, only about 5%.", "pause": 0.1, "scene": {"type": "slope"}},
+  {"text": "Standing on it, it would just look like a gently sloping plain.", "pause": 0.14, "scene": {"type": "plain"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+ ]
+}

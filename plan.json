@@ -1555,9 +1555,15 @@
    "topic": "Olympus Mons is 2.5 times taller than Everest",
    "hook": "The tallest volcano we know is on Mars.",
    "facts": "Olympus Mons ~22 km high (~2.5x Everest), as wide as Arizona/France-sized base (NASA).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "retro-sci-fi",
-   "style_idea": "1950s pulp sci-fi magazine cover: halftone, bold type, retro rocket over the volcano."
+   "style_idea": "1950s pulp sci-fi magazine cover: halftone, bold type, retro rocket over the volcano.",
+   "title": "You Could Stand on This Volcano and Never Know 🌋 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day94.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-7888370604649593684",
+   "engine": "engine/styles/day94_atomicsilkscreen.py",
+   "spec": "specs/day94_olympus_mons.json",
+   "note": "Height said as 'about 22 km' (NASA 21.9 km); '2.5 Everests' = 21.9/8.85 (sources measured from the plains say ~3x). France comparison dropped (single source). Arizona outline is simplified. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832 (new account)."
   },
   {
    "day": 95,
