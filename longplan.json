@@ -192,9 +192,18 @@
    "ep": 13,
    "date": "2026-12-22",
    "topic": "Ancient world facts",
-   "title": null,
+   "title": "Built 6,000 Years Before Stonehenge: 10 Ancient Facts That Sound Fake",
    "fact_ideas": "Ideas: Roman concrete self-healing (2023 MIT), Antikythera mechanism, Egyptian workers paid in beer, Library of Alexandria myths (careful), Ancient Greek vending machine (Hero), Damascus steel, Baghdad battery (contested → skip), Sumerian beer recipe, Great Pyramid alignment, Göbekli Tepe older than Stonehenge by ~6,000 years.",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep13.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep13.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3170192163107616499",
+   "metricool_id": 478085566,
+   "spec": "specs/long/ep13_ancient.json",
+   "engine": "engine/long/ep13_ancient.py",
+   "duration": "9:33",
+   "facts": "Ea-nasir copper complaint (Ur, c.1750 BC, more complaints in his house); Royal Game of Ur boards c.2600-2400 BC, rules tablet c.177 BC decoded by Finkel early 1980s; Hurrian Hymn No. 6 (~3,400 y, Ugarit, Nikkal, lyre); YBC 7289 sqrt2 = 1.41421296 (<1 part in 2M), 1,000+ y before Pythagoras; Roman roads ~300,000 km c.AD150 (Itiner-e 2025), ~7x Earth, ~3% exactly located; self-healing lime-clast concrete (MIT 2023, healed in 2 weeks), Pantheon largest unreinforced concrete dome; Lycurgus cup green/red, gold+silver ~50 nm, solved 1990; Diary of Merer (Wadi al-Jarf 2013, oldest papyri, ~40 men, Tura->Giza, Akhet-Khufu); Gobekli Tepe ~11,600 y, ~6,000 y before Stonehenge, hunter-gatherers; Herculaneum scrolls read via X-ray + AI ('porphyras' 2023, $700k prize 2024, 2,000+ chars)",
+   "note": "Scheduled 2026-12-22 21:00 Asia/Yerevan (Metricool brand 7729832). Custom thumbnail accepted."
   },
   {
    "ep": 14,
