@@ -1,0 +1,823 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "In southern Turkey, there's a ring of giant carved stone pillars that's about six thousand years older than Stonehenge. And the people who built it had never farmed a single field.",
+   "scene": {
+    "type": "gobekli",
+    "mode": "hook",
+    "lines": [
+     "6,000 YEARS",
+     "BEFORE STONEHENGE"
+    ]
+   },
+   "caption": "In southern Turkey, there's a ring of giant carved stone pillars that's about 6,000 years older than Stonehenge. And the people who built it had never farmed a single field."
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll find out how we're reading books that a volcano burned to charcoal two thousand years ago, without opening a single page.",
+   "scene": {
+    "type": "scroll",
+    "mode": "tease",
+    "lines": [
+     "BURNED BY A VOLCANO.",
+     "READ 2,000 YEARS LATER."
+    ]
+   },
+   "caption": "And that's not even the wildest one. Before this video ends, you'll find out how we're reading books that a volcano burned to charcoal 2,000 years ago, without opening a single page."
+  },
+  {
+   "text": "Ten facts from the ancient world that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "10 ANCIENT FACTS",
+     "THAT SOUND FAKE"
+    ],
+    "sub": "ALL REAL · SOURCES IN THE DESCRIPTION",
+    "size": 120
+   },
+   "caption": "10 facts from the ancient world that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "THE OLDEST COMPLAINT",
+    "sub": "an angry customer, 3,770 years ago"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Around seventeen fifty B.C., in the city of Ur, in what's now southern Iraq, a man named Nanni pressed an angry letter into a clay tablet.",
+   "scene": {
+    "type": "tablet",
+    "mode": "letter",
+    "lines": [
+     "UR · c. 1750 BC",
+     "FROM: NANNI",
+     "TO: EA-NASIR"
+    ]
+   },
+   "caption": "Around 1750 BC, in the city of Ur, in what's now southern Iraq, a man named Nanni pressed an angry letter into a clay tablet."
+  },
+  {
+   "text": "He had paid a merchant called Ea-nasir for fine quality copper. What arrived was low grade.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ORDERED: FINE COPPER",
+     "DELIVERED: LOW-GRADE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104,
+    "y": 430
+   }
+  },
+  {
+   "text": "And Nanni was not happy. Quote: I will not accept here any copper from you that is not of fine quality.",
+   "scene": {
+    "type": "quote",
+    "lines": [
+     "I will not accept here",
+     "any copper from you that",
+     "is not of fine quality."
+    ],
+    "by": "NANNI TO EA-NASIR · c. 1750 BC · tr. A. L. OPPENHEIM"
+   }
+  },
+  {
+   "text": "He also complained that his messenger had been treated with contempt, and that he still hadn't got his money back.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "RUDE TO MY MESSENGER.",
+     "KEPT MY MONEY."
+    ],
+    "stamp": "REFUND!"
+   }
+  },
+  {
+   "text": "And here's the best part. Archaeologists found more complaint letters from other unhappy customers in the ruins of Ea-nasir's house. He kept the angry mail.",
+   "scene": {
+    "type": "tablet",
+    "mode": "pile",
+    "lines": [
+     "MORE COMPLAINTS",
+     "FOUND IN HIS HOUSE"
+    ]
+   }
+  },
+  {
+   "text": "Today the tablet is in the British Museum, and it's listed as the oldest written customer complaint. About three thousand seven hundred and seventy years old.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 3770,
+    "suffix": " YEARS",
+    "label": "OLDEST WRITTEN CUSTOMER COMPLAINT",
+    "note": "now in the British Museum",
+    "secs": 2.2
+   },
+   "caption": "Today the tablet is in the British Museum, and it's listed as the oldest written customer complaint. About 3,770 years old.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THE GAME WITH LOST RULES",
+    "sub": "4,500 years of board games"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In the nineteen twenties, archaeologists digging the royal cemetery at Ur found beautiful game boards, about four thousand five hundred years old.",
+   "scene": {
+    "type": "board",
+    "mode": "board",
+    "label": "ROYAL CEMETERY OF UR · c. 2600–2400 BC"
+   },
+   "caption": "In the 1920s, archaeologists digging the royal cemetery at Ur found beautiful game boards, about 4,500 years old."
+  },
+  {
+   "text": "Twenty squares, inlaid with shell and stone, decorated with flower-shaped rosettes. One problem. Nobody knew how to play.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "A GAME.",
+     "BUT NO RULES."
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 140,
+    "y": 400
+   }
+  },
+  {
+   "text": "Then, in the early nineteen eighties, a British Museum curator, Irving Finkel, translated a clay tablet written by a Babylonian scribe around one seventy seven B.C.",
+   "scene": {
+    "type": "tablet",
+    "mode": "rules",
+    "lines": [
+     "BABYLON · c. 177 BC",
+     "THE RULES,",
+     "WRITTEN DOWN"
+    ]
+   },
+   "caption": "Then, in the early 1980s, a British Museum curator, Irving Finkel, translated a clay tablet written by a Babylonian scribe around 177 BC."
+  },
+  {
+   "text": "It explained the game. It's a race: two players dash their pieces across the board.",
+   "scene": {
+    "type": "board",
+    "mode": "play",
+    "label": "A RACE GAME FOR TWO"
+   }
+  },
+  {
+   "text": "Think about the timeline. The oldest boards, then the rules written down more than two thousand years later, then decoded in our lifetime.",
+   "scene": {
+    "type": "timeline",
+    "span": [
+     -2700,
+     2100
+    ],
+    "points": [
+     [
+      -2500,
+      "OLDEST BOARDS"
+     ],
+     [
+      -177,
+      "RULES WRITTEN"
+     ],
+     [
+      1982,
+      "RULES DECODED"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Which means you can play the oldest board game rules we know, tonight.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "YOU CAN PLAY IT",
+     "TONIGHT"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "THE OLDEST SONG",
+    "sub": "a hit from 1400 BC"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In the nineteen fifties, in the ancient city of Ugarit, on the coast of modern Syria, archaeologists found clay tablets covered in strange signs.",
+   "scene": {
+    "type": "tablet",
+    "mode": "song",
+    "lines": [
+     "UGARIT · SYRIA",
+     "FOUND IN THE 1950s"
+    ]
+   },
+   "caption": "In the 1950s, in the ancient city of Ugarit, on the coast of modern Syria, archaeologists found clay tablets covered in strange signs."
+  },
+  {
+   "text": "They turned out to be music. Lyrics, plus instructions for playing them on a lyre.",
+   "scene": {
+    "type": "lyre",
+    "mode": "play",
+    "label": "LYRICS + LYRE INSTRUCTIONS"
+   }
+  },
+  {
+   "text": "Only one tablet is complete enough to play. It's called Hurrian Hymn number six, and it's about three thousand four hundred years old.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 3400,
+    "suffix": " YEARS",
+    "label": "HURRIAN HYMN No. 6",
+    "note": "the oldest known song with its melody written down",
+    "secs": 2.0
+   },
+   "caption": "Only one tablet is complete enough to play. It's called Hurrian Hymn No. 6, and it's about 3,400 years old."
+  },
+  {
+   "text": "It's the oldest known song with its melody written down. A hymn to Nikkal, a goddess linked with orchards and the Moon.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "A SONG FOR NIKKAL",
+     "GODDESS OF ORCHARDS & THE MOON"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 96,
+    "y": 440
+   }
+  },
+  {
+   "text": "Scholars still argue about exactly how to read the notes, so every version you can hear today is a reconstruction. But someone, three and a half thousand years ago, wanted this tune remembered.",
+   "scene": {
+    "type": "lyre",
+    "mode": "notes",
+    "label": "EVERY VERSION IS A RECONSTRUCTION"
+   },
+   "caption": "Scholars still argue about exactly how to read the notes, so every version you can hear today is a reconstruction. But someone, 3,500 years ago, wanted this tune remembered.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "HOMEWORK THAT'S STILL RIGHT",
+    "sub": "a math tablet that fits in your palm"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "This is a small, round clay tablet from ancient Mesopotamia, about three thousand seven hundred years old. It fits in your palm, and it was probably a student's.",
+   "scene": {
+    "type": "sqrt",
+    "mode": "tablet",
+    "label": "YBC 7289 · c. 1800–1600 BC"
+   },
+   "caption": "This is a small, round clay tablet from ancient Mesopotamia, about 3,700 years old. It fits in your palm, and it was probably a student's."
+  },
+  {
+   "text": "Scratched into it: a square, its two diagonals, and a number written along the diagonal.",
+   "scene": {
+    "type": "sqrt",
+    "mode": "draw",
+    "label": "A SQUARE + ITS DIAGONALS"
+   }
+  },
+  {
+   "text": "That number is the square root of two, written in base sixty, the Babylonian number system.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "√2",
+     "WRITTEN IN BASE 60"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 150,
+    "y": 380
+   },
+   "caption": "That number is the square root of 2, written in base 60, the Babylonian number system."
+  },
+  {
+   "text": "Convert it, and you get one point four one four two one two nine six. The true value is one point four one four two one three five six.",
+   "scene": {
+    "type": "sqrt",
+    "mode": "compare"
+   },
+   "caption": "Convert it, and you get 1.41421296. The true value is 1.41421356."
+  },
+  {
+   "text": "It's off by less than one part in two million. And it was written more than a thousand years before Pythagoras was born.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "OFF BY < 1 PART IN 2,000,000",
+     "1,000+ YEARS BEFORE PYTHAGORAS"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 88,
+    "y": 450
+   },
+   "caption": "It's off by less than 1 part in 2 million. And it was written more than 1,000 years before Pythagoras was born.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "ROADS AROUND THE WORLD",
+    "sub": "the Roman road network, re-measured"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In twenty twenty-five, researchers published the most detailed map yet of the Roman Empire's roads, as they were around the year one fifty A.D.",
+   "scene": {
+    "type": "roads",
+    "mode": "grow",
+    "label": "ROMAN ROADS · c. AD 150"
+   },
+   "caption": "In 2025, researchers published the most detailed map yet of the Roman Empire's roads, as they were around the year AD 150."
+  },
+  {
+   "text": "The total: about three hundred thousand kilometers of road. Nearly double the earlier estimates.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 300000,
+    "suffix": " KM",
+    "label": "OF ROMAN ROADS",
+    "note": "nearly double earlier estimates",
+    "secs": 2.2
+   },
+   "caption": "The total: about 300,000 kilometers of road. Nearly double the earlier estimates."
+  },
+  {
+   "text": "That's enough road to wrap around the entire Earth about seven times.",
+   "scene": {
+    "type": "roads",
+    "mode": "earth"
+   }
+  },
+  {
+   "text": "And the strangest part: we only know the exact location of about three percent of it. The rest has to be pieced together like a giant puzzle.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "EXACT ROUTE KNOWN:",
+     "ONLY ≈ 3%"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "caption": "And the strangest part: we only know the exact location of about 3% of it. The rest has to be pieced together like a giant puzzle.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "CONCRETE THAT HEALS ITSELF",
+    "sub": "the Roman recipe, decoded in 2023"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Rome's Pantheon was dedicated almost nineteen hundred years ago, and it still has the world's largest unreinforced concrete dome.",
+   "scene": {
+    "type": "concrete",
+    "mode": "dome",
+    "label": "THE PANTHEON · DEDICATED c. AD 128"
+   },
+   "caption": "Rome's Pantheon was dedicated almost 1,900 years ago, and it still has the world's largest unreinforced concrete dome."
+  },
+  {
+   "text": "For a long time, scientists noticed little white lumps of lime inside Roman concrete, and assumed they were just sloppy mixing.",
+   "scene": {
+    "type": "concrete",
+    "mode": "clasts",
+    "label": "WHITE LIME LUMPS = SLOPPY MIXING?"
+   }
+  },
+  {
+   "text": "In twenty twenty-three, a team at M.I.T. showed they're a feature. When a crack forms and water seeps in, those lumps react and fill the crack with fresh mineral.",
+   "scene": {
+    "type": "concrete",
+    "mode": "crack",
+    "label": "WATER + LIME → NEW MINERAL"
+   },
+   "caption": "In 2023, a team at MIT showed they're a feature. When a crack forms and water seeps in, those lumps react and fill the crack with fresh mineral."
+  },
+  {
+   "text": "They tested it. They cracked a sample and ran water through it. Within two weeks, the crack had sealed itself and the water stopped flowing. A sample without the lime never healed.",
+   "scene": {
+    "type": "concrete",
+    "mode": "heal"
+   },
+   "caption": "They tested it. They cracked a sample and ran water through it. Within 2 weeks, the crack had sealed itself and the water stopped flowing. A sample without the lime never healed."
+  },
+  {
+   "text": "The Romans were building with self-healing concrete.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "SELF-HEALING",
+     "CONCRETE"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 150,
+    "y": 390
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "THE CUP THAT CHANGES COLOR",
+    "sub": "Roman glass, 1,600 years old"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In the British Museum, there's a Roman glass cup made about sixteen hundred years ago. Light it from the front, and it's jade green.",
+   "scene": {
+    "type": "cup",
+    "mode": "front",
+    "label": "LIT FROM THE FRONT"
+   },
+   "caption": "In the British Museum, there's a Roman glass cup made about 1,600 years ago. Light it from the front, and it's jade green."
+  },
+  {
+   "text": "Shine a light through it from behind, and it glows blood red.",
+   "scene": {
+    "type": "cup",
+    "mode": "back",
+    "label": "LIT FROM BEHIND"
+   }
+  },
+  {
+   "text": "For centuries nobody could explain it. The mystery wasn't solved until nineteen ninety.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "UNEXPLAINED",
+     "UNTIL 1990"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 140,
+    "y": 400
+   },
+   "caption": "For centuries nobody could explain it. The mystery wasn't solved until 1990."
+  },
+  {
+   "text": "The glass contains tiny particles of gold and silver, some as small as fifty nanometers. That's less than a thousandth the size of a grain of table salt.",
+   "scene": {
+    "type": "cup",
+    "mode": "nano",
+    "label": "GOLD + SILVER · AS SMALL AS 50 nm"
+   },
+   "caption": "The glass contains tiny particles of gold and silver, some as small as 50 nanometers. That's less than a thousandth the size of a grain of table salt."
+  },
+  {
+   "text": "Those particles change how the light behaves, depending on where it comes from. Roman glassmakers were doing nanotechnology. Whether they fully understood it is still debated.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ROMAN",
+     "NANOTECHNOLOGY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 140,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "THE PYRAMID BUILDER'S DIARY",
+    "sub": "the oldest inscribed papyri ever found"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In twenty thirteen, at Wadi al-Jarf, an ancient harbor on Egypt's Red Sea coast, archaeologists found bundles of papyrus. The oldest inscribed papyri ever found.",
+   "scene": {
+    "type": "boat",
+    "mode": "found",
+    "label": "WADI AL-JARF · FOUND 2013"
+   },
+   "caption": "In 2013, at Wadi al-Jarf, an ancient harbor on Egypt's Red Sea coast, archaeologists found bundles of papyrus. The oldest inscribed papyri ever found."
+  },
+  {
+   "text": "They were written over four thousand five hundred years ago, in the reign of the pharaoh Khufu. And one of them is a work diary.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "WRITTEN 4,500+ YEARS AGO",
+     "IN THE REIGN OF KHUFU"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 100,
+    "y": 440
+   },
+   "caption": "They were written over 4,500 years ago, in the reign of the pharaoh Khufu. And one of them is a work diary."
+  },
+  {
+   "text": "It was kept by an inspector named Merer, who led a crew of about forty men. For months, they ferried white limestone blocks by boat along the Nile, from the quarries at Tura to Giza.",
+   "scene": {
+    "type": "boat",
+    "mode": "sail",
+    "label": "TURA → GIZA · BY BOAT"
+   },
+   "caption": "It was kept by an inspector named Merer, who led a crew of about 40 men. For months, they ferried white limestone blocks by boat along the Nile, from the quarries at Tura to Giza."
+  },
+  {
+   "text": "The diary even names where the stones were going: Akhet-Khufu. The Great Pyramid. Experts think the stone was most likely for its gleaming white outer casing.",
+   "scene": {
+    "type": "boat",
+    "mode": "pyramid",
+    "label": "AKHET-KHUFU = THE GREAT PYRAMID"
+   }
+  },
+  {
+   "text": "So we don't just have the pyramid. We have the logbook of someone who helped build it.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "NOT JUST THE PYRAMID.",
+     "THE BUILDER'S LOGBOOK."
+    ],
+    "stamp": "4,500 YRS"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "OLDER THAN FARMING",
+    "sub": "the stone circle from the start"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Remember the stone circle from the start? It's called Gobekli Tepe, in southern Turkey, and it was built around eleven and a half thousand years ago.",
+   "scene": {
+    "type": "gobekli",
+    "mode": "site",
+    "label": "GÖBEKLI TEPE · TÜRKIYE"
+   },
+   "caption": "Remember the stone circle from the start? It's called Göbekli Tepe, in southern Turkey, and it was built around 11,500 years ago."
+  },
+  {
+   "text": "To put that in perspective: it's about six thousand years older than Stonehenge, and roughly seven thousand years older than the Great Pyramid.",
+   "scene": {
+    "type": "timeline",
+    "span": [
+     -10000,
+     2100
+    ],
+    "points": [
+     [
+      -9600,
+      "GÖBEKLI TEPE"
+     ],
+     [
+      -3000,
+      "STONEHENGE"
+     ],
+     [
+      -2560,
+      "GREAT PYRAMID"
+     ],
+     [
+      2026,
+      "TODAY"
+     ]
+    ]
+   },
+   "caption": "To put that in perspective: it's about 6,000 years older than Stonehenge, and roughly 7,000 years older than the Great Pyramid."
+  },
+  {
+   "text": "Its tallest pillars stand about five meters high and weigh many tons, carved with foxes, wild boars, snakes and scorpions.",
+   "scene": {
+    "type": "gobekli",
+    "mode": "pillar",
+    "label": "≈ 5 m TALL"
+   },
+   "caption": "Its tallest pillars stand about 5 meters high and weigh many tons, carved with foxes, wild boars, snakes and scorpions."
+  },
+  {
+   "text": "And the builders were hunter-gatherers. No farming, no metal tools, no pottery, no writing, no wheel.",
+   "scene": {
+    "type": "nolist",
+    "items": [
+     "FARMING",
+     "METAL TOOLS",
+     "POTTERY",
+     "WRITING",
+     "THE WHEEL"
+    ],
+    "title": "THE BUILDERS HAD NO..."
+   }
+  },
+  {
+   "text": "We used to think big monuments came after farming and cities. Here, the monument may have come first.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "FIRST THE MONUMENT",
+     "THEN THE FARMS?"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number ten. The one I promised.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "READING BURNED BOOKS",
+    "sub": "the one I promised"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In seventy-nine A.D., Mount Vesuvius buried the Roman town of Herculaneum, including a luxury villa with its own library.",
+   "scene": {
+    "type": "scroll",
+    "mode": "eruption",
+    "label": "HERCULANEUM · AD 79"
+   },
+   "caption": "In AD 79, Mount Vesuvius buried the Roman town of Herculaneum, including a luxury villa with its own library."
+  },
+  {
+   "text": "Its scrolls were baked into lumps of charcoal. When they were dug up in the seventeen fifties, people tried to unroll them, and many fell apart.",
+   "scene": {
+    "type": "scroll",
+    "mode": "charred",
+    "label": "CARBONIZED · FOUND IN THE 1750s"
+   },
+   "caption": "Its scrolls were baked into lumps of charcoal. When they were dug up in the 1750s, people tried to unroll them, and many fell apart."
+  },
+  {
+   "text": "Hundreds more survived, still rolled up, far too fragile to open. For nearly two thousand years, nobody could read them.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "TOO FRAGILE TO OPEN.",
+     "IMPOSSIBLE TO READ."
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110,
+    "y": 420
+   },
+   "caption": "Hundreds more survived, still rolled up, far too fragile to open. For nearly 2,000 years, nobody could read them."
+  },
+  {
+   "text": "Then came a new idea. Scan the scrolls with X-rays, unwrap them virtually inside a computer, and train A.I. to spot the faint ink.",
+   "scene": {
+    "type": "scroll",
+    "mode": "scan",
+    "label": "X-RAY SCAN → VIRTUAL UNWRAP → AI"
+   },
+   "caption": "Then came a new idea. Scan the scrolls with X-rays, unwrap them virtually inside a computer, and train AI to spot the faint ink."
+  },
+  {
+   "text": "In twenty twenty-three, a twenty-one-year-old student found the first readable word inside one of these unopened scrolls. Porphyras. Purple.",
+   "scene": {
+    "type": "scroll",
+    "mode": "word"
+   },
+   "caption": "In 2023, a 21-year-old student found the first readable word inside one of these unopened scrolls. Porphyras. Purple."
+  },
+  {
+   "text": "A few months later, a team of three students won a seven hundred thousand dollar prize for revealing more than two thousand characters. Fifteen columns of text.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 2000,
+    "prefix": "",
+    "suffix": "+",
+    "label": "CHARACTERS REVEALED",
+    "note": "15 columns · $700,000 grand prize · 2024",
+    "secs": 2.0
+   },
+   "caption": "A few months later, a team of three students won a $700,000 prize for revealing more than 2,000 characters. 15 columns of text."
+  },
+  {
+   "text": "It's philosophy, about life's pleasures, like music and food. A book nobody had read in almost two thousand years, and we read it without opening a single page.",
+   "scene": {
+    "type": "scroll",
+    "mode": "reveal",
+    "lines": [
+     "READ WITHOUT",
+     "OPENING A PAGE"
+    ]
+   },
+   "caption": "It's philosophy, about life's pleasures, like music and food. A book nobody had read in almost 2,000 years, and we read it without opening a single page.",
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. An angry copper complaint. A game with lost rules. The oldest song. Babylonian math that's still right. Roads that wrap the Earth seven times.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE OLDEST COMPLAINT",
+     "THE LOST RULES",
+     "THE OLDEST SONG",
+     "√2 ON A TABLET",
+     "ROADS × 7 EARTHS"
+    ],
+    "title": "QUICK RECAP",
+    "start": 0
+   }
+  },
+  {
+   "text": "Concrete that heals itself. A cup that changes color. A pyramid builder's diary. A monument older than farming. And burned books, read by A.I.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "SELF-HEALING CONCRETE",
+     "THE COLOR-CHANGING CUP",
+     "THE PYRAMID DIARY",
+     "OLDER THAN FARMING",
+     "BURNED BOOKS, READ"
+    ],
+    "title": "QUICK RECAP",
+    "start": 5
+   },
+   "caption": "Concrete that heals itself. A cup that changes color. A pyramid builder's diary. A monument older than farming. And burned books, read by AI.",
+   "pause": 0.5
+  },
+  {
+   "text": "Which one sounded the most fake? Tell me in the comments. There's a new deep dive every Tuesday and Friday. See you in the next one.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.2
+   }
+  }
+ ]
+}
