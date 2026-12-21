@@ -369,9 +369,12 @@
    "time": "19:00",
    "title": "Their Pink Isn't Even Theirs 🦩 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day24.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-8013109704480438790",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-4317502434039545072",
    "engine": "engine/styles/day24_artdeco.py",
-   "spec": "specs/day24_flamboyance.json"
+   "spec": "specs/day24_flamboyance.json",
+   "metricool_id": 477948395,
+   "rescheduled_to": "2026-12-21T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 25,
@@ -385,9 +388,12 @@
    "time": "19:00",
    "title": "Koala Fingerprints Look Almost Exactly Like Ours 🐨 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day25.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-6681797228288325887",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-1035329809370888480",
    "engine": "engine/styles/day25_forensic.py",
-   "spec": "specs/day25_koalaprints.json"
+   "spec": "specs/day25_koalaprints.json",
+   "metricool_id": 477948451,
+   "rescheduled_to": "2026-12-21T15:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 15:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 26,
@@ -401,9 +407,12 @@
    "time": "19:00",
    "title": "The Moon Is Running Away From Us 🌙 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day26.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=809941415874481727",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=8070486445873384487",
    "engine": "engine/styles/day26_mission.py",
-   "spec": "specs/day26_moondrift.json"
+   "spec": "specs/day26_moondrift.json",
+   "metricool_id": 477948550,
+   "rescheduled_to": "2026-12-22T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-22 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 27,
@@ -417,10 +426,12 @@
    "time": "19:00",
    "title": "This Shrimp Punches So Hard, Water Boils 🥊 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day27.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=4266315566876936251",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-492904061770838467",
    "engine": "engine/styles/day27_anime.py",
    "spec": "specs/day27_mantispunch.json",
-   "note": "Dropped the unverified \"thousands of degrees\" figure; video says heat. Acceleration softened to \"up to 10,000 G\"."
+   "note": "Dropped the unverified \"thousands of degrees\" figure; video says heat. Acceleration softened to \"up to 10,000 G\". | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-22 15:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477948609,
+   "rescheduled_to": "2026-12-22T15:00:00"
   },
   {
    "day": 28,
@@ -434,10 +445,12 @@
    "time": "19:00",
    "engine": "engine/styles/day28_mosaic.py",
    "spec": "specs/day28_urineteeth.json",
-   "note": "Reframed: the tooth-rinsing is a Celtiberian habit per Catullus 39 / Diodorus / Strabo (satire), so the video says \"some ancient people\" and \"blamed on ancient Spain\"; Romans used urine for laundry (fullers) and Vespasian taxed it (Suetonius, Vesp. 23). No claim that urine whitens teeth. claudevideo.org not reachable this run.",
+   "note": "Reframed: the tooth-rinsing is a Celtiberian habit per Catullus 39 / Diodorus / Strabo (satire), so the video says \"some ancient people\" and \"blamed on ancient Spain\"; Romans used urine for laundry (fullers) and Vespasian taxed it (Suetonius, Vesp. 23). No claim that urine whitens teeth. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-23 11:00 Asia/Yerevan on 2026-12-21.",
    "title": "Ancient People Brushed Their Teeth With… Urine?! 🦷 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day28.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-4371567863973330300"
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=1553538165897119483",
+   "metricool_id": 477949180,
+   "rescheduled_to": "2026-12-23T11:00:00"
   },
   {
    "day": 29,
@@ -451,10 +464,12 @@
    "time": "19:00",
    "title": "This Tiny Animal Survived the Vacuum of Space 🔬 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day29.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-9105452314925576226",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=2157638422392360286",
    "engine": "engine/styles/day29_microscope.py",
    "spec": "specs/day29_tardigradespace.json",
-   "note": "Facts verified (ESA, ScienceDaily/Cell Press, NatGeo, Scientific American, Britannica). Duration said as 'over a week' (sources give 10 or 12 days); 'most survived the vacuum, a few survived raw sunlight'; survivors laid eggs that hatched. 33.6 s. claudevideo.org not reachable this run."
+   "note": "Facts verified (ESA, ScienceDaily/Cell Press, NatGeo, Scientific American, Britannica). Duration said as 'over a week' (sources give 10 or 12 days); 'most survived the vacuum, a few survived raw sunlight'; survivors laid eggs that hatched. 33.6 s. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-23 15:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949217,
+   "rescheduled_to": "2026-12-23T15:00:00"
   },
   {
    "day": 30,
@@ -468,10 +483,12 @@
    "time": "19:00",
    "title": "5 Facts That Sound Fake. #1 Is Hardest to Believe #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day30.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-3469065618599948858",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=4993584294229985540",
    "engine": "engine/styles/day30_holocards.py",
    "spec": "specs/day30_recap.json",
-   "note": "Countdown #5 unicorn (day 18), #4 wombat cubes (day 2), #3 octopus 3 hearts (day 6), #2 Cleopatra (day 5), #1 Venus day > year (day 1); each card plays the original video's footage. Metricool analytics had no view data, so picked editorially. All 5 facts re-verified with 2 sources each. 26.8 s. claudevideo.org not reachable this run."
+   "note": "Countdown #5 unicorn (day 18), #4 wombat cubes (day 2), #3 octopus 3 hearts (day 6), #2 Cleopatra (day 5), #1 Venus day > year (day 1); each card plays the original video's footage. Metricool analytics had no view data, so picked editorially. All 5 facts re-verified with 2 sources each. 26.8 s. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-24 11:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949278,
+   "rescheduled_to": "2026-12-24T11:00:00"
   },
   {
    "day": 31,
@@ -760,9 +777,12 @@
    "style_idea": "Carved stone relief: sandstone texture, chiselled reveal of shapes and numbers, low raking light.",
    "title": "This Was Earth's Tallest Building for 3,800 Years 🏛️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day49.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7246834814454182497",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2084211133866097339",
    "spec": "specs/day49_pyramid.json",
-   "engine": "engine/styles/day49_relief.py"
+   "engine": "engine/styles/day49_relief.py",
+   "metricool_id": 477948426,
+   "rescheduled_to": "2026-12-21T13:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 13:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 50,
@@ -776,9 +796,12 @@
    "style_idea": "X-ray/transparency look: dark background, glowing translucent layers, a scanner sweep revealing organs and a beating heart.",
    "title": "You Can Watch This Frog's Heart Beat 🐸 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day50.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-3908494319674438128",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=4483448381856632718",
    "spec": "specs/day50_glassfrog.json",
-   "engine": "engine/styles/day50_xray.py"
+   "engine": "engine/styles/day50_xray.py",
+   "metricool_id": 477948473,
+   "rescheduled_to": "2026-12-21T17:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 17:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 51,
@@ -792,9 +815,12 @@
    "style_idea": "Thermal camera palette (purple-orange-yellow): heat map of an icy scene, a polar bear silhouette, fur 'turning' transparent.",
    "title": "A Polar Bear's Skin Is Actually Black 🐻‍❄️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day51.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=4089353060081878318",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2090369280801554046",
    "spec": "specs/day51_polarskin.json",
-   "engine": "engine/styles/day51_thermal.py"
+   "engine": "engine/styles/day51_thermal.py",
+   "metricool_id": 477948572,
+   "rescheduled_to": "2026-12-22T13:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-22 13:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 52,
@@ -808,10 +834,12 @@
    "style_idea": "Zen ink brush painting: sumi-e strokes on rice paper, bamboo growing segment by segment, red seal stamp.",
    "title": "This Grass Grows Almost a Meter a Day 🎋 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day52.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-6281116281365380921",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=6905910876960604414",
    "engine": "engine/styles/day52_sumie.py",
    "spec": "specs/day52_bamboo.json",
-   "note": "Kept to \"some bamboo\", \"almost a meter\" (91 cm/24 h), \"nearly 4 cm/hour\" (derived), \"about 30 m\". claudevideo.org unreachable this run."
+   "note": "Kept to \"some bamboo\", \"almost a meter\" (91 cm/24 h), \"nearly 4 cm/hour\" (derived), \"about 30 m\". claudevideo.org unreachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-22 17:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949148,
+   "rescheduled_to": "2026-12-22T17:00:00"
   },
   {
    "day": 53,
@@ -825,10 +853,12 @@
    "style_idea": "Dreamy watercolor sky: soft bleeding washes, paper grain, elephants drawn as clouds drifting, a hanging scale.",
    "title": "This Fluffy Cloud Weighs 100 Elephants ☁️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day53.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2442367399832695132",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=5505142300911027053",
    "engine": "engine/styles/day53_watercolorsky.py",
    "spec": "specs/day53_cloudweight.json",
-   "note": "Facts verified (USGS, Library of Congress, Smithsonian How Things Fly, EarthDate; elephant weights NatGeo/National Zoo). The 1 km cube is framed as 'picture a cloud'; numbers say 'about'. claudevideo.org not reachable this run."
+   "note": "Facts verified (USGS, Library of Congress, Smithsonian How Things Fly, EarthDate; elephant weights NatGeo/National Zoo). The 1 km cube is framed as 'picture a cloud'; numbers say 'about'. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-23 13:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949200,
+   "rescheduled_to": "2026-12-23T13:00:00"
   },
   {
    "day": 54,
@@ -842,10 +872,12 @@
    "style_idea": "Bauhaus geometry: primary colors, circles/triangles/lines, the dance path drawn as a geometric diagram with the sun angle.",
    "title": "Bees Give Each Other Directions… by Dancing 🐝 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day54.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=8926110855012435949",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-4250345411080990844",
    "engine": "engine/styles/day54_bauhaus.py",
    "spec": "specs/day54_beedance.json",
-   "note": "Facts verified (NC State Extension, PBS NOVA, NobelPrize.org, Wikipedia). Distance said as 'about one second means roughly a kilometer' (sources: ~1.05–1.3 km per second). 30.9 s. claudevideo.org not reachable this run."
+   "note": "Facts verified (NC State Extension, PBS NOVA, NobelPrize.org, Wikipedia). Distance said as 'about one second means roughly a kilometer' (sources: ~1.05–1.3 km per second). 30.9 s. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-23 17:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949231,
+   "rescheduled_to": "2026-12-23T17:00:00"
   },
   {
    "day": 55,
@@ -859,10 +891,12 @@
    "style_idea": "1950s pulp sci-fi magazine cover: painterly orange skies, bold retro lettering, halftone, rocket-age drama (no real titles).",
    "title": "It Rains on Titan. But Not Water. 🪐 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day55.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-1398540346873983572",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-424769134453374397",
    "engine": "engine/styles/day55_pulp.py",
    "spec": "specs/day55_titanrain.json",
-   "note": "Facts verified (NASA Science Titan facts, Planetary Society, ESA Cassini-Huygens, Space.com). Temperature said as 'about -179°C'; lakes described with NASA's 'liquid natural gas'; size compare drawn to scale. 32.0 s. claudevideo.org not reachable this run."
+   "note": "Facts verified (NASA Science Titan facts, Planetary Society, ESA Cassini-Huygens, Space.com). Temperature said as 'about -179°C'; lakes described with NASA's 'liquid natural gas'; size compare drawn to scale. 32.0 s. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-24 13:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949305,
+   "rescheduled_to": "2026-12-24T13:00:00"
   },
   {
    "day": 56,
@@ -876,10 +910,12 @@
    "style_idea": "Museum blackboard chalk drawings: skeletons sketched in chalk, dust, arrows morphing a T. rex skeleton into a chicken.",
    "title": "T. Rex's Closest Living Relative? A Chicken 🐔 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day56.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7325656171348997620",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-4678284209028707624",
    "engine": "engine/styles/day56_chalk.py",
    "spec": "specs/day56_trexchicken.json",
-   "note": "Facts verified (Harvard Gazette 2008, NPR 2008, Scientific American, NHM London, Australian Museum). Protein claim phrased as best match among animals compared (vs lizards, alligators); 'cousin' wording (shared ancestry). T. rex -> chicken skeleton morph. 29.2 s. claudevideo.org not reachable this run."
+   "note": "Facts verified (Harvard Gazette 2008, NPR 2008, Scientific American, NHM London, Australian Museum). Protein claim phrased as best match among animals compared (vs lizards, alligators); 'cousin' wording (shared ancestry). T. rex -> chicken skeleton morph. 29.2 s. claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-24 15:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477949337,
+   "rescheduled_to": "2026-12-24T15:00:00"
   },
   {
    "day": 57,
@@ -1180,9 +1216,12 @@
    "style_idea": "Autumn leaf collage: pressed leaves, acorn cutouts, timelapse of trees sprouting.",
    "title": "This Squirrel Is Secretly Planting a Forest 🐿️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day76.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=7932821220809460218",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-5481892671715587643",
    "engine": "engine/styles/day76_leafcollage.py",
-   "style_note": "Leaf-collage scrapbook: kraft board, procedural pressed leaves, cut-paper squirrel/acorn stickers, torn scraps + washi tape, page-turn cuts, rolling-acorn FAKE->TRUE. Hook softened from 'thousands of trees' (unverified) to 'planting a forest'; nuts given as 'up to 3,000' (SciAm). claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Leaf-collage scrapbook: kraft board, procedural pressed leaves, cut-paper squirrel/acorn stickers, torn scraps + washi tape, page-turn cuts, rolling-acorn FAKE->TRUE. Hook softened from 'thousands of trees' (unverified) to 'planting a forest'; nuts given as 'up to 3,000' (SciAm). claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477949838,
+   "rescheduled_to": "2026-12-24T17:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-24 17:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 77,
@@ -1196,9 +1235,12 @@
    "style_idea": "Cozy cafe chalk menu & latte art, cat paws, sweet items crossed out.",
    "title": "Why Your Cat Ignores Sugar 🍰🐱 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day77.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-7205174264783483594",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2454051777170879465",
    "engine": "engine/styles/day77_lattetable.py",
-   "style_note": "Latte-table: overhead cat-cafe table, teal cup whose latte art (foam on crema, etched details) pours in and is stirred away between scenes; menu cards, sugar cubes, paw prints, receipt captions, paw-knob FAKE->TRUE slider. Facts from Li et al. 2005 (PLoS Genetics) + ScienceDaily/Nature. claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Latte-table: overhead cat-cafe table, teal cup whose latte art (foam on crema, etched details) pours in and is stirred away between scenes; menu cards, sugar cubes, paw prints, receipt captions, paw-knob FAKE->TRUE slider. Facts from Li et al. 2005 (PLoS Genetics) + ScienceDaily/Nature. claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477949915,
+   "rescheduled_to": "2026-12-25T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-25 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 78,
@@ -1212,9 +1254,12 @@
    "style_idea": "Vintage anatomy wall chart: numbered bones, sepia, ruler comparison.",
    "title": "A Giraffe Has the Same Neck Bones as You 🦒 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day78.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=533406267568900039",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3493830639086188874",
    "engine": "engine/styles/day78_anatomychart.py",
-   "style_note": "Anatomy wall chart: linen-backed pull-down school chart on a slate wall (rollers, cord, fold creases, foxing), flat litho spot colours with mis-registration + umber key line, Voronoi-coat giraffe and human profile with cut-away vertebrae windows, numbered vermilion callouts, boxwood ruler, VII ring; next chart unrolls from the roller on each cut; vertebra-knob FAKE->TRUE switch. Vertebra length given as 'about 25 cm' (HowStuffWorks, Cleveland Zoo via Snopes; paper tables suggest even longer). claudevideo.org blocked this run, so no reference was used."
+   "style_note": "Anatomy wall chart: linen-backed pull-down school chart on a slate wall (rollers, cord, fold creases, foxing), flat litho spot colours with mis-registration + umber key line, Voronoi-coat giraffe and human profile with cut-away vertebrae windows, numbered vermilion callouts, boxwood ruler, VII ring; next chart unrolls from the roller on each cut; vertebra-knob FAKE->TRUE switch. Vertebra length given as 'about 25 cm' (HowStuffWorks, Cleveland Zoo via Snopes; paper tables suggest even longer). claudevideo.org blocked this run, so no reference was used.",
+   "metricool_id": 477949933,
+   "rescheduled_to": "2026-12-25T13:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-25 13:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 79,
@@ -1228,9 +1273,12 @@
    "style_idea": "Shaded relief map, contour lines, layered blue/white peaks rising, GPS markers.",
    "title": "Mount Everest Is Still Getting Taller 🏔️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day79.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=276918284705744788",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=8895474756534486167",
    "engine": "engine/styles/day79_glacierrelief.py",
-   "style_note": "Glacier relief model: round museum terrain model of a Himalayan massif on a turntable, per-pixel oblique heightfield render with occlusion, stepped blue-to-snow hypsometric tints, draped AA contours, cutaway strata rim, orange GPS pins/satellites, Big Shoulders + Martian Mono, turntable-whip cuts, summit-knob FAKE->TRUE slider. Facts: ~2 mm/yr GPS (UCL, Eos); Indian plate pushing north (NatGeo, Eos); Arun river capture rebound 15-50 m over ~89,000 yr (UCL/Nature Geoscience 2024, Eos). No plate-speed number used. claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Glacier relief model: round museum terrain model of a Himalayan massif on a turntable, per-pixel oblique heightfield render with occlusion, stepped blue-to-snow hypsometric tints, draped AA contours, cutaway strata rim, orange GPS pins/satellites, Big Shoulders + Martian Mono, turntable-whip cuts, summit-knob FAKE->TRUE slider. Facts: ~2 mm/yr GPS (UCL, Eos); Indian plate pushing north (NatGeo, Eos); Arun river capture rebound 15-50 m over ~89,000 yr (UCL/Nature Geoscience 2024, Eos). No plate-speed number used. claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477949970,
+   "rescheduled_to": "2026-12-25T15:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-25 15:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 80,
@@ -1244,9 +1292,12 @@
    "style_idea": "Carved runestone: grey granite, red-painted rune bands, knotwork animation.",
    "title": "Vikings Never Wore Horned Helmets ⚔️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day80.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2020299497132897863",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-1127197943872533010",
    "engine": "engine/styles/day80_runestone.py",
-   "style_note": "Painted runestone row: irregular grey granite slabs with lichen, incised grooves (blurred depth field, top-left light) filled with worn red ochre / bone / soot paint, carved serpent rune-band with Younger Futhark staves spelling 'SOUNDS FAKE IT IS TRUE', chisel-then-brush reveals, whip-pan to the next stone, basalt caption plaque, round-shield FAKE->TRUE knob, D-dorian lyre + drone. Facts: no horned Viking-age helmet found (History.com, National Museum of Denmark); only complete Viking helmet = Gjermundbu, Norway 1943, rounded iron cap with eye/nose guard (Wikipedia, History.com, natmus); horns from Doepler's 1876 Bayreuth Ring costumes (Wikipedia, Discover). Veksø/Bronze Age detail left out (not confirmed twice). claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Painted runestone row: irregular grey granite slabs with lichen, incised grooves (blurred depth field, top-left light) filled with worn red ochre / bone / soot paint, carved serpent rune-band with Younger Futhark staves spelling 'SOUNDS FAKE IT IS TRUE', chisel-then-brush reveals, whip-pan to the next stone, basalt caption plaque, round-shield FAKE->TRUE knob, D-dorian lyre + drone. Facts: no horned Viking-age helmet found (History.com, National Museum of Denmark); only complete Viking helmet = Gjermundbu, Norway 1943, rounded iron cap with eye/nose guard (Wikipedia, History.com, natmus); horns from Doepler's 1876 Bayreuth Ring costumes (Wikipedia, Discover). Veksø/Bronze Age detail left out (not confirmed twice). claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477949981,
+   "rescheduled_to": "2026-12-25T17:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-25 17:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 81,
@@ -1260,9 +1311,12 @@
    "style_idea": "Bright sticker-pack UI: 'try it now' buttons, countdown, wavy sound bars.",
    "title": "Try to Hum With Your Nose Pinched 🤐 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day81.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-5713022839431674513",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=8974715150289685573",
    "engine": "engine/styles/day81_stickerdare.py",
-   "style_note": "Sticker-dare app: glossy die-cut vinyl stickers (dilated white borders, grey cut edge, gloss streak, lift-dependent navy shadows, slap-down with overshoot) on candy halftone-dot backgrounds; DARE #81 header + pulsing REC chip; HUM-O-METER card with bouncing gradient bars that collapse when the hum dies; original lemon mascot face with a magenta clothespin sticker on its nose, air puffs from the nostrils, top-down vocal folds that buzz; Bricolage Grotesque 96pt ExtraBold + Space Mono; circular reveal cuts with a white ring; toggle-switch FAKE->TRUE with the mascot as knob; 112 bpm marimba bed + synth hum that chokes. Hook made explicit about the closed mouth (sources say it works with the mouth open). Facts: Singing For Dummies, VanCleave's Science Fun, Grunge. claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Sticker-dare app: glossy die-cut vinyl stickers (dilated white borders, grey cut edge, gloss streak, lift-dependent navy shadows, slap-down with overshoot) on candy halftone-dot backgrounds; DARE #81 header + pulsing REC chip; HUM-O-METER card with bouncing gradient bars that collapse when the hum dies; original lemon mascot face with a magenta clothespin sticker on its nose, air puffs from the nostrils, top-down vocal folds that buzz; Bricolage Grotesque 96pt ExtraBold + Space Mono; circular reveal cuts with a white ring; toggle-switch FAKE->TRUE with the mascot as knob; 112 bpm marimba bed + synth hum that chokes. Hook made explicit about the closed mouth (sources say it works with the mouth open). Facts: Singing For Dummies, VanCleave's Science Fun, Grunge. claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477949994,
+   "rescheduled_to": "2026-12-26T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-26 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 82,
@@ -1276,9 +1330,12 @@
    "style_idea": "Brass orrery: gears turning, Earth on an arm, clock dial comparing 23:56 vs 24:00.",
    "title": "Earth Doesn't Spin Once Every 24 Hours 🌍 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day82.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=26439115314053840",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-473827595074649072",
    "engine": "engine/styles/day82_orrery.py",
-   "style_note": "Victorian brass orrery seen from above: lit spun-brass gears, ivory degree ring, rayed brass sun, cloisonne-enamel Earth with a red-tipped noon pointer; 24-h dial with blued-steel hand and a jeweller's loupe; brass iris cuts; gear-knob FAKE->TRUE; music box + tick-tock. Facts: sidereal day 23h56m4s (UOregon, EarthSky, Wikipedia); mean solar day 24h and ~1 deg/day orbital motion -> ~4 extra minutes (OpenStax, UOregon, EarthSky). Orbit step drawn exaggerated and labelled 'not to scale'. claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Victorian brass orrery seen from above: lit spun-brass gears, ivory degree ring, rayed brass sun, cloisonne-enamel Earth with a red-tipped noon pointer; 24-h dial with blued-steel hand and a jeweller's loupe; brass iris cuts; gear-knob FAKE->TRUE; music box + tick-tock. Facts: sidereal day 23h56m4s (UOregon, EarthSky, Wikipedia); mean solar day 24h and ~1 deg/day orbital motion -> ~4 extra minutes (OpenStax, UOregon, EarthSky). Orbit step drawn exaggerated and labelled 'not to scale'. claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477950014,
+   "rescheduled_to": "2026-12-26T13:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-26 13:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 83,
@@ -1292,9 +1349,12 @@
    "style_idea": "Microscope view: round field, glowing diatoms and plankton, bubbles of O2 rising.",
    "title": "Every Other Breath You Take Comes From the Ocean 🌊 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day83.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=5924794583783524371",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2502094891846580976",
    "engine": "engine/styles/day83_rheinberg.py",
-   "style_note": "Rheinberg-illuminated drop of seawater: whole-frame coloured field (blue/teal/violet/wine) with specimens glowing in the ring colour as procedural light sprites (centric/pennate/triangular/chain diatoms, dinoflagellate, O2 bubbles, Prochlorococcus specks); turning arranged-diatom rosette hook; filter-wheel clock-sweep cuts; Fraunces Black + EB Garamond Italic; rolling-diatom FAKE->TRUE that flips the filter; A-lydian glass harp. Facts: ~half of Earth's oxygen from ocean plankton (NOAA, WHOI, Smithsonian, EarthSky, Science Friday); Prochlorococcus smallest photosynthetic organism (NOAA, Science Friday); 'up to 20%' (NOAA, Smithsonian) vs 5-10% (WHOI) -> said 'by some estimates, up to a fifth'. claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Rheinberg-illuminated drop of seawater: whole-frame coloured field (blue/teal/violet/wine) with specimens glowing in the ring colour as procedural light sprites (centric/pennate/triangular/chain diatoms, dinoflagellate, O2 bubbles, Prochlorococcus specks); turning arranged-diatom rosette hook; filter-wheel clock-sweep cuts; Fraunces Black + EB Garamond Italic; rolling-diatom FAKE->TRUE that flips the filter; A-lydian glass harp. Facts: ~half of Earth's oxygen from ocean plankton (NOAA, WHOI, Smithsonian, EarthSky, Science Friday); Prochlorococcus smallest photosynthetic organism (NOAA, Science Friday); 'up to 20%' (NOAA, Smithsonian) vs 5-10% (WHOI) -> said 'by some estimates, up to a fifth'. claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477950028,
+   "rescheduled_to": "2026-12-26T15:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-26 15:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 84,
@@ -1308,9 +1368,12 @@
    "style_idea": "Green casino felt, cards fanned and shuffled, big exponent counter in gold.",
    "title": "Shuffle a Deck and You Make History 🃏 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day84.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-8716011082769020563",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2264239772516006211",
    "engine": "engine/styles/day84_cardroom.py",
-   "style_note": "Private card room under a pendant lamp: emerald baize, oxblood leather rail as caption bar, walnut apron; procedural playing cards (2x sprites, mipmaps, pip layouts, original court cards, navy lattice backs); fan hook, riffle, 13x4 deal with k! counter, typed 68 digits of 52!, clay chip stacks 10^50 vs 10^67, flipping ace + 0.000...0005% track, two-row spread + BRAND NEW plaque; Playfair Display Black (lining figures, gold foil) + Cinzel; giant card-back slide cuts; chip-slider FAKE->TRUE with card flip; swing lounge bed. Facts: 52! ~ 8.07e67, 68 digits (HMC, McGill, That's Maths, IFLScience); Earth ~1e50 atoms (Fermilab, JLab); universe ~14 Gyr / ~4e17 s (HMC, That's Maths); 7 riffles + almost surely never seen (HMC, That's Maths, McGill). claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Private card room under a pendant lamp: emerald baize, oxblood leather rail as caption bar, walnut apron; procedural playing cards (2x sprites, mipmaps, pip layouts, original court cards, navy lattice backs); fan hook, riffle, 13x4 deal with k! counter, typed 68 digits of 52!, clay chip stacks 10^50 vs 10^67, flipping ace + 0.000...0005% track, two-row spread + BRAND NEW plaque; Playfair Display Black (lining figures, gold foil) + Cinzel; giant card-back slide cuts; chip-slider FAKE->TRUE with card flip; swing lounge bed. Facts: 52! ~ 8.07e67, 68 digits (HMC, McGill, That's Maths, IFLScience); Earth ~1e50 atoms (Fermilab, JLab); universe ~14 Gyr / ~4e17 s (HMC, That's Maths); 7 riffles + almost surely never seen (HMC, That's Maths, McGill). claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477950656,
+   "rescheduled_to": "2026-12-26T17:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-26 17:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 85,
@@ -1324,9 +1387,12 @@
    "style_idea": "Vintage travel postcard: aerial view, pink lake, stamps and postmarks.",
    "title": "This Lake Is Naturally Bubblegum Pink 💗 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day85.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=2602371307768464559",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=88966173031026062",
    "engine": "engine/styles/day85_linenpostcard.py",
-   "style_note": "Mid-century linen picture postcards dealt onto a teal desk: airbrushed island aerial with pink lake + salt crust on woven linen stock, vintage chart with flight route and pin, cream card backs with perforated stamps, postmarks, slamming red rubber stamps and self-writing Kalam handwriting; Bowlby One large-letter type with plum extrusion + Pacifico script; loupe of algae/microbes, carrot stamp, salt-cube piles, glass of pink water rising from the lake; airmail caption label + stripe progress bar; postage slider FAKE->TRUE with postmark knob; ukulele strum bed. Facts: Middle Island, Recherche Archipelago, WA (Wikipedia, WorldAtlas, EarthDate, Tourism WA); pink from Dunaliella salina + salt-loving microbes making beta-carotene (NatGeo, IFLScience, WorldAtlas, EarthDate, HowStuffWorks); about as salty as the Dead Sea (Wikipedia, EarthDate); stays pink in a container/glass (Wikipedia, WorldAtlas, Atlas Obscura). claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Mid-century linen picture postcards dealt onto a teal desk: airbrushed island aerial with pink lake + salt crust on woven linen stock, vintage chart with flight route and pin, cream card backs with perforated stamps, postmarks, slamming red rubber stamps and self-writing Kalam handwriting; Bowlby One large-letter type with plum extrusion + Pacifico script; loupe of algae/microbes, carrot stamp, salt-cube piles, glass of pink water rising from the lake; airmail caption label + stripe progress bar; postage slider FAKE->TRUE with postmark knob; ukulele strum bed. Facts: Middle Island, Recherche Archipelago, WA (Wikipedia, WorldAtlas, EarthDate, Tourism WA); pink from Dunaliella salina + salt-loving microbes making beta-carotene (NatGeo, IFLScience, WorldAtlas, EarthDate, HowStuffWorks); about as salty as the Dead Sea (Wikipedia, EarthDate); stays pink in a container/glass (Wikipedia, WorldAtlas, Atlas Obscura). claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477950735,
+   "rescheduled_to": "2026-12-27T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-27 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 86,
@@ -1340,9 +1406,12 @@
    "style_idea": "Cargo container stencil graphics: hazard placards, temperature gauge climbing.",
    "title": "Pistachios Can Set Themselves on Fire 🔥 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day86.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=423994952925069804",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=5260764920713594433",
    "engine": "engine/styles/day86_stencilcargo.py",
-   "spec": "specs/day86_pistachio_fire.json"
+   "spec": "specs/day86_pistachio_fire.json",
+   "metricool_id": 477950760,
+   "rescheduled_to": "2026-12-27T13:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-27 13:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 87,
@@ -1356,10 +1425,13 @@
    "style_idea": "Papyrus scroll texture, hieroglyph-style icons (original), seeds sprouting.",
    "title": "Ancient Egypt Had a Pregnancy Test. Did It Work? 🌾 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day87.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-5841157899070519413",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-6103415140533123761",
    "engine": "engine/styles/day87_scribepapyrus.py",
    "spec": "specs/day87_egypt_pregnancy.json",
-   "style_note": "Scribe's painted papyrus: procedural strip-and-fibre papyrus, black + red-ochre scribal inks, Egyptian blue/malachite/ochre fills with tomb-painting outlines, linen grain sacks sprouting, self-writing hieratic-like squiggles, block frieze + Egyptian-blue caption register, papyrus-roll unroll cuts, cartouche FAKE->TRUE toggle; harp in D Hijaz + frame drum + sistrum. Facts: ~3,500-year-old papyrus, wheat/barley bags, sprout = pregnant, none = not (Smithsonian, ScienceNordic, HowStuffWorks, Discover); 1963 test ~70%, men/non-pregnant no sprouts (Smithsonian, HowStuffWorks, Discover); hormones 'may' explain (Smithsonian, HowStuffWorks, Discover). claudevideo.org could not be fetched this run, so no reference was used."
+   "style_note": "Scribe's painted papyrus: procedural strip-and-fibre papyrus, black + red-ochre scribal inks, Egyptian blue/malachite/ochre fills with tomb-painting outlines, linen grain sacks sprouting, self-writing hieratic-like squiggles, block frieze + Egyptian-blue caption register, papyrus-roll unroll cuts, cartouche FAKE->TRUE toggle; harp in D Hijaz + frame drum + sistrum. Facts: ~3,500-year-old papyrus, wheat/barley bags, sprout = pregnant, none = not (Smithsonian, ScienceNordic, HowStuffWorks, Discover); 1963 test ~70%, men/non-pregnant no sprouts (Smithsonian, HowStuffWorks, Discover); hormones 'may' explain (Smithsonian, HowStuffWorks, Discover). claudevideo.org could not be fetched this run, so no reference was used.",
+   "metricool_id": 477950775,
+   "rescheduled_to": "2026-12-27T15:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-27 15:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 88,
@@ -1373,10 +1445,12 @@
    "style_idea": "Snow globe diorama: glass dome reflections, falling snow, tiny penguins.",
    "title": "Penguins Flirt With Pebbles... Then Steal Them 🐧 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day88.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=1478232199643022338",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-5477752843921178142",
    "engine": "engine/styles/day88_snowglobe.py",
    "spec": "specs/day88_penguin_pebbles.json",
-   "note": "'Smoothest pebble wins' myth avoided; hook softened from 'propose' to 'flirt' (pebbles are verified courtship/bonding gifts)."
+   "note": "'Smoothest pebble wins' myth avoided; hook softened from 'propose' to 'flirt' (pebbles are verified courtship/bonding gifts). | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-27 17:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477950797,
+   "rescheduled_to": "2026-12-27T17:00:00"
   },
   {
    "day": 89,
@@ -1390,10 +1464,13 @@
    "style_idea": "1920s Art Deco sports poster: bold geometry, rope tension, medals.",
    "title": "Tug of War Was an Olympic Sport. Then Came the Boots 🥇 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day89.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=658032369502930345",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-8103737052279585196",
    "engine": "engine/styles/day89_decoathletics.py",
    "spec": "specs/day89_olympic_tug_of_war.json",
-   "style_note": "Deco athletics: airbrushed 1920s sports poster, geometric pullers + chorus line, medals, boot, speed-stripe wipes, rope-pull FAKE->TRUE; brass-band march. Facts verified (Wikipedia, Olympedia, Olympic.ca, Mental Floss, Topend Sports). claudevideo.org could not be fetched this run."
+   "style_note": "Deco athletics: airbrushed 1920s sports poster, geometric pullers + chorus line, medals, boot, speed-stripe wipes, rope-pull FAKE->TRUE; brass-band march. Facts verified (Wikipedia, Olympedia, Olympic.ca, Mental Floss, Topend Sports). claudevideo.org could not be fetched this run.",
+   "metricool_id": 477950881,
+   "rescheduled_to": "2026-12-28T11:00:00",
+   "note": "Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-28 11:00 Asia/Yerevan on 2026-12-21."
   },
   {
    "day": 90,
@@ -1407,10 +1484,12 @@
    "style_idea": "Dutch golden-age still life: dark backdrop, glossy vegetables, painterly light.",
    "title": "Carrots Used to Be Purple. So Who Made Them Orange? 🥕 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day90.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-2941905501198859718",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2334785242633912157",
    "engine": "engine/styles/day90_stilllife.py",
    "spec": "specs/day90_purple_carrots.json",
-   "note": "Orange date given as the 1600s (Banga 1963, Purdue/Chronica Hort.); sources differ (16th–18th c.). William of Orange link stated only as 'probably just a coincidence' (BBC Science Focus)."
+   "note": "Orange date given as the 1600s (Banga 1963, Purdue/Chronica Hort.); sources differ (16th–18th c.). William of Orange link stated only as 'probably just a coincidence' (BBC Science Focus). | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-28 13:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477950891,
+   "rescheduled_to": "2026-12-28T13:00:00"
   },
   {
    "day": 91,
@@ -1424,10 +1503,12 @@
    "style_idea": "Hydrogen-alpha solar telescope look: textured orange sun, granulation, tiny Earths filling it.",
    "title": "A Million Earths Fit Inside the Sun. That's Not the Weird Part ☀️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day91.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-3128629211235794678",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=586166804501446729",
    "engine": "engine/styles/day91_solarscope.py",
    "spec": "specs/day91_sun_million_earths.json",
-   "note": "Script says '1.3 million squished Earths' (volume ratio; Sky at Night: only with no gaps); unverified ~960,000 packing figure not used. Payoff: Sun weighs ~333,000 Earths, Earth ~3.9x denser (NASA NSSDC densities). claudevideo.org not reachable this run."
+   "note": "Script says '1.3 million squished Earths' (volume ratio; Sky at Night: only with no gaps); unverified ~960,000 packing figure not used. Payoff: Sun weighs ~333,000 Earths, Earth ~3.9x denser (NASA NSSDC densities). claudevideo.org not reachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-28 15:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477950918,
+   "rescheduled_to": "2026-12-28T15:00:00"
   },
   {
    "day": 92,
@@ -1441,10 +1522,12 @@
    "style_idea": "Long-exposure light trails across black, a photon racing with a stopwatch.",
    "title": "Your Sunlight Is 8 Minutes Old. That's the Fast Part ☀️ #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day92.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=-8384892975329162432",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=6863407055616427054",
    "engine": "engine/styles/day92_lighttrail.py",
    "spec": "specs/day92_sunlight_8_minutes.json",
-   "note": "Core-escape time stated only as 'tens of thousands of years' (sources range from ~40,000 yrs (NASA SVS) to ~1 million+ (NASA MSFC/UCAR)) and phrased as 'energy'. claudevideo.org unreachable this run."
+   "note": "Core-escape time stated only as 'tens of thousands of years' (sources range from ~40,000 yrs (NASA SVS) to ~1 million+ (NASA MSFC/UCAR)) and phrased as 'energy'. claudevideo.org unreachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 19:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477948501,
+   "rescheduled_to": "2026-12-21T19:00:00"
   },
   {
    "day": 93,
@@ -1458,10 +1541,12 @@
    "style_idea": "Astronaut's ISS diary: polaroids, velcro patches, floating notes.",
    "title": "Space Smells Like Seared Steak. So How Do They Know? 🥩 #shorts",
    "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day93.mp4",
-   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7727862&openWithPostUuid=4824748267287367111",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3305897466771780562",
    "engine": "engine/styles/day93_astrodiary.py",
    "spec": "specs/day93_space_smells_steak.json",
-   "note": "Smell framed as astronauts' descriptions (Space.com, Live Science, Smithsonian); atomic-oxygen cause stated as 'the best guess' (sources: unproven). Chemist = Steve Pearce, commissioned by NASA 2008 for training (name not used). claudevideo.org unreachable this run."
+   "note": "Smell framed as astronauts' descriptions (Space.com, Live Science, Smithsonian); atomic-oxygen cause stated as 'the best guess' (sources: unproven). Chemist = Steve Pearce, commissioned by NASA 2008 for training (name not used). claudevideo.org unreachable this run. | Originally failed in the old Metricool account (limit reached); re-scheduled in the new account (brand 7729832) for 2026-12-21 23:00 Asia/Yerevan on 2026-12-21.",
+   "metricool_id": 477948525,
+   "rescheduled_to": "2026-12-21T23:00:00"
   },
   {
    "day": 94,
