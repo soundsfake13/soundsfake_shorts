@@ -1,0 +1,67 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "There's a storm on Jupiter bigger than Earth.",
+   "caption": "There's a storm on Jupiter bigger than Earth.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "But wait till you see how big it used to be.",
+   "pause": 0.12,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "It's the Great Red Spot, and its winds hit about four hundred fifty kilometers an hour.",
+   "caption": "It's the Great Red Spot, and its winds hit about 450 km an hour.",
+   "pause": 0.1,
+   "scene": {
+    "type": "winds"
+   }
+  },
+  {
+   "text": "Astronomers have watched it for almost two hundred years.",
+   "caption": "Astronomers have watched it for almost 200 years.",
+   "pause": 0.1,
+   "scene": {
+    "type": "age"
+   }
+  },
+  {
+   "text": "In eighteen seventy nine, it was about thirty nine thousand kilometers wide.",
+   "caption": "In 1879, it was about 39,000 km wide.",
+   "pause": 0.1,
+   "scene": {
+    "type": "past"
+   }
+  },
+  {
+   "text": "That's three Earths, side by side.",
+   "caption": "That's 3 Earths, side by side.",
+   "pause": 0.12,
+   "scene": {
+    "type": "three"
+   }
+  },
+  {
+   "text": "Today it's about fourteen thousand, and still shrinking.",
+   "caption": "Today it's about 14,000, and still shrinking.",
+   "pause": 0.14,
+   "scene": {
+    "type": "today"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
