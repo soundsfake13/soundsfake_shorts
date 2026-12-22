@@ -1,0 +1,16 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {"text": "The Sahara used to be green.", "pause": 0.1, "scene": {"type": "hook"}},
+  {"text": "And what switched it off is even stranger.", "pause": 0.1, "scene": {"type": "tease"}},
+  {"text": "Eleven thousand years ago, rains turned it into grassland and lakes.",
+   "caption": "11,000 years ago, rains turned it into grassland and lakes.", "pause": 0.08, "scene": {"type": "rains"}},
+  {"text": "One lake grew almost as big as the Caspian Sea.", "pause": 0.08, "scene": {"type": "lake"}},
+  {"text": "Hippos, giraffes and elephants lived there. People painted them on the rocks.", "pause": 0.08, "scene": {"type": "animals"}},
+  {"text": "What did it? A slow wobble in Earth's orbit pulled the rains north.", "pause": 0.08, "scene": {"type": "wobble"}},
+  {"text": "About five thousand years ago the rains retreated, and it dried out in a few hundred years.",
+   "caption": "About 5,000 years ago the rains retreated, and it dried out in a few hundred years.", "pause": 0.1, "scene": {"type": "dry"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
