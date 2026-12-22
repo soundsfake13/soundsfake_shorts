@@ -1,0 +1,72 @@
+{
+ "voice": "am_michael",
+ "speed": 1.13,
+ "lines": [
+  {
+   "text": "This tiny shrimp snaps louder than a gunshot.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "But the bang isn't the claw. And wait for the flash.",
+   "pause": 0.1,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "Its claw slams shut so fast, it shoots out a jet of water.",
+   "pause": 0.08,
+   "scene": {
+    "type": "jet"
+   }
+  },
+  {
+   "text": "The jet is so fast, it rips open a bubble.",
+   "pause": 0.08,
+   "scene": {
+    "type": "bubble"
+   }
+  },
+  {
+   "text": "Then it collapses. Bang! Up to two hundred ten decibels, underwater.",
+   "caption": "Then it collapses. BANG! Up to 210 decibels, underwater.",
+   "pause": 0.1,
+   "scene": {
+    "type": "bang"
+   }
+  },
+  {
+   "text": "The shock wave can stun small prey nearby.",
+   "pause": 0.08,
+   "scene": {
+    "type": "stun"
+   }
+  },
+  {
+   "text": "And for an instant, it flashes with light, almost as hot as the Sun's surface.",
+   "pause": 0.1,
+   "scene": {
+    "type": "flash"
+   }
+  },
+  {
+   "text": "Shrimp colonies even confused navy sonar in World War Two.",
+   "caption": "Shrimp colonies even confused navy sonar in World War 2.",
+   "pause": 0.12,
+   "scene": {
+    "type": "sonar"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "pause": 0.1,
+   "scene": {
+    "type": "end",
+    "click_at": 0.55
+   }
+  }
+ ]
+}
