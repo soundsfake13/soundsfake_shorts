@@ -1607,9 +1607,15 @@
    "topic": "The Sahara used to be green",
    "hook": "The Sahara used to be green.",
    "facts": "African Humid Period ~11,000–5,000 years ago: lakes, grasslands, hippos; caused by orbital shifts.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "rock-art",
-   "style_idea": "Prehistoric rock-art style (original): ochre figures, sand texture, morph to green savanna."
+   "style_idea": "Prehistoric rock-art style (original): ochre figures, sand texture, morph to green savanna.",
+   "title": "The Sahara Desert Used to Be Green 🦛🌿 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day97.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-1630531863214799029",
+   "engine": "engine/styles/day97_sunshelter.py",
+   "spec": "specs/day97_green_sahara.json",
+   "note": "Dates given as about 11,000 / 5,000 years ago (sources range 11,500–5,000; Smithsonian says ended ~5,500). Lake Mega-Chad 'almost as big as the Caspian' (IFLScience 360k vs 371k km²). End softened to 'a few hundred years' (one record shows a gradual end). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 98,
