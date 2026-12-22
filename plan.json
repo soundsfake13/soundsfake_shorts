@@ -1590,9 +1590,15 @@
    "topic": "Pistol shrimp snap is louder than a gunshot",
    "hook": "This tiny shrimp snaps louder than a gunshot.",
    "facts": "Snapping claw makes cavitation bubble ~210 dB in water, briefly ~4,700 °C (Nature 2001 Versluis; Lohse).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "comic-sfx",
-   "style_idea": "Comic book panels: SFX lettering 'SNAP!', halftone dots, speed lines."
+   "style_idea": "Comic book panels: SFX lettering 'SNAP!', halftone dots, speed lines.",
+   "title": "This Tiny Shrimp Is Louder Than a Gunshot 🦐💥 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day96.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-1535616085243968684",
+   "engine": "engine/styles/day96_inkspot.py",
+   "spec": "specs/day96_pistol_shrimp.json",
+   "note": "Loudness said as 'up to 210 decibels, underwater' (NOAA 183-210 dB; WHOI up to 220 dB); 'louder than a gunshot' per WHOI + UTMSI. Temperature given only as 'almost as hot as the Sun's surface' (Nature 2001: at least 5,000 K). Jet speed number dropped. Sonar line per WHOI + ScienceDaily. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 97,
