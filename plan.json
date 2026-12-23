@@ -1641,9 +1641,15 @@
    "topic": "Water can boil and freeze at the same time",
    "hook": "Water can boil and freeze at the same time.",
    "facts": "At the triple point (0.01 °C, 611.657 Pa) ice, liquid and vapor coexist.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "lab-diagram",
-   "style_idea": "Clean phase-diagram infographic, animated point sliding to the triple point, bubbles + ice."
+   "style_idea": "Clean phase-diagram infographic, animated point sliding to the triple point, bubbles + ice.",
+   "title": "Water Can Boil and Freeze at the Same Time 🧊🔥 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day99.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-7182381615796239534",
+   "engine": "engine/styles/day99_frostlab.py",
+   "spec": "specs/day99_triple_point.json",
+   "note": "Verified: triple point 273.16 K / 0.01 °C at 611.657 Pa, ice+liquid+vapour coexist (Wikipedia, NIST); ~0.6% of sea-level pressure (NIST, Wikipedia 0.00604 atm); room-temp water boils then freezes in vacuum by evaporation (Harvard demos, U. Oregon demo) -> said as 'boils so hard it cools itself into ice'; kelvin defined by triple point until May 2019 (NIST, NPL, Wikipedia). Diagram schematic. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 100,
