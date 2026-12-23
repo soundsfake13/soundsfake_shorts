@@ -1624,9 +1624,15 @@
    "topic": "Bananas are naturally radioactive",
    "hook": "Bananas are slightly radioactive.",
    "facts": "Potassium-40 in bananas; 'banana equivalent dose' ~0.1 μSv — completely harmless.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "geiger",
-   "style_idea": "Geiger counter dial UI: retro yellow device, clicking needle, banana icons."
+   "style_idea": "Geiger counter dial UI: retro yellow device, clicking needle, banana icons.",
+   "title": "Bananas Are Radioactive. But You're Worse 🍌 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day98.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-1950716498304873824",
+   "engine": "engine/styles/day98_surveymeter.py",
+   "spec": "specs/day98_radioactive_bananas.json",
+   "note": "Verified: K-40 ≈0.012% of potassium (Wikipedia, McGill); 1 banana ≈0.1 µSv harmless (EPA, Univ. Groningen, Wikipedia); ~100 bananas ≈ one day's background (EPA, Wikipedia); truckload can trip port radiation monitors (Wikipedia, BBC Science Focus); body hundreds of times a banana (Science Focus ~280x; Wikipedia 5,400 vs 15 Bq). Chest X-ray comparison dropped (one source). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 99,
