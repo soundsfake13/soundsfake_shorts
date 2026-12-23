@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "text": "Bananas are radioactive. Seriously.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "But something you carry everywhere is even more radioactive.",
+   "pause": 0.1,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "Bananas are full of potassium, and a tiny bit of it is radioactive potassium-forty.",
+   "caption": "Bananas are full of potassium, and a tiny bit of it is radioactive potassium-40.",
+   "pause": 0.08,
+   "scene": {
+    "type": "k40"
+   }
+  },
+  {
+   "text": "A truckload can set off radiation alarms at a port.",
+   "pause": 0.08,
+   "scene": {
+    "type": "truck"
+   }
+  },
+  {
+   "text": "But one banana gives you about a tenth of a microsievert. Harmless.",
+   "caption": "But one banana gives you about 0.1 microsievert. Harmless.",
+   "pause": 0.08,
+   "scene": {
+    "type": "dose"
+   }
+  },
+  {
+   "text": "About a hundred equal one normal day of natural radiation.",
+   "caption": "About 100 equal one normal day of natural radiation.",
+   "pause": 0.08,
+   "scene": {
+    "type": "day"
+   }
+  },
+  {
+   "text": "So what's more radioactive? You! Hundreds of times more than a banana.",
+   "pause": 0.1,
+   "scene": {
+    "type": "you"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "pause": 0.1,
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
