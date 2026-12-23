@@ -1,0 +1,65 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "text": "Water can boil and freeze at the same time.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "And it's not even hot. Wait for the end.",
+   "pause": 0.1,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "Water's state depends on temperature and pressure.",
+   "pause": 0.08,
+   "scene": {
+    "type": "map"
+   }
+  },
+  {
+   "text": "Pump the air down to about zero point six percent of normal pressure.",
+   "caption": "Pump the air down to about 0.6% of normal pressure.",
+   "pause": 0.05,
+   "scene": {
+    "type": "pump"
+   }
+  },
+  {
+   "text": "At zero point zero one degrees, ice, water and vapor all exist together.",
+   "caption": "At 0.01°C, ice, water and vapor all exist together.",
+   "pause": 0.08,
+   "scene": {
+    "type": "triple"
+   }
+  },
+  {
+   "text": "In a vacuum jar, room-temperature water boils so hard it cools itself into ice.",
+   "pause": 0.08,
+   "scene": {
+    "type": "jar"
+   }
+  },
+  {
+   "text": "This point once defined the kelvin, until twenty nineteen.",
+   "caption": "This point once defined the kelvin, until 2019.",
+   "pause": 0.1,
+   "scene": {
+    "type": "kelvin"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "pause": 0.1,
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
