@@ -209,9 +209,18 @@
    "ep": 14,
    "date": "2026-12-25",
    "topic": "Insects that sound fake",
-   "title": null,
+   "title": "This Insect Has Real Gears: 10 Insect Facts That Sound Fake",
    "fact_ideas": "Ideas: ant supercolonies (Argentine ants), monarch migration multi-generation, bombardier beetle (used ep04 → skip), cicadas 17-year, termite mounds air-conditioning, honeybee dance (short used → brief), dragonfly 95% hunt success, locust swarms billions, dung beetles (ep04 used → skip), tardigrades (not insect).",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep14.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep14.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=7571578263365897366",
+   "metricool_id": 483831069,
+   "spec": "specs/long/ep14_insects.json",
+   "engine": "engine/long/ep14_insects.py",
+   "duration": "8:59",
+   "facts": "Antarctic midge Belgica antarctica: largest full-time land animal of Antarctica, 2-6 mm, wingless, larvae ~2 y frozen ~8 mo/yr, survives -15 C & ~70% water loss, adults ~1-2 wk; Dolania americana female adult <5 min, nymph ~1 y; ~20 quadrillion ants (PNAS 2022), outweigh wild birds+mammals, ~1/5 human biomass, ~2.5M per person; periodical cicadas 13/17 y (primes, anti-predator), 2024 Broods XIII+XIX together first since 1803, >1M/acre, ~110 dB; monarch relay up to ~3,000 mi, 5-7 wk summer gens, super generation up to 8 mo, great-great-grandchildren return, sun+magnetic compass; Albert's swarm 1875 ~110x1,800 mi = 198,000 sq mi > California, ~3.5 trillion, species gone by early 1900s (plowed breeding valleys); Argentine ant megacolony Europe ~6,000 km / California ~900 km / Japan don't fight (2009), similar hydrocarbons; Brazil termite mounds ~200M, Great Britain-size area, 2.5 m x 9 m, >10 km3 = 4,000 Great Pyramids, up to ~3,820 y, still in use; Issus planthopper nymph gears (Cambridge 2013) ~400 um, 10-12 teeth, legs within 30 us, ~4 m/s, lost at adult molt; Manduca sexta memory survives metamorphosis (Georgetown 2008), 77% of adults avoided trained odor (late-instar training only)",
+   "note": "Scheduled 2026-12-25 21:00 Asia/Yerevan (Metricool brand 7729832). Custom thumbnail accepted."
   },
   {
    "ep": 15,
