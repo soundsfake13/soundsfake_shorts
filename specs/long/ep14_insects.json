@@ -1,0 +1,785 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "There's an insect with real, working gears on its legs. Tiny toothed cogs that lock together, like the gears on a bike.",
+   "scene": {
+    "type": "gears",
+    "mode": "hook",
+    "lines": [
+     "REAL GEARS",
+     "ON AN INSECT"
+    ]
+   }
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll find out how a moth can remember something it learned as a caterpillar, even though its body was rebuilt in between.",
+   "scene": {
+    "type": "meta",
+    "mode": "tease",
+    "lines": [
+     "IT REMEMBERS",
+     "BEING A CATERPILLAR"
+    ]
+   }
+  },
+  {
+   "text": "Ten insect facts that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "10 INSECT FACTS",
+     "THAT SOUND FAKE"
+    ],
+    "sub": "ALL REAL · SOURCES IN THE DESCRIPTION"
+   },
+   "caption": "10 insect facts that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "KING OF ANTARCTICA",
+    "sub": "the continent's biggest land animal"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "What's the biggest animal that lives full-time on land in Antarctica? Not a penguin, and not a seal. They both feed in the sea.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ANTARCTICA'S BIGGEST",
+     "LAND ANIMAL?"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110,
+    "y": 400
+   }
+  },
+  {
+   "text": "It's this. A midge. A tiny insect, about two to six millimeters long. Roughly the size of a grain of rice.",
+   "scene": {
+    "type": "midge",
+    "mode": "size"
+   },
+   "caption": "It's this. A midge. A tiny insect, about 2 to 6 millimeters long. Roughly the size of a grain of rice."
+  },
+  {
+   "text": "It has no wings at all. It can't fly, and it doesn't bite.",
+   "scene": {
+    "type": "midge",
+    "mode": "wings",
+    "lines": [
+     "NO WINGS.",
+     "NO BITE."
+    ]
+   }
+  },
+  {
+   "text": "Its larvae live in the soil and moss for about two years, and for around eight months of each year, they're frozen.",
+   "scene": {
+    "type": "midge",
+    "mode": "frozen",
+    "lines": [
+     "FROZEN",
+     "~8 MONTHS A YEAR"
+    ]
+   }
+  },
+  {
+   "text": "They can survive minus fifteen degrees Celsius, and losing about seventy percent of their body water.",
+   "scene": {
+    "type": "midge",
+    "mode": "thermo"
+   },
+   "caption": "They can survive -15 °C, and losing about 70% of their body water."
+  },
+  {
+   "text": "And after all that, the adult lives for only about a week or two.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ADULT LIFE:",
+     "ABOUT 1–2 WEEKS"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "FIVE MINUTES TO LIVE",
+    "sub": "the shortest adult life we know of"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Mayflies are famous for living fast. Most adults last only a day or two, and most can't even eat. Their mouthparts don't work.",
+   "scene": {
+    "type": "mayfly",
+    "mode": "fly",
+    "lines": [
+     "NO WORKING MOUTH"
+    ]
+   }
+  },
+  {
+   "text": "But one American mayfly, called Dolania americana, takes it to the extreme.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "DOLANIA",
+     "AMERICANA"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 400
+   }
+  },
+  {
+   "text": "Its young grow up underwater for about a year, sometimes longer.",
+   "scene": {
+    "type": "mayfly",
+    "mode": "water"
+   }
+  },
+  {
+   "text": "Then the female crawls out, becomes an adult, and has less than five minutes to live.",
+   "scene": {
+    "type": "mayfly",
+    "mode": "bar"
+   }
+  },
+  {
+   "text": "In those few minutes, she has to find a mate and breed. Her whole adult life is about as long as one song.",
+   "scene": {
+    "type": "mayfly",
+    "mode": "clock"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "20 QUADRILLION ANTS",
+    "sub": "the heaviest crowd on Earth"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In twenty twenty-two, scientists pulled together ant counts from studies all over the world, and made an estimate.",
+   "scene": {
+    "type": "ants",
+    "mode": "march",
+    "lines": [
+     "HOW MANY ANTS?"
+    ]
+   },
+   "caption": "In 2022, scientists pulled together ant counts from studies all over the world, and made an estimate."
+  },
+  {
+   "text": "Their conservative answer: about twenty quadrillion ants on Earth. That's a two with sixteen zeros.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 20000000000000000,
+    "label": "ANTS ON EARTH",
+    "note": "a conservative estimate",
+    "size": 150,
+    "secs": 2.0
+   },
+   "caption": "Their conservative answer: about 20 quadrillion ants on Earth. That's a 2 with 16 zeros."
+  },
+  {
+   "text": "That's around two and a half million ants for every single person.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 2500000,
+    "label": "ANTS PER PERSON",
+    "size": 210,
+    "secs": 1.6
+   },
+   "caption": "That's around 2.5 million ants for every single person."
+  },
+  {
+   "text": "And here's the twist. All those ants together outweigh every wild bird and every wild mammal on the planet, combined.",
+   "scene": {
+    "type": "scale"
+   }
+  },
+  {
+   "text": "Their total mass is about a fifth of the mass of all humans.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ALL ANTS ≈ 1/5",
+     "OF ALL HUMANS (BY MASS)"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 110,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "THE PRIME NUMBER BUGS",
+    "sub": "years in the dark"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Periodical cicadas spend thirteen or seventeen years underground, in the dark.",
+   "scene": {
+    "type": "cicada",
+    "mode": "ground"
+   },
+   "caption": "Periodical cicadas spend 13 or 17 years underground, in the dark."
+  },
+  {
+   "text": "Then, in the same spring, they all come out at once. Some studies estimate over a million per acre.",
+   "scene": {
+    "type": "cicada",
+    "mode": "emerge",
+    "label": "1,000,000+ PER ACRE"
+   }
+  },
+  {
+   "text": "And notice those numbers. Thirteen and seventeen are both prime numbers.",
+   "scene": {
+    "type": "primes",
+    "mode": "show"
+   },
+   "caption": "And notice those numbers. 13 and 17 are both prime numbers."
+  },
+  {
+   "text": "Scientists think that's likely a trick. A big, odd cycle makes it hard for predators to time their lives to the feast.",
+   "scene": {
+    "type": "primes",
+    "mode": "predator"
+   }
+  },
+  {
+   "text": "In twenty twenty-four, a seventeen-year brood and a thirteen-year brood came out in the same year, overlapping in Illinois.",
+   "scene": {
+    "type": "primes",
+    "mode": "sync"
+   },
+   "caption": "In 2024, a 17-year brood and a 13-year brood came out in the same year, overlapping in Illinois."
+  },
+  {
+   "text": "The last time those two broods emerged together was eighteen oh three, when Thomas Jefferson was president.",
+   "scene": {
+    "type": "counter",
+    "from": 2024,
+    "to": 1803,
+    "label": "LAST TIME THEY CAME OUT TOGETHER",
+    "note": "221 years earlier",
+    "size": 230,
+    "secs": 1.6,
+    "plain": true
+   },
+   "caption": "The last time those two broods emerged together was 1803, when Thomas Jefferson was president."
+  },
+  {
+   "text": "And the noise? Up to around a hundred and ten decibels. As loud as a motorcycle.",
+   "scene": {
+    "type": "cicada",
+    "mode": "loud",
+    "label": "~110 dB"
+   },
+   "caption": "And the noise? Up to around 110 decibels. As loud as a motorcycle.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "THE BUTTERFLY RELAY",
+    "sub": "a trip none of them has made"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Every autumn, monarch butterflies in North America fly south to Mexico. Some travel up to about three thousand miles. That's about four thousand eight hundred kilometers.",
+   "scene": {
+    "type": "monarch",
+    "mode": "fly"
+   },
+   "caption": "Every autumn, monarch butterflies in North America fly south to Mexico. Some travel up to about 3,000 miles. That's about 4,800 km."
+  },
+  {
+   "text": "They spend the winter on just a few mountains in central Mexico, packed onto fir trees.",
+   "scene": {
+    "type": "monarch",
+    "mode": "trees"
+   }
+  },
+  {
+   "text": "But here's the strange part. The butterflies that fly south have never been there before.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THEY'VE NEVER",
+     "BEEN THERE BEFORE"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   }
+  },
+  {
+   "text": "In spring they head north and breed. Then their children, grandchildren and great-grandchildren carry on, each living only about five to seven weeks.",
+   "scene": {
+    "type": "monarch",
+    "mode": "relay"
+   }
+  },
+  {
+   "text": "Then the last summer generation is different. These butterflies can live up to eight months. About eight times longer than their parents.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 8,
+    "suffix": " MONTHS",
+    "label": "THE 'SUPER GENERATION'",
+    "note": "about 8× longer than their parents",
+    "size": 220,
+    "secs": 1.4
+   },
+   "caption": "Then the last summer generation is different. These butterflies can live up to 8 months. About 8 times longer than their parents."
+  },
+  {
+   "text": "And they fly back to the same mountains their great-great-grandparents left. No map, no guide. They steer using the sun, and even Earth's magnetic field.",
+   "scene": {
+    "type": "monarch",
+    "mode": "home"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE BIGGEST SWARM EVER",
+    "sub": "and then they vanished"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In June eighteen seventy-five, a weather observer in Nebraska named Albert Child tracked a swarm of Rocky Mountain locusts.",
+   "scene": {
+    "type": "locust",
+    "mode": "swarm",
+    "lines": [
+     "NEBRASKA · JUNE 1875"
+    ]
+   },
+   "caption": "In June 1875, a weather observer in Nebraska named Albert Child tracked a swarm of Rocky Mountain locusts."
+  },
+  {
+   "text": "Using telegraph reports and the swarm's speed, he worked out its size. About a hundred and ten miles wide, and eighteen hundred miles long.",
+   "scene": {
+    "type": "locust",
+    "mode": "dims"
+   },
+   "caption": "Using telegraph reports and the swarm's speed, he worked out its size. About 110 miles wide, and 1,800 miles long."
+  },
+  {
+   "text": "That's about a hundred and ninety-eight thousand square miles. Bigger than the whole state of California.",
+   "scene": {
+    "type": "locust",
+    "mode": "area"
+   },
+   "caption": "That's about 198,000 square miles. Bigger than the whole state of California."
+  },
+  {
+   "text": "One estimate puts it at three and a half trillion locusts. Guinness World Records calls it the greatest concentration of animals ever recorded.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 3.5,
+    "fmt": "f1",
+    "suffix": " TRILLION",
+    "label": "LOCUSTS IN ONE SWARM",
+    "note": "one estimate",
+    "size": 190,
+    "secs": 1.4
+   },
+   "caption": "One estimate puts it at 3.5 trillion locusts. Guinness World Records calls it the greatest concentration of animals ever recorded."
+  },
+  {
+   "text": "And then, the twist. Within about thirty years, the Rocky Mountain locust was gone. The last live ones were collected in the early nineteen hundreds.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "THE ROCKY MOUNTAIN LOCUST"
+    ],
+    "stamp": "EXTINCT"
+   },
+   "caption": "And then, the twist. Within about 30 years, the Rocky Mountain locust was gone. The last live ones were collected in the early 1900s."
+  },
+  {
+   "text": "Scientists think settlers unknowingly plowed up the river valleys where the locusts laid their eggs.",
+   "scene": {
+    "type": "locust",
+    "mode": "farm"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "ONE COLONY, THREE CONTINENTS",
+    "sub": "the ants that won't fight"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Argentine ants come from South America, but people accidentally carried them around the world, probably on ships.",
+   "scene": {
+    "type": "mega",
+    "mode": "ship"
+   }
+  },
+  {
+   "text": "In Europe, one supercolony stretches about six thousand kilometers along the Mediterranean coast. In California, another runs about nine hundred.",
+   "scene": {
+    "type": "mega",
+    "mode": "coast"
+   },
+   "caption": "In Europe, one supercolony stretches about 6,000 km along the Mediterranean coast. In California, another runs about 900."
+  },
+  {
+   "text": "Normally, ants from rival colonies attack each other on sight.",
+   "scene": {
+    "type": "mega",
+    "mode": "fight"
+   }
+  },
+  {
+   "text": "So in two thousand nine, scientists put ants from Europe, California and Japan together.",
+   "scene": {
+    "type": "mega",
+    "mode": "meet"
+   },
+   "caption": "So in 2009, scientists put ants from Europe, California and Japan together."
+  },
+  {
+   "text": "And they didn't fight. They touched antennae like old friends.",
+   "scene": {
+    "type": "mega",
+    "mode": "friends"
+   }
+  },
+  {
+   "text": "Their chemical smell, the one ants use to recognize family, was strikingly similar. To these ants, it seems, they're all one giant family, spread across three continents.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "ONE FAMILY.",
+     "THREE CONTINENTS."
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "VISIBLE FROM SPACE",
+    "sub": "a termite city the size of a country"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In northeast Brazil, satellite images show something strange. A landscape covered in evenly spaced mounds.",
+   "scene": {
+    "type": "termite",
+    "mode": "aerial"
+   }
+  },
+  {
+   "text": "About two hundred million of them, over an area roughly the size of Great Britain.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 200000000,
+    "label": "TERMITE MOUNDS",
+    "note": "over an area about the size of Great Britain",
+    "size": 190,
+    "secs": 1.6
+   },
+   "caption": "About 200 million of them, over an area roughly the size of Great Britain."
+  },
+  {
+   "text": "Each one is about two and a half meters tall, and nine meters across.",
+   "scene": {
+    "type": "termite",
+    "mode": "side"
+   },
+   "caption": "Each one is about 2.5 meters tall, and 9 meters across."
+  },
+  {
+   "text": "And they're not nests. They're the soil the termites dug out, while building huge networks of tunnels underground.",
+   "scene": {
+    "type": "termite",
+    "mode": "tunnels"
+   }
+  },
+  {
+   "text": "In total, that's over ten cubic kilometers of soil. About the same as four thousand Great Pyramids of Giza.",
+   "scene": {
+    "type": "termite",
+    "mode": "pyramids"
+   },
+   "caption": "In total, that's over 10 cubic kilometers of soil. About the same as 4,000 Great Pyramids of Giza."
+  },
+  {
+   "text": "And some mounds are about three thousand eight hundred years old. Nearly as old as the pyramids, and still in use.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 3820,
+    "suffix": " YEARS",
+    "label": "OLDEST MOUND SAMPLED",
+    "note": "and still in use",
+    "size": 210,
+    "secs": 1.5
+   },
+   "caption": "And some mounds are about 3,800 years old. Nearly as old as the pyramids, and still in use.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "GEARS IN ITS LEGS",
+    "sub": "nature built the cog first"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Back to the insect from the start. It's a young planthopper called Issus, found in gardens across Europe.",
+   "scene": {
+    "type": "gears",
+    "mode": "insect"
+   }
+  },
+  {
+   "text": "In twenty thirteen, scientists at the University of Cambridge looked closely at its back legs, and found a strip of gear teeth on each one, meshing together.",
+   "scene": {
+    "type": "gears",
+    "mode": "zoom"
+   },
+   "caption": "In 2013, scientists at the University of Cambridge looked closely at its back legs, and found a strip of gear teeth on each one, meshing together."
+  },
+  {
+   "text": "Each gear strip is about four hundred micrometers long, with ten to twelve teeth. Less than half a millimeter.",
+   "scene": {
+    "type": "gears",
+    "mode": "spin",
+    "lines": [
+     "~0.4 mm · 10–12 TEETH"
+    ]
+   },
+   "caption": "Each gear strip is about 400 micrometers long, with 10 to 12 teeth. Less than half a millimeter."
+  },
+  {
+   "text": "The gears lock the two legs together, so they kick in perfect sync. They move within thirty microseconds of each other. That's thirty millionths of a second.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 30,
+    "suffix": " µs",
+    "label": "BETWEEN THE TWO LEGS",
+    "note": "30 millionths of a second",
+    "size": 230,
+    "secs": 1.2
+   },
+   "caption": "The gears lock the two legs together, so they kick in perfect sync. They move within 30 microseconds of each other. That's 30 millionths of a second."
+  },
+  {
+   "text": "It launches at almost four meters per second. And here's the strangest part. When it becomes an adult, the gears disappear.",
+   "scene": {
+    "type": "gears",
+    "mode": "vanish",
+    "lines": [
+     "ADULT: GEARS GONE"
+    ]
+   },
+   "caption": "It launches at almost 4 meters per second. And here's the strangest part. When it becomes an adult, the gears disappear.",
+   "pause": 0.6
+  },
+  {
+   "text": "Number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "THE MEMORY THAT SURVIVED",
+    "sub": "from caterpillar to moth"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Finally, the one I promised. When a caterpillar turns into a moth inside its pupa, much of its body is broken down and rebuilt. People often call it turning to soup.",
+   "scene": {
+    "type": "meta",
+    "mode": "soup"
+   }
+  },
+  {
+   "text": "So can a moth remember anything from its life as a caterpillar?",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "CAN A MOTH REMEMBER",
+     "BEING A CATERPILLAR?"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104,
+    "y": 400
+   }
+  },
+  {
+   "text": "In two thousand eight, scientists at Georgetown University tested tobacco hornworm caterpillars.",
+   "scene": {
+    "type": "meta",
+    "mode": "cat",
+    "lines": [
+     "GEORGETOWN UNIVERSITY · 2008"
+    ]
+   },
+   "caption": "In 2008, scientists at Georgetown University tested tobacco hornworm caterpillars."
+  },
+  {
+   "text": "They gave them a smell, paired with a mild electric shock, until the caterpillars learned to avoid that smell.",
+   "scene": {
+    "type": "meta",
+    "mode": "maze",
+    "who": "cat"
+   }
+  },
+  {
+   "text": "Then the caterpillars went into their pupae, and came out as moths.",
+   "scene": {
+    "type": "meta",
+    "mode": "change"
+   }
+  },
+  {
+   "text": "And when the adult moths were tested, seventy-seven percent still avoided that smell.",
+   "scene": {
+    "type": "meta",
+    "mode": "maze",
+    "who": "moth",
+    "pct": 77
+   },
+   "caption": "And when the adult moths were tested, 77% still avoided that smell."
+  },
+  {
+   "text": "It worked for caterpillars trained late, just before the change. Not for the very young ones.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "TRAINED LATE: REMEMBERED",
+     "TRAINED YOUNG: FORGOT"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 96,
+    "y": 400
+   }
+  },
+  {
+   "text": "So part of the memory made it through. Not everything in a caterpillar turns to soup. The moth still remembers.",
+   "scene": {
+    "type": "meta",
+    "mode": "reveal",
+    "lines": [
+     "THE MOTH",
+     "STILL REMEMBERS"
+    ]
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. A wingless king of Antarctica. Five minutes of adult life. Twenty quadrillion ants. Prime number cicadas. And a butterfly relay.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "KING OF ANTARCTICA",
+     "5 MINUTES TO LIVE",
+     "20 QUADRILLION ANTS",
+     "PRIME NUMBER CICADAS",
+     "THE BUTTERFLY RELAY"
+    ],
+    "title": "QUICK RECAP",
+    "start": 0
+   },
+   "caption": "Quick recap. A wingless king of Antarctica. 5 minutes of adult life. 20 quadrillion ants. Prime number cicadas. And a butterfly relay."
+  },
+  {
+   "text": "A swarm bigger than California. One ant family on three continents. Termite mounds seen from space. Gears in a leg. And a moth that remembers being a caterpillar.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "A SWARM BIGGER THAN CALIFORNIA",
+     "ONE FAMILY, 3 CONTINENTS",
+     "MOUNDS SEEN FROM SPACE",
+     "GEARS IN A LEG",
+     "THE MOTH THAT REMEMBERS"
+    ],
+    "title": "QUICK RECAP",
+    "start": 5
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "So. Which one sounded the most fake to you? Tell me in the comments. And if you want more facts that sound fake, but aren't, subscribe. There's a new deep dive every Tuesday and Friday.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.4
+   }
+  }
+ ]
+}
