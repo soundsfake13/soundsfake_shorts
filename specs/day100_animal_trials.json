@@ -1,0 +1,64 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lines": [
+  {
+   "text": "Medieval courts put animals on trial.",
+   "pause": 0.12,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "Real judges. Real verdicts. But the weirdest part? The bugs.",
+   "pause": 0.1,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "In thirteen eighty-six, in Falaise, France, a pig was charged with killing a child.",
+   "caption": "In 1386, in Falaise, France, a pig was charged with killing a child.",
+   "pause": 0.1,
+   "scene": {
+    "type": "falaise"
+   }
+  },
+  {
+   "text": "It stood trial, was found guilty, and was sentenced to death.",
+   "pause": 0.1,
+   "scene": {
+    "type": "guilty"
+   }
+  },
+  {
+   "text": "Historians have listed about two hundred cases like it.",
+   "caption": "Historians have listed about 200 cases like it.",
+   "pause": 0.1,
+   "scene": {
+    "type": "cases"
+   }
+  },
+  {
+   "text": "Church courts even put pests on trial: slugs, rats and weevils.",
+   "pause": 0.1,
+   "scene": {
+    "type": "pests"
+   }
+  },
+  {
+   "text": "The bugs got a lawyer, and could even be cursed by the church.",
+   "pause": 0.12,
+   "scene": {
+    "type": "lawyer"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "pause": 0.1,
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
