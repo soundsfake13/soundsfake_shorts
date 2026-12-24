@@ -1658,9 +1658,15 @@
    "topic": "Medieval animals were put on trial",
    "hook": "In medieval Europe, animals were put on trial.",
    "facts": "Documented trials of pigs, rats, insects (e.g. 1386 Falaise pig; Chassenée defending rats, 16th c.).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "illuminated",
-   "style_idea": "Illuminated manuscript: gold leaf borders, gothic initials, pig in the dock."
+   "style_idea": "Illuminated manuscript: gold leaf borders, gothic initials, pig in the dock.",
+   "title": "Medieval Courts Put a Pig on Trial 🐷⚖️ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day100.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=8731185799495699049",
+   "engine": "engine/styles/day100_cathedralglass.py",
+   "spec": "specs/day100_animal_trials.json",
+   "note": "Verified: Falaise 1386 sow tried, found guilty, executed (Leiden Medievalists, Discover, BBC Wildlife, JSTOR Daily); ~200 cases (JSTOR Daily 196, Atlas Obscura ~200); pests (slugs/rats/weevils) tried by church courts with lawyers and could be cursed (JSTOR Daily, Atlas Obscura, BBC Wildlife, Univ. Groningen). Dropped: Chassenee rats-and-cats defence (one source; possibly invented), pig in clothes. Style moved from illuminated manuscript to stained glass (day 7 already used a manuscript look). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 101,
