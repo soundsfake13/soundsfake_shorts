@@ -1,0 +1,17 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "Your bones are stronger than concrete.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And that's not even the weird part.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Squeeze ordinary concrete, and it crushes at about twenty to forty megapascals.",
+   "caption": "Squeeze ordinary concrete, and it crushes at about 20–40 megapascals.", "pause": 0.1, "scene": {"type": "concrete"}},
+  {"text": "Squeeze bone along its length, and it holds up to about two hundred.",
+   "caption": "Squeeze bone along its length, and it holds up to about 200.", "pause": 0.1, "scene": {"type": "bone"}},
+  {"text": "That's roughly five times stronger.", "pause": 0.12, "scene": {"type": "bars"}},
+  {"text": "Now the weird part. Pull on them.", "pause": 0.1, "scene": {"type": "pull"}},
+  {"text": "Concrete snaps at just a few megapascals. Bone holds over a hundred.",
+   "caption": "Concrete snaps at just a few megapascals. Bone holds over 100.", "pause": 0.12, "scene": {"type": "snap"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
