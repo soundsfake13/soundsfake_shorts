@@ -1675,9 +1675,15 @@
    "topic": "Bones are stronger than concrete",
    "hook": "Bone is stronger than concrete.",
    "facts": "Bone compressive strength ~170 MPa vs typical concrete ~20–40 MPa; lighter too.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "blueprint-bone",
-   "style_idea": "Engineering blueprint grid: stress-test diagrams, crushing press, bone vs concrete column."
+   "style_idea": "Engineering blueprint grid: stress-test diagrams, crushing press, bone vs concrete column.",
+   "title": "Your Bones Are Stronger Than Concrete 🦴 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day101.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-4814444130962027788",
+   "engine": "engine/styles/day101_teststand.py",
+   "spec": "specs/day101_bone_concrete.json",
+   "note": "Verified: concrete compressive 20-40 MPa (Engineering ToolBox; Lakes Lab UW 28 MPa); bone along its length up to ~200 MPa (LibreTexts + Lakes femur 205; DoITPoMS 70-280); 'roughly five times' (Lakes 148 vs 28); tension: concrete 2-5 MPa / ~10% of compressive (ToolBox, ACI), bone 135 MPa (LibreTexts, Lakes). Dropped: stronger-than-steel, 30x body weight, remodeling, density (not two sources). Style is a technical-drawing test report (not day 15's cyanotype). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 102,
