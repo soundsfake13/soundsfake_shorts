@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "This firefly flashes a fake love signal.", "pause": 0.1, "scene": {"type": "hook"}},
+  {"text": "And what she really wants is even worse.", "pause": 0.1, "scene": {"type": "tease"}},
+  {"text": "Male fireflies flash a code in the dark. A female answers with her own timed blink.", "pause": 0.08, "scene": {"type": "code"}},
+  {"text": "But another firefly, called Photuris, has cracked the code and copies her reply.", "pause": 0.08, "scene": {"type": "crack"}},
+  {"text": "The male flies in for a date... and she eats him.", "pause": 0.1, "scene": {"type": "date"}},
+  {"text": "She even steals his defensive chemicals, so predators avoid her.", "pause": 0.08, "scene": {"type": "steal"}},
+  {"text": "Scientists call her a femme fatale.", "pause": 0.1, "scene": {"type": "name"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
