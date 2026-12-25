@@ -1,0 +1,15 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "This lake gets struck almost every night.", "pause": 0.12, "scene": {"type": "hook"}},
+  {"text": "And sailors found a clever use for it.", "pause": 0.12, "scene": {"type": "tease"}},
+  {"text": "Lake Maracaibo, in Venezuela, has lightning storms on nearly three hundred nights a year.",
+   "caption": "Lake Maracaibo, in Venezuela, has lightning storms on nearly 300 nights a year.", "pause": 0.1, "scene": {"type": "nights"}},
+  {"text": "A NASA satellite counted about two hundred thirty flashes per square kilometer, every year.",
+   "caption": "A NASA satellite counted about 230 flashes per square kilometer, every year.", "pause": 0.1, "scene": {"type": "count"}},
+  {"text": "The cause? Cool air slides down the Andes and slams into warm, wet air over the lake.", "pause": 0.1, "scene": {"type": "why"}},
+  {"text": "The storms flash for hours, so sailors once used them as a natural lighthouse.", "pause": 0.12, "scene": {"type": "lighthouse"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
