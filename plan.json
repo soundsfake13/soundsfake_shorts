@@ -1709,9 +1709,15 @@
    "topic": "Firefly femme fatales",
    "hook": "Some fireflies flash fake love signals... to eat other fireflies.",
    "facts": "Photuris females mimic flash patterns of Photinus females to lure and eat males (Lloyd).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "morse-code",
-   "style_idea": "Night meadow in morse-code dots/dashes, signal decoding UI, warning reveal."
+   "style_idea": "Night meadow in morse-code dots/dashes, signal decoding UI, warning reveal.",
+   "title": "This Firefly Fakes a Love Signal... to Eat 😳 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day103.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=1926548654671022483",
+   "engine": "engine/styles/day103_signalmeadow.py",
+   "spec": "specs/day103_femme_fatale.json",
+   "note": "Verified: Photuris females mimic other species' female flash replies to lure and eat males (NPR, KQED, Lloyd Nature 1981, Insects 2022); male pattern + timed single-flash female reply (Nature 1981, KQED); Photuris can't make lucibufagins, gets them from prey, predators avoid them (KQED, Insects 2022); 'femme fatale' nickname (NPR, KQED, Insects 2022). Dropped: 'bigger firefly' (not confirmed in pages read), first-description year. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 104,
