@@ -1692,9 +1692,15 @@
    "topic": "Catatumbo: a place with lightning 260 nights a year",
    "hook": "There's a place where lightning strikes almost every night.",
    "facts": "Catatumbo, Lake Maracaibo, Venezuela: up to ~260 storm nights/yr, Guinness record ~250 flashes/km²/yr.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "night-photography",
-   "style_idea": "Long-exposure night photo: violet sky, lake reflections, flash counters."
+   "style_idea": "Long-exposure night photo: violet sky, lake reflections, flash counters.",
+   "title": "This Lake Gets Struck Almost Every Night ⚡ #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day102.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=4418863580963294394",
+   "engine": "engine/styles/day102_liveview.py",
+   "spec": "specs/day102_catatumbo.json",
+   "note": "Verified: ~297 storm nights/yr (NASA, Smithsonian; Guinness up to 300); ~233 flashes/km2/yr (NASA, Smithsonian 232.52; Guinness ~250); TRMM LIS 16 yrs (NASA, Smithsonian); cause = Andes mountain air meets warm moist lake air (NASA, Smithsonian, RMetS); used by sailors as a lighthouse (Smithsonian, RMetS, Mental Floss); storms last hours (Guinness, Mental Floss). Plan's '260 nights' replaced by NASA's figure. New style live-view (camera live view of a long-exposure night photo). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 103,
