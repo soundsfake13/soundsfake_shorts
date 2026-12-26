@@ -1726,9 +1726,15 @@
    "topic": "Archerfish shoot insects with water",
    "hook": "This fish snipes bugs with a jet of water.",
    "facts": "Archerfish spit water jets up to ~2 m to knock insects into the water; correct for refraction.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "sniper-scope",
-   "style_idea": "Scope reticle overlay on mangrove scene, ballistics HUD, droplet trajectory arcs."
+   "style_idea": "Scope reticle overlay on mangrove scene, ballistics HUD, droplet trajectory arcs.",
+   "title": "This Fish Snipes Bugs With Water 🎯 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day104.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=2510803984454995516",
+   "engine": "engine/styles/day104_overunder.py",
+   "spec": "specs/day104_archerfish.json",
+   "note": "Verified: jets knock insects into the water (JSTOR Daily, Notre Dame, Psychology Today, Discover); range up to ~2 m (Notre Dame 2 m; JSTOR 7-10 ft; Psych Today 3 m) -> 'about two meters'; refraction compensation (JSTOR, Notre Dame, Psych Today); jet tail catches tip just before impact (Notre Dame, Physics Today, Discover/Gerullis & Schuster 2014, Nature News). New style over-under-scope (half-submerged split shot through a spotting scope; brief 'sniper-scope' softened to a naturalist scope). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 105,
