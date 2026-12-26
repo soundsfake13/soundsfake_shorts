@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {"text": "This fish snipes bugs with water.", "pause": 0.1, "scene": {"type": "hook"}},
+  {"text": "And it beats a trick that fools your own eyes.", "pause": 0.1, "scene": {"type": "tease"}},
+  {"text": "An archerfish spots a bug on a leaf above the river.", "pause": 0.08, "scene": {"type": "spot"}},
+  {"text": "Then it spits a jet of water, up to about two meters.", "caption": "Then it spits a jet of water, up to about 2 meters.", "pause": 0.08, "scene": {"type": "shot"}},
+  {"text": "The bug gets knocked off, straight into the water. Dinner.", "pause": 0.1, "scene": {"type": "fall"}},
+  {"text": "Here's the trick. Water bends light, so the bug isn't where it looks. The fish aims for the real one.", "pause": 0.08, "scene": {"type": "bend"}},
+  {"text": "It even shapes the jet, so the back catches up with the front right before it hits.", "pause": 0.1, "scene": {"type": "blob"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
