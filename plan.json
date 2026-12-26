@@ -1743,9 +1743,15 @@
    "topic": "Vampire bats share blood with friends",
    "hook": "Vampire bats share food with friends who go hungry.",
    "facts": "Vampire bats regurgitate blood to roost-mates that failed to feed; reciprocal (Carter & Wilkinson).",
-   "status": "planned",
+   "status": "scheduled",
    "style": "gothic-cute",
-   "style_idea": "Cute-gothic: purple castle night, cartoon bats, heart-shaped sharing animation."
+   "style_idea": "Cute-gothic: purple castle night, cartoon bats, heart-shaped sharing animation.",
+   "title": "Vampire Bats Share Dinner With Hungry Friends 🦇 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day105.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3070086736484351962",
+   "engine": "engine/styles/day105_moonroost.py",
+   "spec": "specs/day105_vampire_share.json",
+   "note": "Verified: bats regurgitate blood to hungry roost-mates (NPR, Discover Wildlife, NatGeo, CS Monitor, PBS NOVA); 2-3 missed nights can mean starvation (NPR, NatGeo, CS Monitor, PBS NOVA); share with unrelated adults too (NPR, PBS, CS Monitor, Discover Wildlife); reciprocal over time, not strict tit-for-tat -> 'tend to share with the ones who once shared with them' (PBS, NPR, NatGeo, CS Monitor). Dropped: tablespoon of blood, failure rates, grooming. New style moon-roost (gothic-cute storybook). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 106,
