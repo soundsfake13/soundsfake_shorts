@@ -1,0 +1,14 @@
+{
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {"text": "Vampire bats share dinner with hungry friends.", "pause": 0.1, "scene": {"type": "hook"}},
+  {"text": "And the reason why is even sweeter.", "pause": 0.1, "scene": {"type": "tease"}},
+  {"text": "A vampire bat needs a meal of blood nearly every night.", "pause": 0.08, "scene": {"type": "nightly"}},
+  {"text": "If it misses two or three nights in a row, it can starve.", "caption": "If it misses 2 or 3 nights in a row, it can starve.", "pause": 0.08, "scene": {"type": "starve"}},
+  {"text": "So when a roost-mate comes home hungry, a well-fed bat brings up part of its meal and shares it.", "pause": 0.08, "scene": {"type": "share"}},
+  {"text": "Not only with family. With unrelated friends, too.", "pause": 0.1, "scene": {"type": "friends"}},
+  {"text": "And the sweet part? Bats tend to share with the ones who once shared with them.", "pause": 0.1, "scene": {"type": "payoff"}},
+  {"text": "Sounds fake? It's true. Follow for more.", "pause": 0.1, "scene": {"type": "end"}}
+ ]
+}
