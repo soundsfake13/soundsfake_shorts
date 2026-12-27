@@ -1,0 +1,17 @@
+{
+  "day": 107,
+  "title": "There's No Such Thing as a Wild Orange 🍊 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "Oranges don't grow wild. Anywhere.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "And wait until you meet their kid.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "Every orange is a mix of two older fruits.", "scene": {"type": "mix"}, "pause": 0.2},
+    {"text": "The giant pomelo, and the little mandarin.", "scene": {"type": "parents"}, "pause": 0.2},
+    {"text": "And it's more mandarin than pomelo.", "scene": {"type": "genome"}, "pause": 0.2},
+    {"text": "Plant an orange seed, and you usually get a copy of its mother tree.", "scene": {"type": "clone"}, "pause": 0.2},
+    {"text": "Then, in the seventeen hundreds, an orange crossed with a pomelo in Barbados. Hello, grapefruit!",
+     "caption": "Then, in the 1700s, an orange crossed with a pomelo in Barbados. Hello, grapefruit!", "scene": {"type": "payoff"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
