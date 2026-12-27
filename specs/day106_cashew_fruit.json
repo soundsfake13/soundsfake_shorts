@@ -1,0 +1,62 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "text": "Cashews grow on the outside of a fruit.",
+   "pause": 0.1,
+   "scene": {
+    "type": "hook"
+   }
+  },
+  {
+   "text": "And there's a reason you never see them in their shell.",
+   "pause": 0.1,
+   "scene": {
+    "type": "tease"
+   }
+  },
+  {
+   "text": "This is a cashew apple. People eat it, and juice it.",
+   "pause": 0.08,
+   "scene": {
+    "type": "apple"
+   }
+  },
+  {
+   "text": "The bit hanging below is the real fruit. The cashew is its seed.",
+   "pause": 0.08,
+   "scene": {
+    "type": "nut"
+   }
+  },
+  {
+   "text": "And the shell holds an oil like the itchy stuff in poison ivy.",
+   "pause": 0.08,
+   "scene": {
+    "type": "shell"
+   }
+  },
+  {
+   "text": "Cashews are in the same plant family as poison ivy. And mangoes.",
+   "pause": 0.08,
+   "scene": {
+    "type": "family"
+   }
+  },
+  {
+   "text": "That's why they're never sold in the shell. They're shelled, then roasted or steamed.",
+   "pause": 0.1,
+   "scene": {
+    "type": "payoff"
+   }
+  },
+  {
+   "text": "Sounds fake? It's true. Follow for more.",
+   "pause": 0.1,
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}
