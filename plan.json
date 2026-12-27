@@ -1760,9 +1760,15 @@
    "topic": "Cashews grow on a fruit",
    "hook": "Cashews grow on the outside of a fruit.",
    "facts": "The cashew nut hangs below the cashew apple; shell contains caustic urushiol so they're never sold raw-in-shell.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "tropical-print",
-   "style_idea": "Tropical fabric print: bold leaves, cashew apple pattern, repeating motif."
+   "style_idea": "Tropical fabric print: bold leaves, cashew apple pattern, repeating motif.",
+   "title": "Cashews Grow on the OUTSIDE of a Fruit 🤯 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day106.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3053243515743746724",
+   "engine": "engine/styles/day106_barkcloth.py",
+   "spec": "specs/day106_cashew_fruit.json",
+   "note": "Verified: nut hangs from bottom of cashew apple (EBSCO, Healthline, Mental Floss); apple = false/accessory fruit, nut = true fruit, cashew = seed (Frontiers Plant Sci 2022/PMC9752920, Mental Floss, EBSCO); apple eaten/juiced (PMC, EBSCO, Mental Floss); shell oil like poison ivy's urushiol (EBSCO anacardic acid, Healthline, Mental Floss); same family as mango + poison ivy (Healthline, EBSCO); never sold in shell, roasted or steamed (EBSCO, Healthline, Mental Floss). Dropped: 'even raw cashews are heat-treated' (one source). New style barkcloth (1950s tropical fabric print). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 107,
