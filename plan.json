@@ -1777,9 +1777,15 @@
    "topic": "Oranges are human-made hybrids",
    "hook": "Oranges don't grow in the wild. People made them.",
    "facts": "Sweet orange is a hybrid of pomelo and mandarin (Wu et al. 2018, Nature).",
-   "status": "planned",
-   "style": "citrus-diagram",
-   "style_idea": "Bright family-tree infographic: citrus slices as nodes, splitting/merging lines."
+   "status": "scheduled",
+   "style": "citrus-lineage",
+   "style_idea": "Bright family-tree infographic: citrus slices as nodes, splitting/merging lines.",
+   "title": "There's No Such Thing as a Wild Orange 🍊 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day107.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=1780683333736680181",
+   "engine": "engine/styles/day107_citruslineage.py",
+   "spec": "specs/day107_orange_hybrid.json",
+   "note": "Verified: no wild oranges (Mental Floss, Genome BC); sweet orange = pomelo x mandarin hybrid (Wu et al. 2014 Nat Biotech/PMC4113729, phys.org/JGI, Genome BC, Mental Floss, Discover); more mandarin than pomelo (Wu 2014 Table 1 ~55/44; A*STAR ~3/4) -> no number shown; seedlings usually clones of the mother (Wu 2014 apomixis, A*STAR, Discover); grapefruit = orange x pomelo in Barbados, 18th century (Mental Floss, Discover). Softened 'people made them' to 'don't grow wild'. New style citrus-lineage (citrus family-tree infographic, own idea; claudevideo.org unreachable this run). Scheduled in Metricool brand 7729832."
   },
   {
    "day": 108,
