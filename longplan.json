@@ -226,9 +226,18 @@
    "ep": 15,
    "date": "2026-12-29",
    "topic": "Physics that sounds fake",
-   "title": null,
+   "title": "Humanity Fits in a Sugar Cube: 10 Physics Facts That Sound Fake",
    "fact_ideas": "Ideas: time runs faster at altitude (GPS corrections ~38 μs/day), quantum tunnelling in the Sun, you never really touch anything (careful phrasing), light can be slowed to bicycle speed (Hau 1999), most of an atom is empty space, glass isn't a slow liquid (myth-buster), sound can levitate objects, absolute zero.",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep15.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep15.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=4555243039166645785",
+   "metricool_id": 489503629,
+   "spec": "specs/long/ep15_physics.json",
+   "engine": "engine/long/ep15_physics.py",
+   "duration": "9:04",
+   "facts": "Water triple point 0.01 C / ~612 Pa (~0.6% air), boils then freezes in vacuum; superfluid He-4 below 2.17 K (~-271 C) climbs walls, empties cup, fountain (1938); Purdue 2020 laser-spun silica dumbbell >300 billion rpm, ~600,000x dentist drill (~500,000 rpm); IKAROS 2010 14 m sail, 7.5 um, 1.12 mN ~0.1 g weight; LightSail 2 2019 +~2 km apogee in 4 days; Sun fuses ~600M t H/s, ~4M t mass -> energy/s; tunnelling: core ~15M C hundreds of times too cool, ~1 in 10^28 collisions; neutrinos ~60 billion/cm2/s, ~100 trillion/s through body, light-year of lead, ~1 hit per lifetime; Hau 1999 light 17 m/s (~61 km/h) in ultracold sodium, 2001 stopped up to ~1 ms and released; LHC 2012 >5 trillion C (>300,000x Sun core), Bremen drop tower 2021 effective 38 pK, space ~3 K; nucleus ~1/100,000 atom (pea in stadium), density 2.3e17 kg/m3: teaspoon ~1 billion t, 8.2B people ~2 cm3 sugar cube, ~500M t",
+   "note": "Scheduled 2026-12-29 21:00 Asia/Yerevan (Metricool brand 7729832). Custom thumbnail accepted."
   },
   {
    "ep": 16,
