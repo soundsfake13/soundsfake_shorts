@@ -1,0 +1,700 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "Right now, about a hundred trillion tiny particles from the Sun are flying straight through your body. Every single second.",
+   "scene": {
+    "type": "neutrino",
+    "mode": "hook",
+    "lines": [
+     "100 TRILLION PARTICLES",
+     "ARE GOING THROUGH YOU"
+    ]
+   },
+   "caption": "Right now, about 100 trillion tiny particles from the Sun are flying straight through your body. Every single second."
+  },
+  {
+   "text": "And that's not even the strangest one. Before this video ends, you'll know why the entire human race could fit inside a sugar cube.",
+   "scene": {
+    "type": "atom",
+    "mode": "tease",
+    "lines": [
+     "ALL OF HUMANITY",
+     "IN A SUGAR CUBE?"
+    ]
+   }
+  },
+  {
+   "text": "Ten physics facts that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "10 PHYSICS FACTS",
+     "THAT SOUND FAKE"
+    ],
+    "sub": "ALL REAL · SOURCES IN THE DESCRIPTION"
+   },
+   "caption": "10 physics facts that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "BOILING AND FREEZING AT ONCE",
+    "sub": "water's triple point"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "You learned that water boils at a hundred degrees Celsius, and freezes at zero. But that's only true at normal air pressure.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "BOILS AT 100 °C",
+     "FREEZES AT 0 °C"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "caption": "You learned that water boils at 100 degrees Celsius, and freezes at 0. But that's only true at normal air pressure."
+  },
+  {
+   "text": "Lower the pressure, and water boils at a lower temperature.",
+   "scene": {
+    "type": "triple",
+    "mode": "curve"
+   }
+  },
+  {
+   "text": "Drop the pressure to about zero point six percent of normal air, and set the temperature to just one hundredth of a degree above zero.",
+   "scene": {
+    "type": "triple",
+    "mode": "zoom"
+   },
+   "caption": "Drop the pressure to about 0.6% of normal air, and set the temperature to just 0.01 degrees above zero."
+  },
+  {
+   "text": "At that exact spot, called the triple point, ice, liquid water and water vapor can all exist together, in perfect balance.",
+   "scene": {
+    "type": "triple",
+    "mode": "point"
+   }
+  },
+  {
+   "text": "You can watch something like it. Put water in a vacuum chamber and pump the air out. The water starts to boil, all by itself, at room temperature.",
+   "scene": {
+    "type": "flask",
+    "mode": "boil"
+   }
+  },
+  {
+   "text": "But boiling steals heat from the water that's left. It gets colder and colder, until the boiling water freezes solid.",
+   "scene": {
+    "type": "flask",
+    "mode": "freeze"
+   }
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THE LIQUID THAT CLIMBS WALLS",
+    "sub": "superfluid helium"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Cool helium until it turns liquid. Then keep going, to about two point two degrees above absolute zero. That's around minus two hundred seventy one Celsius.",
+   "scene": {
+    "type": "helium",
+    "mode": "cool"
+   },
+   "caption": "Cool helium until it turns liquid. Then keep going, to about 2.2 degrees above absolute zero. That's around −271 Celsius."
+  },
+  {
+   "text": "Suddenly, it becomes a superfluid. It flows with almost no friction at all.",
+   "scene": {
+    "type": "helium",
+    "mode": "flow"
+   }
+  },
+  {
+   "text": "Leave it in an open cup, and an incredibly thin film of it creeps up the inside wall, over the rim, and down the outside.",
+   "scene": {
+    "type": "helium",
+    "mode": "creep"
+   }
+  },
+  {
+   "text": "Then it drips off the bottom. The liquid empties its own cup.",
+   "scene": {
+    "type": "helium",
+    "mode": "drip"
+   }
+  },
+  {
+   "text": "Gently heat it, and it can even shoot out of a tube as a fountain.",
+   "scene": {
+    "type": "helium",
+    "mode": "fountain"
+   },
+   "caption": "Gently heat it, and it can even shoot out of a tube as a fountain."
+  },
+  {
+   "text": "A liquid that won't stay in its cup. It's just physics, at its coldest.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "IT WON'T STAY",
+     "IN ITS CUP"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "300 BILLION RPM",
+    "sub": "the fastest spin on record"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "A dentist's drill is one of the fastest spinning things you'll ever meet. Up to about half a million turns a minute.",
+   "scene": {
+    "type": "spin",
+    "mode": "drill"
+   },
+   "caption": "A dentist's drill is one of the fastest spinning things you'll ever meet. Up to about 500,000 turns a minute."
+  },
+  {
+   "text": "In twenty twenty, physicists at Purdue University took a tiny glass dumbbell, just a few hundred nanometers across, and floated it in a vacuum, held up by laser light.",
+   "scene": {
+    "type": "spin",
+    "mode": "float"
+   },
+   "caption": "In 2020, physicists at Purdue University took a tiny glass dumbbell, just a few hundred nanometers across, and floated it in a vacuum, held up by laser light."
+  },
+  {
+   "text": "Then they used light to make it spin.",
+   "scene": {
+    "type": "spin",
+    "mode": "spin"
+   }
+  },
+  {
+   "text": "It reached more than three hundred billion revolutions per minute.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 300,
+    "suffix": " BILLION",
+    "label": "REVOLUTIONS PER MINUTE",
+    "note": "a laser-spun glass dumbbell, 2020",
+    "secs": 1.8,
+    "size": 200
+   },
+   "caption": "It reached more than 300 billion revolutions per minute."
+  },
+  {
+   "text": "That's about six hundred thousand times faster than a dentist's drill. A world record for the fastest spinning object ever made by people.",
+   "scene": {
+    "type": "spin",
+    "mode": "compare"
+   },
+   "caption": "That's about 600,000 times faster than a dentist's drill. A world record for the fastest spinning object ever made by people."
+  },
+  {
+   "text": "And the only thing turning it was light. Light can push.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "LIGHT CAN",
+     "PUSH THINGS"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 120,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "SUNLIGHT CAN PUSH A SPACESHIP",
+    "sub": "solar sails"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Light has no mass, but it still carries momentum. So when it hits something, it gives it a tiny push.",
+   "scene": {
+    "type": "sail",
+    "mode": "push"
+   }
+  },
+  {
+   "text": "In twenty ten, Japan's space agency launched IKAROS. A spacecraft with a square sail fourteen meters on each side, and much thinner than a human hair.",
+   "scene": {
+    "type": "sail",
+    "mode": "ikaros"
+   },
+   "caption": "In 2010, Japan's space agency launched IKAROS. A spacecraft with a square sail 14 meters on each side, and much thinner than a human hair."
+  },
+  {
+   "text": "Out in space, sunlight pushed on that sail with a force about equal to the weight of a tenth of a gram. Barely anything.",
+   "scene": {
+    "type": "sail",
+    "mode": "force"
+   },
+   "caption": "Out in space, sunlight pushed on that sail with a force about equal to the weight of 0.1 grams. Barely anything."
+  },
+  {
+   "text": "But in space, nothing slows you down, and the push never stops. IKAROS was the first spacecraft to show a solar sail working between the planets.",
+   "scene": {
+    "type": "sail",
+    "mode": "cruise"
+   }
+  },
+  {
+   "text": "And in twenty nineteen, a small sail called LightSail Two used nothing but sunlight to raise its orbit around Earth by about two kilometers in four days.",
+   "scene": {
+    "type": "sail",
+    "mode": "orbit"
+   },
+   "caption": "And in 2019, a small sail called LightSail 2 used nothing but sunlight to raise its orbit around Earth by about 2 kilometers in 4 days."
+  },
+  {
+   "text": "No fuel. Just sunshine.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "NO FUEL.",
+     "JUST SUNSHINE."
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "THE SUN IS LOSING WEIGHT",
+    "sub": "every single second"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Deep in the Sun's core, about six hundred million tonnes of hydrogen fuse into helium. Every second.",
+   "scene": {
+    "type": "sun",
+    "mode": "fuse"
+   },
+   "caption": "Deep in the Sun's core, about 600 million tonnes of hydrogen fuse into helium. Every second."
+  },
+  {
+   "text": "But the helium weighs a little less than the hydrogen that made it. The missing mass becomes energy, just as E equals m c squared says.",
+   "scene": {
+    "type": "sun",
+    "mode": "emc"
+   },
+   "caption": "But the helium weighs a little less than the hydrogen that made it. The missing mass becomes energy, just as E = mc² says."
+  },
+  {
+   "text": "That missing mass adds up to about four million tonnes.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 4,
+    "suffix": " MILLION TONNES",
+    "label": "OF MASS TURNED INTO ENERGY",
+    "note": "every second, inside the Sun",
+    "secs": 1.6,
+    "size": 170
+   },
+   "caption": "That missing mass adds up to about 4 million tonnes."
+  },
+  {
+   "text": "Every second. That's the sunshine warming your face. Mass the Sun lost, turned into light.",
+   "scene": {
+    "type": "sun",
+    "mode": "rays"
+   }
+  },
+  {
+   "text": "The Sun is so enormous, it can keep this up for billions of years.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "IT CAN KEEP THIS UP",
+     "FOR BILLIONS OF YEARS"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 104,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "THE SUN SHOULDN'T SHINE",
+    "sub": "quantum tunnelling"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Here's a problem. To fuse, two protons have to get extremely close. But they're both positively charged, so they push each other away, hard.",
+   "scene": {
+    "type": "tunnel",
+    "mode": "repel"
+   }
+  },
+  {
+   "text": "Even at about fifteen million degrees, the protons in the Sun's core are hundreds of times too cool to force their way through that push.",
+   "scene": {
+    "type": "tunnel",
+    "mode": "bounce"
+   },
+   "caption": "Even at about 15 million degrees, the protons in the Sun's core are hundreds of times too cool to force their way through that push."
+  },
+  {
+   "text": "By the old rules of physics, the Sun shouldn't shine at all.",
+   "scene": {
+    "type": "stamp",
+    "lines": [
+     "BY THE OLD RULES OF PHYSICS…"
+    ],
+    "stamp": "NO SUNSHINE"
+   }
+  },
+  {
+   "text": "The answer is quantum mechanics. At tiny scales, particles behave a bit like waves. And a wave can leak through a wall it can't climb over. It's called quantum tunnelling.",
+   "scene": {
+    "type": "tunnel",
+    "mode": "tunnel"
+   }
+  },
+  {
+   "text": "Only about one collision in ten thousand trillion trillion succeeds. But the Sun has so many protons, that's enough.",
+   "scene": {
+    "type": "tunnel",
+    "mode": "odds"
+   },
+   "caption": "Only about 1 collision in 10,000 trillion trillion succeeds. But the Sun has so many protons, that's enough."
+  },
+  {
+   "text": "So every sunny day is a quantum effect you can feel on your skin.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "EVERY SUNNY DAY IS",
+     "A QUANTUM EFFECT"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 110,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "GHOSTS FROM THE SUN",
+    "sub": "neutrinos"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Remember those particles from the start? They're called neutrinos, and the Sun makes enormous numbers of them.",
+   "scene": {
+    "type": "neutrino",
+    "mode": "sun"
+   }
+  },
+  {
+   "text": "About sixty billion of them pass through every square centimeter, roughly the size of your fingernail, every second. Even at night, because they go straight through the whole planet.",
+   "scene": {
+    "type": "neutrino",
+    "mode": "earth"
+   },
+   "caption": "About 60 billion of them pass through every square centimeter, roughly the size of your fingernail, every second. Even at night, because they go straight through the whole planet."
+  },
+  {
+   "text": "For your whole body, that's around a hundred trillion. Every second.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 100,
+    "suffix": " TRILLION",
+    "label": "NEUTRINOS THROUGH YOUR BODY",
+    "note": "every second, day and night",
+    "secs": 1.6,
+    "size": 200
+   },
+   "caption": "For your whole body, that's around 100 trillion. Every second."
+  },
+  {
+   "text": "And they almost never hit anything. A typical one could fly through a light-year of solid lead, and probably never touch a single atom.",
+   "scene": {
+    "type": "neutrino",
+    "mode": "lead"
+   }
+  },
+  {
+   "text": "In your whole lifetime, maybe one of them, or none at all, will actually bump into an atom inside you.",
+   "scene": {
+    "type": "neutrino",
+    "mode": "body"
+   }
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "LIGHT AT BICYCLE SPEED",
+    "sub": "slowed down, then stopped"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Light is the fastest thing there is. About three hundred thousand kilometers a second. Seven and a half trips around the Earth.",
+   "scene": {
+    "type": "slow",
+    "mode": "fast"
+   },
+   "caption": "Light is the fastest thing there is. About 300,000 kilometers a second. 7.5 trips around the Earth."
+  },
+  {
+   "text": "In nineteen ninety nine, physicist Lene Hau and her team at Harvard shone a laser into a cloud of sodium atoms, cooled to a few billionths of a degree above absolute zero.",
+   "scene": {
+    "type": "slow",
+    "mode": "cloud"
+   },
+   "caption": "In 1999, physicist Lene Hau and her team at Harvard shone a laser into a cloud of sodium atoms, cooled to a few billionths of a degree above absolute zero."
+  },
+  {
+   "text": "Inside that cloud, the light slowed down to seventeen meters per second. About sixty one kilometers an hour. A cyclist racing downhill could keep up with it.",
+   "scene": {
+    "type": "slow",
+    "mode": "race"
+   },
+   "caption": "Inside that cloud, the light slowed down to 17 meters per second. About 61 km/h. A cyclist racing downhill could keep up with it."
+  },
+  {
+   "text": "Then in two thousand one, the team went further. They brought a pulse of light to a complete stop, held it for up to a thousandth of a second, and then sent it on its way again.",
+   "scene": {
+    "type": "slow",
+    "mode": "stop"
+   },
+   "caption": "Then in 2001, the team went further. They brought a pulse of light to a complete stop, held it for up to 1/1000 of a second, and then sent it on its way again."
+  },
+  {
+   "text": "Light. Parked. Then switched back on.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "LIGHT. PARKED.",
+     "THEN SWITCHED BACK ON."
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 110,
+    "y": 400
+   }
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "HOTTER THAN THE SUN, COLDER THAN SPACE",
+    "sub": "both made on Earth"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "The center of the Sun is about fifteen million degrees Celsius.",
+   "scene": {
+    "type": "temps",
+    "mode": "sun"
+   },
+   "caption": "The center of the Sun is about 15 million degrees Celsius."
+  },
+  {
+   "text": "In twenty twelve, at the Large Hadron Collider near Geneva, physicists smashed lead nuclei together at nearly the speed of light.",
+   "scene": {
+    "type": "temps",
+    "mode": "smash"
+   },
+   "caption": "In 2012, at the Large Hadron Collider near Geneva, physicists smashed lead nuclei together at nearly the speed of light."
+  },
+  {
+   "text": "They made a tiny fireball of more than five trillion degrees. That's over three hundred thousand times hotter than the center of the Sun.",
+   "scene": {
+    "type": "temps",
+    "mode": "hot"
+   },
+   "caption": "They made a tiny fireball of more than 5 trillion degrees. That's over 300,000 times hotter than the center of the Sun."
+  },
+  {
+   "text": "Now the other end. Deep space is about minus two hundred seventy Celsius. Just a few degrees above absolute zero.",
+   "scene": {
+    "type": "temps",
+    "mode": "space"
+   },
+   "caption": "Now the other end. Deep space is about −270 Celsius. Just a few degrees above absolute zero."
+  },
+  {
+   "text": "In twenty twenty one, scientists in Germany dropped a cloud of atoms down a tall drop tower in Bremen. As it fell, they chilled it to an effective temperature of thirty eight trillionths of a degree above absolute zero.",
+   "scene": {
+    "type": "temps",
+    "mode": "cold"
+   },
+   "caption": "In 2021, scientists in Germany dropped a cloud of atoms down a tall drop tower in Bremen. As it fell, they chilled it to an effective temperature of 38 trillionths of a degree above absolute zero."
+  },
+  {
+   "text": "That's tens of billions of times colder than deep space. Colder than anywhere we know of in nature.",
+   "scene": {
+    "type": "temps",
+    "mode": "ladder"
+   }
+  },
+  {
+   "text": "Number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "HUMANITY IN A SUGAR CUBE",
+    "sub": "atoms are almost empty"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Everything you can touch is made of atoms. And atoms are almost entirely empty space.",
+   "scene": {
+    "type": "atom",
+    "mode": "atom"
+   }
+  },
+  {
+   "text": "Nearly all of an atom's mass is packed into its nucleus. If an atom were as big as a sports stadium, the nucleus would be about the size of a pea in the middle. The electrons would be out in the stands.",
+   "scene": {
+    "type": "atom",
+    "mode": "stadium"
+   }
+  },
+  {
+   "text": "So here's the thought experiment. Take every person on Earth, more than eight billion of us, and squeeze out all that empty space.",
+   "scene": {
+    "type": "atom",
+    "mode": "crowd"
+   },
+   "caption": "So here's the thought experiment. Take every person on Earth, more than 8 billion of us, and squeeze out all that empty space."
+  },
+  {
+   "text": "Packed nucleus to nucleus, a single teaspoon of this stuff would weigh about a billion tonnes.",
+   "scene": {
+    "type": "atom",
+    "mode": "spoon"
+   },
+   "caption": "Packed nucleus to nucleus, a single teaspoon of this stuff would weigh about 1 billion tonnes."
+  },
+  {
+   "text": "And the whole human race would shrink to about the size of a sugar cube.",
+   "scene": {
+    "type": "atom",
+    "mode": "cube"
+   }
+  },
+  {
+   "text": "It would still weigh what all of us weigh. About half a billion tonnes, in one tiny cube.",
+   "scene": {
+    "type": "atom",
+    "mode": "heavy"
+   },
+   "caption": "It would still weigh what all of us weigh. About 500 million tonnes, in one tiny cube."
+  },
+  {
+   "text": "Solid things only feel solid because of the forces between their atoms. Not because they're full.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "SOLID IS",
+     "MOSTLY EMPTY"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 130,
+    "y": 400
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. Water that boils and freezes at once. A liquid that climbs out of its cup. Three hundred billion RPM. Sunlight pushing a spaceship. And a Sun losing four million tonnes a second.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "BOILING + FREEZING AT ONCE",
+     "THE CLIMBING LIQUID",
+     "300 BILLION RPM",
+     "SUNLIGHT PUSHES SPACESHIPS",
+     "THE SUN LOSES WEIGHT"
+    ]
+   },
+   "caption": "Quick recap. Water that boils and freezes at once. A liquid that climbs out of its cup. 300 billion RPM. Sunlight pushing a spaceship. And a Sun losing 4 million tonnes a second."
+  },
+  {
+   "text": "Quantum tunnelling that lights the Sun. A hundred trillion ghost particles. Light at bicycle speed. Hotter than the Sun, colder than space. And all of humanity in a sugar cube.",
+   "scene": {
+    "type": "recap",
+    "start": 5,
+    "items": [
+     "THE SUN SHOULDN'T SHINE",
+     "100 TRILLION GHOSTS",
+     "LIGHT AT BICYCLE SPEED",
+     "HOTTER + COLDER, ON EARTH",
+     "HUMANITY IN A SUGAR CUBE"
+    ]
+   },
+   "caption": "Quantum tunnelling that lights the Sun. 100 trillion ghost particles. Light at bicycle speed. Hotter than the Sun, colder than space. And all of humanity in a sugar cube."
+  },
+  {
+   "text": "So. Which one sounded the most fake to you? Tell me in the comments. And if you want more facts that sound fake, but aren't, subscribe. There's a new deep dive every Tuesday and Friday.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.4
+   }
+  }
+ ]
+}
