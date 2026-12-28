@@ -1,0 +1,16 @@
+{
+  "day": 109,
+  "title": "Ants Don't Have Lungs. So How Do They Breathe? 🐜 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "Ants don't have lungs.", "scene": {"type": "hook"}, "pause": 0.22},
+    {"text": "So how do they breathe? The answer is why they stay so tiny.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "Instead, tiny holes run along the sides of their bodies.", "scene": {"type": "holes"}, "pause": 0.2},
+    {"text": "Little muscles open and shut them, like doors.", "scene": {"type": "valves"}, "pause": 0.2},
+    {"text": "Air drifts in, through a web of tubes that reaches every cell.", "scene": {"type": "tubes"}, "pause": 0.2},
+    {"text": "Their blood doesn't even carry the oxygen.", "scene": {"type": "blood"}, "pause": 0.2},
+    {"text": "But air can only drift so far down a tube. That's a big reason ants stay small.", "scene": {"type": "payoff"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
