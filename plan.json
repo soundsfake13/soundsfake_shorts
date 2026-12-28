@@ -1811,9 +1811,15 @@
    "topic": "Ants have no lungs",
    "hook": "Ants don't have lungs.",
    "facts": "Insects breathe through spiracles connected to tracheae; no lungs.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "ant-farm",
-   "style_idea": "Ant-farm cross-section: sand layers, tunnels drawn in, tiny air tubes glow."
+   "style_idea": "Ant-farm cross-section: sand layers, tunnels drawn in, tiny air tubes glow.",
+   "title": "Ants Don't Have Lungs. So How Do They Breathe? 🐜 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day109.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=427188341787935711",
+   "engine": "engine/styles/day109_antfarm.py",
+   "spec": "specs/day109_ant_lungs.json",
+   "note": "Verified: no lungs (ASU, Berkeley, Discover Wildlife); spiracles along the sides (NCSU, Science Focus, Discover Wildlife); muscles open/close them like valves (NCSU, Discover Wildlife); tracheae carry air to every cell, passive diffusion in small insects (NCSU, Science Focus, Discover Wildlife); blood doesn't carry oxygen (Science Focus, Discover Wildlife); diffusion distance limits size (Science Focus, NCSU, ASU) -> 'a big reason ants stay small'. Dropped '9-10 pairs of spiracles' (one source). New style ant-farm (toy ant farm + magnifying loupe with X-ray tracheae). claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 110,
