@@ -1,0 +1,19 @@
+{
+  "day": 108,
+  "title": "Scientists Made Diamonds From Peanut Butter 💎 #shorts",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lines": [
+    {"text": "Scientists turned peanut butter into diamonds.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "And why they did it is even stranger.", "scene": {"type": "tease"}, "pause": 0.15},
+    {"text": "Peanut butter is full of carbon, like every living thing.", "scene": {"type": "carbon"}, "pause": 0.15},
+    {"text": "A geologist in Germany squeezed it between two diamonds,", "scene": {"type": "squeeze"}, "pause": 0.1},
+    {"text": "at over a million times the pressure of the air we breathe.",
+     "caption": "at over 1,000,000 times the pressure of the air we breathe.", "scene": {"type": "pressure"}, "pause": 0.15},
+    {"text": "It worked! Then hydrogen burst out and wrecked the experiment.", "scene": {"type": "result"}, "pause": 0.15},
+    {"text": "A diamond just three millimeters wide would take weeks.",
+     "caption": "A diamond just 3 mm wide would take weeks.", "scene": {"type": "slow"}, "pause": 0.15},
+    {"text": "He wasn't making jewelry. He was copying the pressure deep inside Earth.", "scene": {"type": "payoff"}, "pause": 0.2},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
