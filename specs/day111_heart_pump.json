@@ -1,0 +1,16 @@
+{
+  "day": 111,
+  "title": "Your Heart Pumps 7,500 Litres a Day 🫀 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "Your heart pumps seven thousand five hundred litres every day.", "caption": "Your heart pumps 7,500 litres every day.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "And that's not even the biggest number.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "Every minute, it moves almost six litres.", "caption": "Every minute, it moves almost 6 litres.", "scene": {"type": "minute"}, "pause": 0.2},
+    {"text": "To do it, it beats about one hundred thousand times a day.", "caption": "To do it, it beats about 100,000 times a day.", "scene": {"type": "beats"}, "pause": 0.2},
+    {"text": "That's about two thousand gallons. Enough to fill over thirty big barrels.", "caption": "That's about 2,000 gallons. Enough to fill over 30 big barrels.", "scene": {"type": "barrels"}, "pause": 0.2},
+    {"text": "Keep going, and in less than a year it could fill an Olympic swimming pool.", "scene": {"type": "pool"}, "pause": 0.2},
+    {"text": "And in a lifetime? It beats more than two and a half billion times.", "caption": "And in a lifetime? It beats more than 2.5 billion times.", "scene": {"type": "lifetime"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
