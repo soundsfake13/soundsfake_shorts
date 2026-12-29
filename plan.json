@@ -1828,9 +1828,15 @@
    "topic": "Some sharks glow in the dark",
    "hook": "Some sharks glow in the dark.",
    "facts": "Kitefin shark (2021 Frontiers): largest known luminous vertebrate; lanternsharks too.",
-   "status": "planned",
+   "status": "scheduled",
    "style": "deep-bioluminescent",
-   "style_idea": "Pitch-black deep sea, soft glowing dots, slow pan reveal of shark silhouette."
+   "style_idea": "Pitch-black deep sea, soft glowing dots, slow pan reveal of shark silhouette.",
+   "title": "These Sharks Glow… to Become Invisible 🦈 #shorts",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day110.mp4",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=5866355235222470766",
+   "engine": "engine/styles/day110_photophore.py",
+   "spec": "specs/day110_glowing_sharks.json",
+   "note": "Verified: kitefin nearly 6 ft / ~1.8 m, largest known luminous vertebrate (NatGeo, Smithsonian, IFLScience, NPR); 3 species caught off NZ (Chatham Rise) Jan 2020 (NatGeo, Smithsonian); blue-green glow from skin cells on the belly (NatGeo, Smithsonian); counter-illumination hides silhouette from below (NatGeo, NPR). Frontiers paper page not fetchable. New style photophore-dots. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
   },
   {
    "day": 111,
