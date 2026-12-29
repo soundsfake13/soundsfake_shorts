@@ -1,0 +1,15 @@
+{
+  "day": 110,
+  "title": "These Sharks Glow… to Become Invisible 🦈 #shorts",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+    {"text": "Some sharks glow in the dark.", "scene": {"type": "hook"}, "pause": 0.22},
+    {"text": "And why they glow is the weirdest part.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "Off New Zealand, scientists studied three deep-sea sharks that make their own light.", "caption": "Off New Zealand, scientists studied 3 deep-sea sharks that make their own light.", "scene": {"type": "found"}, "pause": 0.2},
+    {"text": "The kitefin shark grows to nearly six feet. The biggest glowing animal with a backbone we know of.", "caption": "The kitefin shark grows to nearly 6 feet. The biggest glowing animal with a backbone we know of.", "scene": {"type": "size"}, "pause": 0.2},
+    {"text": "Special cells in its skin make its belly shine a soft blue-green.", "scene": {"type": "belly"}, "pause": 0.2},
+    {"text": "Why? Down there, faint light comes from above. A dark belly would cast a shadow. The glow erases it, so anything below can't see its outline.", "scene": {"type": "payoff"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
