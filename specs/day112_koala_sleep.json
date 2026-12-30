@@ -1,0 +1,66 @@
+{
+  "day": 112,
+  "title": "Why Koalas Sleep 22 Hours a Day 🐨💤 #shorts",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+    {
+      "text": "Koalas sleep up to twenty-two hours a day.",
+      "caption": "Koalas sleep up to 22 hours a day.",
+      "scene": {
+        "type": "hook"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "And the reason is hiding in their dinner.",
+      "scene": {
+        "type": "tease"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "On the sleepiest days, that leaves just two hours for everything else.",
+      "caption": "On the sleepiest days, that leaves just 2 hours for everything else.",
+      "scene": {
+        "type": "clock"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "Dinner is almost nothing but eucalyptus leaves. About a pound a day.",
+      "caption": "Dinner is almost nothing but eucalyptus leaves. About 1 pound a day.",
+      "scene": {
+        "type": "leaves"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "But those leaves are tough, low in energy, and toxic to most animals.",
+      "scene": {
+        "type": "tough"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "Digesting them is such hard work that koalas save energy by sleeping.",
+      "scene": {
+        "type": "battery"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "So they wedge into a cozy tree fork and doze the day away.",
+      "scene": {
+        "type": "fork"
+      },
+      "pause": 0.15
+    },
+    {
+      "text": "Sounds fake? It's true. Follow for more.",
+      "scene": {
+        "type": "end"
+      }
+    }
+  ]
+}
