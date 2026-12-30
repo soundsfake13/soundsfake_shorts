@@ -1,0 +1,16 @@
+{
+  "day": 113,
+  "title": "This Fish Recognized Itself in a Mirror 🐟🪞 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "This fish recognized itself in a mirror.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "And what it did next is even weirder.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "It's the bluestreak cleaner wrasse, about as long as your finger.", "scene": {"type": "meet"}, "pause": 0.2},
+    {"text": "Scientists put a small brown mark on its throat, where only a mirror could show it.", "scene": {"type": "mark"}, "pause": 0.2},
+    {"text": "It looked at its reflection, then scraped its throat on the sand to rub the mark off.", "scene": {"type": "scrape"}, "pause": 0.2},
+    {"text": "With a clear mark, or no mirror, it didn't bother.", "scene": {"type": "control"}, "pause": 0.2},
+    {"text": "And later, these fish attacked photos of strangers, but not photos of their own face.", "scene": {"type": "photos"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}

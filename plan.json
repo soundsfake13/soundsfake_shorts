@@ -1879,9 +1879,15 @@
       "topic": "Cleaner fish pass the mirror test",
       "hook": "A fish recognized itself in a mirror.",
       "facts": "Cleaner wrasse passed mark test (Kohda et al., PNAS 2019; 2023 follow-up).",
-      "status": "planned",
+      "status": "scheduled",
       "style": "mirror-reflection",
-      "style_idea": "Mirror split-screen, reflections, glass shine, reef colors."
+      "style_idea": "Mirror split-screen, reflections, glass shine, reef colors.",
+      "title": "This Fish Recognized Itself in a Mirror 🐟🪞 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day113.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=6858156257242791939",
+      "engine": "engine/styles/day113_lookingglass.py",
+      "spec": "specs/day113_mirror_fish.json",
+      "note": "Verified: brown throat mark scraped off only with a mirror, no reaction to clear mark or no mirror (PLOS Biol 2019 via PMC, NatGeo, Phys.org); finger-length, eats parasites (NatGeo, SciAm, PMC); 2023: attacked strangers' photos but not own face, incl. morphs (PNAS via PubMed, SciAm). New style looking-glass-reef. claudevideo.org unreachable this run. Scheduled in Metricool brand 7729832."
     },
     {
       "day": 114,
