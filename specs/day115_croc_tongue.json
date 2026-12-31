@@ -1,0 +1,16 @@
+{
+  "day": 115,
+  "title": "Crocodiles Can't Stick Out Their Tongues 🐊👅 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "Crocodiles can't stick out their tongues.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "But what that tongue does instead is even stranger.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "A thin membrane holds the tongue down, along the floor of its mouth.", "scene": {"type": "membrane"}, "pause": 0.2},
+    {"text": "So it can't flick it, wag it, or poke it out.", "scene": {"type": "nope"}, "pause": 0.2},
+    {"text": "At the back of its throat sits a flap called the palatal valve.", "scene": {"type": "valve"}, "pause": 0.2},
+    {"text": "It seals the throat, so a crocodile can open its mouth underwater without swallowing the swamp.", "scene": {"type": "water"}, "pause": 0.2},
+    {"text": "And most crocodiles have salt glands in their tongues, to push out extra salt.", "scene": {"type": "salt"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}
