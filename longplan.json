@@ -243,9 +243,18 @@
    "ep": 16,
    "date": "2027-01-01",
    "topic": "Animal records",
-   "title": null,
+   "title": "This Bird Won't Land for 10 Months: 10 Animal Records That Sound Fake",
    "fact_ideas": "Ideas: Greenland shark ~400 years, cheetah 0–100, blue whale loudest, Arctic tern longest migration, bar-tailed godwit 11 days non-stop, mantis shrimp eyes, bowhead whale 200 years, smallest vertebrate Paedophryne frog, peregrine (ep04 → skip), longest-lived animal ocean quahog Ming 507 y.",
-   "status": "planned"
+   "status": "scheduled",
+   "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/ep16.mp4",
+   "thumb_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/thumbs/ep16.jpg",
+   "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=6984482094544736130",
+   "metricool_id": 495715675,
+   "spec": "specs/long/ep16_records.json",
+   "engine": "engine/long/ep16_records.py",
+   "duration": "8:13",
+   "facts": "Paratarsotomus macropalpis mite 322 body lengths/s (humans ~6, tiger beetle 122), human-equiv >2,000 km/h; saltwater croc 3,700 lb / 16,460 N (Erickson 2012, 23 species; human ~890 N, lion ~4,450 N; old record alligator 2,980 lb); Ruppell's vulture 11,300 m, 29 Nov 1973 over Abidjan, engine shut down, landed safely; wood frog ~60% frozen, heart/breathing stop, -18 C, up to 218 days, glucose; Arctic tern ~71,000 km/yr, 113 g, 1.4 g tracker, 30+ y, 2.4M km = 3 Moon round trips; bar-tailed godwit 234684, 13 Oct 2022 SW Alaska -> Ansons Bay Tasmania, 13,560 km, 11 days, ~5 months old, ~half body weight; Cuvier's beaked whale 2,992 m (2014), 222 min (2020, Cape Hatteras), old record 137.5 min; bowhead May 2007 harpoon fragment (New Bedford, ~1890), whale 115-130 y, 211-y estimate (1999 eye-lens AAR); Ming clam ocean quahog, Iceland 2006, ~200 clams, first count 405 -> 507, born ~1499; common swift ~10 months airborne, >99.5% in flight, some never landed (Lund, Current Biology 2016), sleep in flight suggested",
+   "note": "Scheduled 2027-01-01 21:00 Asia/Yerevan (Metricool brand 7729832). Custom thumbnail accepted."
   },
   {
    "ep": 17,
