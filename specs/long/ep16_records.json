@@ -1,0 +1,630 @@
+{
+ "voice": "am_michael",
+ "speed": 0.93,
+ "lines": [
+  {
+   "text": "In two thousand seven, hunters in Alaska found a piece of an old harpoon inside a whale. A harpoon that was made in the eighteen hundreds.",
+   "scene": {
+    "type": "bowhead",
+    "mode": "hook",
+    "lines": [
+     "AN 1800s HARPOON",
+     "FOUND INSIDE A WHALE"
+    ]
+   },
+   "caption": "In 2007, hunters in Alaska found a piece of an old harpoon inside a whale. A harpoon that was made in the 1800s."
+  },
+  {
+   "text": "And that's not even the wildest one. Before this video ends, you'll meet a bird that can stay in the air for ten months, without landing once.",
+   "scene": {
+    "type": "swift",
+    "mode": "tease",
+    "lines": [
+     "10 MONTHS IN THE AIR",
+     "WITHOUT LANDING?"
+    ]
+   },
+   "caption": "And that's not even the wildest one. Before this video ends, you'll meet a bird that can stay in the air for 10 months, without landing once."
+  },
+  {
+   "text": "Ten animal records that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "scene": {
+    "type": "cold",
+    "lines": [
+     "10 ANIMAL RECORDS",
+     "THAT SOUND FAKE"
+    ],
+    "sub": "ALL REAL · SOURCES IN THE DESCRIPTION"
+   },
+   "caption": "10 animal records that sound fake. All real, all checked, sources are in the description. Let's go.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number one.",
+   "scene": {
+    "type": "chapter",
+    "ch": 1,
+    "title": "THE FASTEST LEGS ON EARTH",
+    "sub": "size for size"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "What's the fastest runner on Earth? The cheetah wins on raw speed. But size for size, the champion is something you've probably never heard of.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "THE FASTEST RUNNER",
+     "ON EARTH?"
+    ],
+    "accent": {
+     "1": 1
+    },
+    "size": 116,
+    "y": 400
+   }
+  },
+  {
+   "text": "It's a mite from Southern California. About the size of a sesame seed.",
+   "scene": {
+    "type": "mite",
+    "mode": "intro"
+   }
+  },
+  {
+   "text": "It covers three hundred and twenty-two of its own body lengths every second. The fastest human sprinters manage about six. The old record holder, an Australian tiger beetle, managed about a hundred and twenty.",
+   "scene": {
+    "type": "mite",
+    "mode": "bars"
+   },
+   "caption": "It covers 322 of its own body lengths every second. The fastest human sprinters manage about 6. The old record holder, an Australian tiger beetle, managed about 120."
+  },
+  {
+   "text": "Scale that up to a person, and you'd be running at more than two thousand kilometers an hour. Faster than the speed of sound.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 2000,
+    "prefix": "> ",
+    "suffix": " km/h",
+    "label": "IF YOU RAN LIKE THIS MITE",
+    "note": "FASTER THAN SOUND",
+    "secs": 2.2
+   },
+   "caption": "Scale that up to a person, and you'd be running at more than 2,000 km an hour. Faster than the speed of sound.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number two.",
+   "scene": {
+    "type": "chapter",
+    "ch": 2,
+    "title": "THE STRONGEST BITE",
+    "sub": "ever measured in a living animal"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In twenty twelve, scientists measured the bite of every living species of crocodile and alligator. All twenty-three of them.",
+   "scene": {
+    "type": "croc",
+    "mode": "jaws",
+    "lines": [
+     "ALL 23 SPECIES TESTED"
+    ]
+   },
+   "caption": "In 2012, scientists measured the bite of every living species of crocodile and alligator. All 23 of them."
+  },
+  {
+   "text": "The winner was the saltwater crocodile. A seventeen-foot croc bit down with about three thousand seven hundred pounds of force.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 3700,
+    "suffix": " LB",
+    "label": "OF BITE FORCE",
+    "note": "A 17-FOOT SALTWATER CROCODILE · ≈ 16,460 NEWTONS",
+    "secs": 2.0
+   },
+   "caption": "The winner was the saltwater crocodile. A 17-foot croc bit down with about 3,700 pounds of force."
+  },
+  {
+   "text": "That's almost four times a lion or a hyena. And about eighteen times the hardest bite your back teeth can make.",
+   "scene": {
+    "type": "croc",
+    "mode": "bars"
+   },
+   "caption": "That's almost 4 times a lion or a hyena. And about 18 times the hardest bite your back teeth can make."
+  },
+  {
+   "text": "The previous record was an American alligator, at about two thousand nine hundred and eighty pounds. No living animal has ever been measured biting harder than this crocodile.",
+   "scene": {
+    "type": "croc",
+    "mode": "snap",
+    "lines": [
+     "THE BITE RECORD"
+    ]
+   },
+   "pause": 0.5,
+   "caption": "The previous record was an American alligator, at about 2,980 pounds. No living animal has ever been measured biting harder than this crocodile."
+  },
+  {
+   "text": "Number three.",
+   "scene": {
+    "type": "chapter",
+    "ch": 3,
+    "title": "HIGHER THAN EVEREST",
+    "sub": "a bird at jet height"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "On the twenty-ninth of November, nineteen seventy-three, a passenger plane was flying over Abidjan, in Ivory Coast, at eleven thousand three hundred meters.",
+   "scene": {
+    "type": "vulture",
+    "mode": "plane"
+   },
+   "caption": "On the 29th of November, 1973, a passenger plane was flying over Abidjan, in Ivory Coast, at 11,300 meters."
+  },
+  {
+   "text": "Then something flew into one of its engines. The engine shut down, but the plane landed safely.",
+   "scene": {
+    "type": "vulture",
+    "mode": "hit"
+   }
+  },
+  {
+   "text": "Experts identified the feathers. It was a bird. A Rüppell's vulture.",
+   "scene": {
+    "type": "vulture",
+    "mode": "bird",
+    "lines": [
+     "RÜPPELL'S VULTURE"
+    ]
+   },
+   "caption": "Experts identified the feathers. It was a bird. A Rüppell's vulture."
+  },
+  {
+   "text": "That's about two and a half kilometers higher than the top of Mount Everest. Right up where jets cruise. It's the highest flying bird ever recorded.",
+   "scene": {
+    "type": "vulture",
+    "mode": "scale"
+   },
+   "caption": "That's about 2.5 km higher than the top of Mount Everest. Right up where jets cruise. It's the highest flying bird ever recorded.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number four.",
+   "scene": {
+    "type": "chapter",
+    "ch": 4,
+    "title": "FROZEN SOLID",
+    "sub": "and then it hops away"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In Alaska lives a little frog called the wood frog. When winter comes, it doesn't hide from the cold. It lets itself freeze.",
+   "scene": {
+    "type": "frog",
+    "mode": "intro"
+   }
+  },
+  {
+   "text": "Up to about sixty percent of its body turns to ice.",
+   "scene": {
+    "type": "frog",
+    "mode": "freeze"
+   },
+   "caption": "Up to about 60% of its body turns to ice."
+  },
+  {
+   "text": "It stops breathing. Its heart stops beating.",
+   "scene": {
+    "type": "frog",
+    "mode": "heart"
+   }
+  },
+  {
+   "text": "Scientists found wild frogs surviving down to minus eighteen degrees Celsius, frozen for up to about seven months.",
+   "scene": {
+    "type": "frog",
+    "mode": "thermo"
+   },
+   "caption": "Scientists found wild frogs surviving down to -18 °C, frozen for up to about 7 months."
+  },
+  {
+   "text": "The secret is sugar. It packs its cells with glucose, which protects them like antifreeze. And in spring, it thaws out, and hops away.",
+   "scene": {
+    "type": "frog",
+    "mode": "thaw"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number five.",
+   "scene": {
+    "type": "chapter",
+    "ch": 5,
+    "title": "POLE TO POLE",
+    "sub": "the longest migration of any animal"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "The Arctic tern spends the northern summer in the Arctic. Then it flies all the way to Antarctica, for the southern summer. And then it flies back.",
+   "scene": {
+    "type": "tern",
+    "mode": "route"
+   }
+  },
+  {
+   "text": "When scientists put tiny trackers on them, the round trip came out at about seventy-one thousand kilometers. Every single year.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 71000,
+    "suffix": " km",
+    "label": "EVERY YEAR",
+    "note": "TRACKER WEIGHT: 1.4 GRAMS",
+    "secs": 2.2
+   },
+   "caption": "When scientists put tiny trackers on them, the round trip came out at about 71,000 km. Every single year."
+  },
+  {
+   "text": "And the bird doing this weighs only about a hundred and thirteen grams. About as much as a stick of butter.",
+   "scene": {
+    "type": "tern",
+    "mode": "weigh"
+   },
+   "caption": "And the bird doing this weighs only about 113 grams. About as much as a stick of butter."
+  },
+  {
+   "text": "Arctic terns often live thirty years or more. Over a lifetime, that's around two point four million kilometers. About three trips to the Moon and back.",
+   "scene": {
+    "type": "tern",
+    "mode": "moon"
+   },
+   "caption": "Arctic terns often live 30 years or more. Over a lifetime, that's around 2.4 million km. About 3 trips to the Moon and back.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number six.",
+   "scene": {
+    "type": "chapter",
+    "ch": 6,
+    "title": "ELEVEN DAYS NONSTOP",
+    "sub": "no landing, no food, no rest"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "On the thirteenth of October, twenty twenty-two, a young bird called a bar-tailed godwit took off from southwest Alaska.",
+   "scene": {
+    "type": "godwit",
+    "mode": "takeoff"
+   },
+   "caption": "On the 13th of October, 2022, a young bird called a bar-tailed godwit took off from southwest Alaska."
+  },
+  {
+   "text": "It flew south over the Pacific Ocean, day and night, for eleven days. It never landed. It never stopped to eat or rest.",
+   "scene": {
+    "type": "godwit",
+    "mode": "map"
+   },
+   "caption": "It flew south over the Pacific Ocean, day and night, for 11 days. It never landed. It never stopped to eat or rest."
+  },
+  {
+   "text": "It flew right past islands like New Caledonia and Vanuatu, where it could have stopped to refuel. It just kept going.",
+   "scene": {
+    "type": "godwit",
+    "mode": "islands"
+   }
+  },
+  {
+   "text": "It finally touched down in Tasmania, thirteen thousand five hundred and sixty kilometers away. A world record for a nonstop bird flight.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 13560,
+    "suffix": " km",
+    "label": "WITHOUT LANDING ONCE",
+    "note": "WORLD RECORD · ALASKA → TASMANIA",
+    "secs": 2.2
+   },
+   "caption": "It finally touched down in Tasmania, 13,560 km away. A world record for a nonstop bird flight."
+  },
+  {
+   "text": "And here's the part that sounds fake. That bird was only about five months old.",
+   "scene": {
+    "type": "godwit",
+    "mode": "young",
+    "lines": [
+     "ABOUT 5 MONTHS OLD"
+    ]
+   },
+   "caption": "And here's the part that sounds fake. That bird was only about 5 months old."
+  },
+  {
+   "text": "Experts think it burned off around half of its body weight on the way.",
+   "scene": {
+    "type": "godwit",
+    "mode": "weight"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number seven.",
+   "scene": {
+    "type": "chapter",
+    "ch": 7,
+    "title": "THE LONGEST BREATH",
+    "sub": "almost four hours underwater"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Cuvier's beaked whales are the deepest divers of all mammals. One was tracked going down to two thousand nine hundred and ninety-two meters. Almost three kilometers deep.",
+   "scene": {
+    "type": "beaked",
+    "mode": "dive"
+   },
+   "caption": "Cuvier's beaked whales are the deepest divers of all mammals. One was tracked going down to 2,992 meters. Almost 3 km deep."
+  },
+  {
+   "text": "Down there, there's no sunlight at all, and the water pushes on you about three hundred times harder than the air does up here.",
+   "scene": {
+    "type": "beaked",
+    "mode": "dark"
+   },
+   "caption": "Down there, there's no sunlight at all, and the water pushes on you about 300 times harder than the air does up here."
+  },
+  {
+   "text": "The old record was about two hours and seventeen minutes. Then in twenty twenty, scientists off North Carolina recorded one of these whales staying under for two hundred and twenty-two minutes.",
+   "scene": {
+    "type": "beaked",
+    "mode": "clock"
+   },
+   "caption": "The old record was about 2 hours and 17 minutes. Then in 2020, scientists off North Carolina recorded one of these whales staying under for 222 minutes."
+  },
+  {
+   "text": "That's three hours and forty-two minutes, on a single breath. Longer than most movies.",
+   "scene": {
+    "type": "text",
+    "lines": [
+     "3 HOURS 42 MINUTES",
+     "ON ONE BREATH"
+    ],
+    "accent": {
+     "0": 1
+    },
+    "size": 120,
+    "y": 400
+   },
+   "caption": "That's 3 hours and 42 minutes, on a single breath. Longer than most movies.",
+   "pause": 0.5
+  },
+  {
+   "text": "Number eight.",
+   "scene": {
+    "type": "chapter",
+    "ch": 8,
+    "title": "THE HARPOON INSIDE",
+    "sub": "a whale from another century"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Now, back to the whale from the start. It was a bowhead whale, caught by Alaska Native hunters in May, two thousand seven.",
+   "scene": {
+    "type": "bowhead",
+    "mode": "swim"
+   },
+   "caption": "Now, back to the whale from the start. It was a bowhead whale, caught by Alaska Native hunters in May, 2007."
+  },
+  {
+   "text": "Lodged in its body was a fragment of an old harpoon. Probably made in New Bedford, Massachusetts, and fired at whales around the eighteen nineties.",
+   "scene": {
+    "type": "bowhead",
+    "mode": "fragment"
+   },
+   "caption": "Lodged in its body was a fragment of an old harpoon. Probably made in New Bedford, Massachusetts, and fired at whales around the 1890s."
+  },
+  {
+   "text": "So this whale had been carrying it for more than a hundred years. Experts estimated it was between a hundred and fifteen and a hundred and thirty years old.",
+   "scene": {
+    "type": "bowhead",
+    "mode": "timeline"
+   },
+   "caption": "So this whale had been carrying it for more than 100 years. Experts estimated it was between 115 and 130 years old."
+  },
+  {
+   "text": "And bowheads can get even older. By measuring chemistry in their eyes, one study estimated a male was about two hundred and eleven years old.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 211,
+    "suffix": " YEARS",
+    "label": "OLDEST BOWHEAD ESTIMATE",
+    "note": "PROBABLY THE LONGEST-LIVED MAMMAL",
+    "secs": 2.0,
+    "plain": true
+   },
+   "caption": "And bowheads can get even older. By measuring chemistry in their eyes, one study estimated a male was about 211 years old."
+  },
+  {
+   "text": "Scientists think that makes the bowhead the longest-living mammal on Earth.",
+   "scene": {
+    "type": "bowhead",
+    "mode": "crown"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number nine.",
+   "scene": {
+    "type": "chapter",
+    "ch": 9,
+    "title": "FIVE CENTURIES OLD",
+    "sub": "the oldest animal ever aged"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "In two thousand six, scientists collected about two hundred clams from the seabed off the north coast of Iceland. A kind called the ocean quahog.",
+   "scene": {
+    "type": "clam",
+    "mode": "seabed"
+   },
+   "caption": "In 2006, scientists collected about 200 clams from the seabed off the north coast of Iceland. A kind called the ocean quahog."
+  },
+  {
+   "text": "A clam's shell grows a new band every year, a bit like the rings in a tree. So you can count them. At first, the team counted about four hundred and five. Then better methods pushed it much higher.",
+   "scene": {
+    "type": "clam",
+    "mode": "rings"
+   },
+   "caption": "A clam's shell grows a new band every year, a bit like the rings in a tree. So you can count them. At first, the team counted about 405. Then better methods pushed it much higher."
+  },
+  {
+   "text": "One of these clams had five hundred and seven. It was born around the year fourteen ninety-nine.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 507,
+    "suffix": " YEARS",
+    "label": "THE OLDEST ANIMAL EVER AGED",
+    "note": "BORN ≈ 1499",
+    "secs": 2.0,
+    "plain": true
+   },
+   "caption": "One of these clams had 507. It was born around the year 1499."
+  },
+  {
+   "text": "That's before Shakespeare was even born. The clam was already around a hundred years old when he was writing his plays.",
+   "scene": {
+    "type": "clam",
+    "mode": "timeline"
+   },
+   "caption": "That's before Shakespeare was even born. The clam was already around 100 years old when he was writing his plays."
+  },
+  {
+   "text": "They named it Ming, after the Chinese dynasty ruling when it was born. Sadly, nobody knew how old it was until after it had been frozen for study.",
+   "scene": {
+    "type": "clam",
+    "mode": "ming",
+    "lines": [
+     "“MING”"
+    ]
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "Number ten.",
+   "scene": {
+    "type": "chapter",
+    "ch": 10,
+    "title": "TEN MONTHS IN THE SKY",
+    "sub": "the bird that won't land"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "Finally, the bird I promised you. The common swift. It raises its chicks in Europe, and spends the winter in Africa.",
+   "scene": {
+    "type": "swift",
+    "mode": "fly"
+   }
+  },
+  {
+   "text": "Scientists at Lund University, in Sweden, fitted swifts with tiny data loggers, and then read what they recorded.",
+   "scene": {
+    "type": "swift",
+    "mode": "logger"
+   }
+  },
+  {
+   "text": "Once the birds left their nests, they stayed in the air for about ten months, until they came back to breed. Some of them didn't land a single time.",
+   "scene": {
+    "type": "swift",
+    "mode": "calendar"
+   },
+   "caption": "Once the birds left their nests, they stayed in the air for about 10 months, until they came back to breed. Some of them didn't land a single time."
+  },
+  {
+   "text": "Even the ones that did land spent more than ninety-nine and a half percent of that time flying.",
+   "scene": {
+    "type": "counter",
+    "from": 0,
+    "to": 99.5,
+    "prefix": "> ",
+    "suffix": "%",
+    "fmt": "f1",
+    "label": "OF THE TIME IN THE AIR",
+    "note": "LUND UNIVERSITY · CURRENT BIOLOGY 2016",
+    "secs": 2.0
+   },
+   "caption": "Even the ones that did land spent more than 99.5% of that time flying."
+  },
+  {
+   "text": "They catch insects to eat in midair. And scientists think they may even nap up there, while they glide.",
+   "scene": {
+    "type": "swift",
+    "mode": "sleep"
+   }
+  },
+  {
+   "text": "Ten months. No landing. A bird that basically lives in the sky.",
+   "scene": {
+    "type": "swift",
+    "mode": "reveal",
+    "lines": [
+     "10 MONTHS.",
+     "NO LANDING."
+    ]
+   },
+   "caption": "10 months. No landing. A bird that basically lives in the sky.",
+   "pause": 0.6
+  },
+  {
+   "text": "Quick recap. A mite faster than sound, if it were your size. The strongest bite ever measured. A vulture at jet height. A frog that freezes solid. And a tern that flies to the Moon and back, three times.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "THE SUPERSONIC MITE",
+     "THE STRONGEST BITE",
+     "A VULTURE AT JET HEIGHT",
+     "THE FROZEN FROG",
+     "3 TRIPS TO THE MOON"
+    ],
+    "title": "QUICK RECAP",
+    "start": 0
+   },
+   "caption": "Quick recap. A mite faster than sound, if it were your size. The strongest bite ever measured. A vulture at jet height. A frog that freezes solid. And a tern that flies to the Moon and back, 3 times."
+  },
+  {
+   "text": "Eleven days nonstop. Almost four hours on one breath. A harpoon from the eighteen hundreds. A five-hundred-year-old clam. And ten months in the sky.",
+   "scene": {
+    "type": "recap",
+    "items": [
+     "11 DAYS NONSTOP",
+     "3 H 42 MIN ON ONE BREATH",
+     "THE HARPOON INSIDE",
+     "THE 507-YEAR-OLD CLAM",
+     "10 MONTHS IN THE SKY"
+    ],
+    "title": "QUICK RECAP",
+    "start": 5
+   },
+   "caption": "11 days nonstop. Almost 4 hours on one breath. A harpoon from the 1800s. A 500-year-old clam. And 10 months in the sky.",
+   "pause": 0.5
+  },
+  {
+   "text": "So. Which one sounded the most fake to you? Tell me in the comments. And if you want more facts that sound fake, but aren't, subscribe. There's a new deep dive every Tuesday and Friday.",
+   "scene": {
+    "type": "outro",
+    "click_at": 2.4
+   }
+  }
+ ]
+}
