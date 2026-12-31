@@ -1,0 +1,15 @@
+{
+  "day": 114,
+  "title": "This Plant Can Count to Five 🌱🔢 #shorts",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"text": "This plant can count to five.", "caption": "This plant can count to 5.", "scene": {"type": "hook"}, "pause": 0.2},
+    {"text": "And what it does at five is the strangest part.", "caption": "And what it does at 5 is the strangest part.", "scene": {"type": "tease"}, "pause": 0.2},
+    {"text": "The Venus flytrap has three tiny trigger hairs on each side of its trap.", "caption": "The Venus flytrap has 3 tiny trigger hairs on each side of its trap.", "scene": {"type": "hairs"}, "pause": 0.2},
+    {"text": "One touch? Nothing happens. It could be a false alarm.", "caption": "1 touch? Nothing happens. It could be a false alarm.", "scene": {"type": "one"}, "pause": 0.2},
+    {"text": "A second touch soon after, and the trap snaps shut.", "caption": "A 2nd touch soon after, and the trap snaps shut.", "scene": {"type": "snap"}, "pause": 0.2},
+    {"text": "But it keeps counting. At five touches, it starts making digestive juices to eat its meal.", "caption": "But it keeps counting. At 5 touches, it starts making digestive juices to eat its meal.", "scene": {"type": "five"}, "pause": 0.25},
+    {"text": "Sounds fake? It's true. Follow for more.", "scene": {"type": "end"}}
+  ]
+}

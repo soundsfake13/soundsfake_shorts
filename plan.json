@@ -1896,9 +1896,15 @@
       "topic": "The Venus flytrap can count",
       "hook": "A plant that can count to five.",
       "facts": "Venus flytrap counts touches: 2 to snap shut, 5 to start digestion (Böhm et al., Current Biology 2016).",
-      "status": "planned",
+      "status": "scheduled",
       "style": "botanical-neon",
-      "style_idea": "Dark greenhouse with neon botanical outlines, counter display, trap snapping."
+      "style_idea": "Dark greenhouse with neon botanical outlines, counter display, trap snapping.",
+      "title": "This Plant Can Count to Five 🌱🔢 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day114.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-3282615217246025616",
+      "engine": "engine/styles/day114_botanicalneon.py",
+      "spec": "specs/day114_flytrap_counts.json",
+      "note": "Verified: 1 touch no reaction, 2 touches shut the trap, 5 touches switch on digestive enzymes, 3 trigger hairs per lobe (Würzburg press release, Science News, SciAm blog). Softened 'within ~30 s' to 'soon after' (single source). New style botanical-neon. claudevideo.org could not be fetched this run. Scheduled in Metricool brand 7729832."
     },
     {
       "day": 115,
