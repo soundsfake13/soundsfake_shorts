@@ -1913,9 +1913,15 @@
       "topic": "Crocodiles can't stick out their tongues",
       "hook": "Crocodiles can't stick out their tongues.",
       "facts": "Crocodile tongue is held by a membrane to the floor of the mouth; palatal valve.",
-      "status": "planned",
+      "status": "scheduled",
       "style": "swamp-stencil",
-      "style_idea": "Swamp spray-paint stencils, layered greens, dripping paint."
+      "style_idea": "Swamp spray-paint stencils, layered greens, dripping paint.",
+      "title": "Crocodiles Can't Stick Out Their Tongues 🐊👅 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day115.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=2367918235615382757",
+      "engine": "engine/styles/day115_bayoustencil.py",
+      "spec": "specs/day115_croc_tongue.json",
+      "note": "Verified: tongue held down by a membrane / attached along its length to the floor of the mouth (NatHab, IFLScience, IUCN CSG, SciAm); palatal valve seals the throat so the mouth can open underwater (IUCN CSG, St. Augustine Alligator Farm, NatHab); most crocodiles have salt glands in the tongue (IUCN CSG, NatHab). Dropped the alligator comparison (sources conflict). New style bayou-stencil (brief swamp-stencil). claudevideo.org could not be fetched this run. Scheduled in Metricool brand 7729832."
     },
     {
       "day": 116,
