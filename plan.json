@@ -1947,9 +1947,15 @@
       "topic": "A cloud of alcohol in space",
       "hook": "There's a cloud in space full of alcohol.",
       "facts": "Sagittarius B2 contains huge amounts of ethyl alcohol (and ethyl formate, smells of raspberries) — IRAM/MPIfR.",
-      "status": "planned",
+      "status": "scheduled",
       "style": "nebula-cocktail",
-      "style_idea": "Cocktail-bar neon menu fused with nebula gas clouds, glowing molecules."
+      "style_idea": "Cocktail-bar neon menu fused with nebula gas clouds, glowing molecules.",
+      "title": "There's a Cloud in Space Full of Alcohol 🍸🌌 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day117.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-5209414650600273496",
+      "engine": "engine/styles/day117_speakeasy.py",
+      "spec": "specs/day117_alcohol_cloud.json",
+      "note": "Verified: Sgr B2 is a giant gas-and-dust cloud near the galactic centre (Wikipedia, MPIfR, Belloche 2009); contains ethyl alcohol (Wikipedia, StarDate); ~10^27-10^28 litres narrated as 'billions of billions of billions' (StarDate, Mental Floss); ethyl formate first detected there in 2009 with the IRAM 30 m (arXiv 0902.4694, SciAm, GMA); raspberry flavour + rum smell (Wikipedia Ethyl formate, SciAm, GMA); propyl cyanide also present (arXiv, Wikipedia). Distance/size/mass dropped (single source). New style cosmic-speakeasy (brief nebula-cocktail). claudevideo.org could not be fetched this run. 31.5 s. Scheduled in Metricool brand 7729832."
     },
     {
       "day": 118,

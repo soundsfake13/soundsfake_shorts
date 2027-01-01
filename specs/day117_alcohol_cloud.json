@@ -1,0 +1,65 @@
+{
+  "day": 117,
+  "title": "There's a Cloud in Space Full of Alcohol 🍸🌌 #shorts",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+    {
+      "text": "There's a cloud in space full of alcohol.",
+      "scene": {
+        "type": "hook"
+      },
+      "pause": 0.18
+    },
+    {
+      "text": "And the last ingredient is the weirdest part.",
+      "scene": {
+        "type": "tease"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "It's called Sagittarius B two, a giant cloud near the center of our galaxy.",
+      "caption": "It's called Sagittarius B2, a giant cloud near the center of our galaxy.",
+      "scene": {
+        "type": "where"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "It holds ethyl alcohol, the kind in drinks. Billions of billions of billions of liters.",
+      "scene": {
+        "type": "amount"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "In two thousand nine, astronomers found ethyl formate there.",
+      "caption": "In 2009, astronomers found ethyl formate there.",
+      "scene": {
+        "type": "molecule"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "It helps give raspberries their flavor, and it smells like rum.",
+      "scene": {
+        "type": "raspberry"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "But don't order one. It also holds a cyanide compound.",
+      "scene": {
+        "type": "warning"
+      },
+      "pause": 0.22
+    },
+    {
+      "text": "Sounds fake? It's true. Follow for more.",
+      "scene": {
+        "type": "end"
+      }
+    }
+  ]
+}
