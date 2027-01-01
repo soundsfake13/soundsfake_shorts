@@ -1,0 +1,65 @@
+{
+  "day": 116,
+  "title": "You Can't See the Great Wall From Space 🛰️ #shorts",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lines": [
+    {
+      "text": "You can't see the Great Wall from space.",
+      "scene": {
+        "type": "hook"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "Not with your own eyes. And the Moon story? Wait for it.",
+      "scene": {
+        "type": "tease"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "Astronauts on the space station orbit about four hundred kilometers up.",
+      "caption": "Astronauts on the space station orbit about 400 kilometers up.",
+      "scene": {
+        "type": "climb"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "In two thousand three, China's first astronaut said: I did not see our Great Wall.",
+      "caption": "In 2003, China's first astronaut said: \"I did not see our Great Wall.\"",
+      "scene": {
+        "type": "quote"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "It's very long, but narrow, and built from materials that match the land around it.",
+      "scene": {
+        "type": "why"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "Even with long zoom lenses, astronauts say it's tough to spot.",
+      "scene": {
+        "type": "lens"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "And from the Moon? No human-made object is visible at all.",
+      "scene": {
+        "type": "moon"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "Sounds fake? It's true. Follow for more.",
+      "scene": {
+        "type": "end"
+      }
+    }
+  ]
+}
