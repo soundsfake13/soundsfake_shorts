@@ -1,0 +1,68 @@
+{
+  "day": 119,
+  "title": "This Sound Was Heard 4,800 km Away 🌋🔊 #shorts",
+  "voice": "am_michael",
+  "speed": 1.16,
+  "lines": [
+    {
+      "text": "This sound was heard four thousand, eight hundred kilometers away.",
+      "caption": "This sound was heard 4,800 km away.",
+      "scene": {
+        "type": "hook"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "But that's not even the strangest part.",
+      "scene": {
+        "type": "tease"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "In eighteen eighty-three, the volcano Krakatoa exploded.",
+      "caption": "In 1883, the volcano Krakatoa exploded.",
+      "scene": {
+        "type": "krakatoa"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "Sixty-four kilometers away, it burst the eardrums of over half a ship's crew.",
+      "caption": "64 km away, it burst the eardrums of over half a ship's crew.",
+      "scene": {
+        "type": "ship"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "On Rodrigues Island, about four thousand, eight hundred kilometers away, people thought they heard distant guns.",
+      "caption": "On Rodrigues Island, about 4,800 km away, people thought they heard distant guns.",
+      "scene": {
+        "type": "island"
+      },
+      "pause": 0.2
+    },
+    {
+      "text": "The strangest part? Its pressure wave raced around the whole planet.",
+      "scene": {
+        "type": "globe"
+      },
+      "pause": 0.16
+    },
+    {
+      "text": "Barometers worldwide caught it passing up to seven times in five days.",
+      "caption": "Barometers worldwide caught it passing up to 7 times in 5 days.",
+      "scene": {
+        "type": "passes"
+      },
+      "pause": 0.22
+    },
+    {
+      "text": "Sounds fake? It's true. Follow for more.",
+      "scene": {
+        "type": "end"
+      }
+    }
+  ]
+}
