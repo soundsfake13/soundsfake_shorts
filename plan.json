@@ -1981,9 +1981,15 @@
       "topic": "The sound of Krakatoa was heard 4,800 km away",
       "hook": "The loudest sound in history was heard 4,800 km away.",
       "facts": "1883 Krakatoa eruption heard ~4,800 km away (Rodrigues island); pressure wave circled Earth multiple times.",
-      "status": "planned",
+      "status": "scheduled",
       "style": "seismograph",
-      "style_idea": "Old seismograph paper roll, ink needle jumping, map with distance circles."
+      "style_idea": "Old seismograph paper roll, ink needle jumping, map with distance circles.",
+      "title": "This Sound Was Heard 4,800 km Away 🌋🔊 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day119.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=4707970217934605779",
+      "engine": "engine/styles/day119_barograph.py",
+      "spec": "specs/day119_krakatoa_sound.json",
+      "note": "Verified: eruption 27 Aug 1883 (Gabrielson/Acoustics Today, Nautilus, Futura, WBUR); heard on Rodrigues >4,800 km away as 'the distant roar of heavy guns' (Gabrielson, Nautilus, Futura, WBUR); Norham Castle 64 km away, over half the crew's eardrums burst (Nautilus, Futura, WBUR, Discover Wildlife); pressure wave circled the globe, barometers at 50+ stations recorded up to seven passages over ~5 days (Gabrielson, Nautilus, Futura, WBUR). dB figures dropped (sources disagree); 'loudest in history' only hedged in description. New style barograph-drum (brief seismograph). claudevideo.org could not be fetched this run. 32.5 s. Scheduled in Metricool brand 7729832."
     }
   ],
   "style_rule": "Every video gets its own visual style designed around its topic (see PIPELINE.md step 3 and STYLES.md). Never reuse a previous video's look.",
