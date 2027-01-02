@@ -1,0 +1,47 @@
+{
+  "day": 118,
+  "title": "Baby Sea Turtles Carry a Hidden Magnetic Map 🐢🧭 #shorts",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lines": [
+    {
+      "text": "Baby sea turtles carry a hidden magnetic map.",
+      "scene": {"type": "hook"},
+      "pause": 0.18
+    },
+    {
+      "text": "Wait till you see how scientists proved it.",
+      "scene": {"type": "tease"},
+      "pause": 0.2
+    },
+    {
+      "text": "Earth's magnetic field changes in strength and tilt from place to place, so each patch of ocean has its own signature.",
+      "scene": {"type": "field"},
+      "pause": 0.2
+    },
+    {
+      "text": "Scientists recreated faraway fields in a lab tank.",
+      "scene": {"type": "tank"},
+      "pause": 0.18
+    },
+    {
+      "text": "Newborn hatchlings swam the right way to stay on their ocean loop.",
+      "scene": {"type": "route"},
+      "pause": 0.2
+    },
+    {
+      "text": "Years later, mothers return to nest near the beach where they hatched.",
+      "scene": {"type": "home"},
+      "pause": 0.2
+    },
+    {
+      "text": "And turtles fed in one magnetic field start dancing when they feel it again.",
+      "scene": {"type": "dance"},
+      "pause": 0.22
+    },
+    {
+      "text": "Sounds fake? It's true. Follow for more.",
+      "scene": {"type": "end"}
+    }
+  ]
+}
