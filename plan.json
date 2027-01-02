@@ -1964,9 +1964,15 @@
       "topic": "Sea turtles navigate by Earth's magnetic field",
       "hook": "Baby sea turtles use Earth's magnetic field as a map.",
       "facts": "Loggerheads detect field intensity and inclination to navigate (Lohmann, UNC).",
-      "status": "planned",
+      "status": "scheduled",
       "style": "compass-map",
-      "style_idea": "Antique nautical chart, magnetic field lines, compass rose, turtle route."
+      "style_idea": "Antique nautical chart, magnetic field lines, compass rose, turtle route.",
+      "title": "Baby Sea Turtles Carry a Hidden Magnetic Map 🐢🧭 #shorts",
+      "video_url": "https://raw.githubusercontent.com/soundsfake13/soundsfake_shorts/main/videos/day118.mp4",
+      "metricool_url": "https://app.metricool.com/planner/calendar?blogId=7729832&openWithPostUuid=-2405588965148310644",
+      "engine": "engine/styles/day118_portolan.py",
+      "spec": "specs/day118_turtle_magnetic_map.json",
+      "note": "Verified: field strength + inclination vary by place and turtles detect both (NPR, SciAm, Smithsonian); lab coils recreated fields of distant route spots and hatchlings swam directions that keep them in the North Atlantic gyre (NPR, SciAm); females nest near natal beach, nests track field shifts (ScienceDaily, NatGeo, 2015); 'turtle dance' in a field linked to food (UNC, Smithsonian, PopSci; Nature 2025). Distance/duration not narrated. New style lodestone-portolan (brief compass-map). claudevideo.org could not be fetched this run. 31.2 s. Scheduled in Metricool brand 7729832."
     },
     {
       "day": 119,
